@@ -6,7 +6,7 @@
 * **Curso**: 4
 * **Cuatrimestre**: 2Q
 * **Laboratorio**: Lunes, de 11 a 13h. Laboratorio **L3.103**
-* **Teoría**: Martes, de 13 a 15h. Laboratorio **L3.109** 
+* **Teoría**: Martes, de 13 a 15h. Laboratorio **L3.103** 
 * **Créditos**: 6
 * **Descripción**: Estudiar el campo de los servicios multimedia a través de Internet, centrándonos en las **tecnologías de servidor**: Nodejs, websockets, AJAX, electron, aframe...
 
