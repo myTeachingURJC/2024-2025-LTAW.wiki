@@ -30,8 +30,8 @@
 
 # Autores
 
-* [Jose María Cañas](https://gsyc.urjc.es/jmplaza/)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+* [Jose María Cañas](https://gsyc.urjc.es/jmplaza/)
 
 ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/logos-urjc-gsyc-peloto-jderobot.png)
 
