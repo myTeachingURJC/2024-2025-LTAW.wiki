@@ -37,7 +37,9 @@
 
 # Licencia
 
-[![](https://github.com/myTeachingURJC/2024-2025-LTAW/blob/main/Portada/CC_BY-SA_icon.png)](https://creativecommons.org/licenses/by-sa/4.0/deed.en)  
+[![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/refs/heads/main/Portada/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en)  
+
+
 
 # Enlaces
 
