@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/Portada/Portada.png)
 
 # Sesión 4: XML
 
@@ -45,11 +45,11 @@ Hoy aprenderemos otro: **XML**. Este lenguaje se usa más para **dar estructura 
 
 ## XML: Crea tu lenguaje de marcado
 
-En la [sesión 1](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S1:-Lenguajes-de-marcado.-Markdown) vimos los **lenguajes de marcado**, que nos permiten **establecer una estructura**. Aunque los llamamos lenguajes de marcado, son en realidad **metalenguajes**, ya que hablan sobre otro lenguaje
+En la [sesión 1](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki/S1:-Lenguajes-de-marcado.-Markdown) vimos los **lenguajes de marcado**, que nos permiten **establecer una estructura**. Aunque los llamamos lenguajes de marcado, son en realidad **metalenguajes**, ya que hablan sobre otro lenguaje
 
 El **lenguaje SGML** es un estándar industrial que nos permite construir **nuestros propios** lenguajes de marcado. A partir del SGML se creó una versión simplificada, conocida como **XML** que ha sido estandarizada por el **W3C**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-intro-01.svg)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-intro-01.svg)
 
 En el XML se definen una serie de **reglas sintácticas**. Si el documento en xml cumple estas reglas se dice que es un **documento bien formado** o sintácticamente correcto. Además, nuestro lenguaje creado tiene una **gramática**: se **definen las etiquetas**y la **relación** entre ellas. Un documento bien formado que **cumple** con las **reglas gramaticales** se dice que es un **documento válido**
 
@@ -57,7 +57,7 @@ En el XML se definen una serie de **reglas sintácticas**. Si el documento en xm
 
 Existen multitud de herramientas para trabajar con documentos XML, y que nos permiten comprobar que están bien formados y que son válidos. Nosotros usaremos la [extensión XML](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-xml) del Visual Studio Code
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-02-extension.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-02-extension.png)
 
 Con esta extensión podemos aprender XML de forma práctica, comprobando los ejemplos y modificándolos para ver qué ocurre
 
@@ -65,7 +65,7 @@ Con esta extensión podemos aprender XML de forma práctica, comprobando los eje
 
 ¿Y para qué queremos **definir** nuestro propio **lenguaje de marcado**? El uso fundamental es el de **estructurar datos** para poder **almacenarlos** e **intercambiarlos** fácilmente desde nuestras **aplicaciones**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-03.svg)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-03.svg)
 
 Los **usos principales de XML** son:
 
@@ -79,7 +79,7 @@ Los **usos principales de XML** son:
 
 En XML se definen las **siguientes etiquetas**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-04-sintaxis-1.svg)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-04-sintaxis-1.svg)
 
 Más detalles de las etiquetas, con algunos ejemplos de uso
 
@@ -138,7 +138,7 @@ Es importante tener en cuenta que **se distingue entre MAYÚSUCLAS y minúsculas
 
 La **estructura típica** de un **documento XML** es esta:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-04-sintaxis-2.svg)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-04-sintaxis-2.svg)
 
 ### Ejemplos
 
@@ -168,83 +168,83 @@ Este es nuestro primero ejemplo. Es un documento **sintáxticamente correcto** (
 ```
 Desde el VSCode lo escribimos muy fácilmente. Empezamos por el **documento en blanco**. Creamos un fichero nuevo: por ejemplo **Ej-01-hola-mundo.xml**. Nos ficjamos en la pestaña de **OUTLINE**. Ahí es donde irá apareciendo la estructura de nuestro documento
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-05-ejemplos-01.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-05-ejemplos-01.png)
 
 Como el documento está en blanco, **NO** es sintácticamente correcto y en el editor nos aparece un símbolo en rojo. En la parte de OUTLINE nos indica que NO se ha encontrado ningún símbolo
 
 Tecleamos `<` y nos aparecen sugerencias:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-05-ejemplos-02.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-05-ejemplos-02.png)
 
 Por defecto está seleccionada la primera: Declaración de XML. Pulsamos en TAB. Nos pide los valores para la versión y la codificación. Dejamos los que nos pone por defecto: Damos 4 veces al **TAB**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-05-ejemplos-03.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-05-ejemplos-03.png)
 
 En esta **animación** se muestra el proceso
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-05-ejemplos-04.gif)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-05-ejemplos-04.gif)
 
 Ahora metemos un comentario. Tecleamos `<!` y nos aparecen las sugerencias:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-05-ejemplos-05.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-05-ejemplos-05.png)
 
 Le damos al *TAB*. Escribimos el comentario y le damos de nuevo al TAB:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-05-ejemplos-06.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-05-ejemplos-06.png)
 
 En esta **animación** lo vemos en acción:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-05-ejemplos-07.gif)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-05-ejemplos-07.gif)
 
 Ahora escribimos la etiqeuta `<tienda>`. Al terminar nos aparece automáticamente la etiqueta de cierre correspondiente: `</tienda>`. Pulsamos Enter. El cursor se nos queda en el centro para escribir el cuerpo
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-05-ejemplos-08.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-05-ejemplos-08.png)
 
 Nos fijamos que en la parte de OUTLINE aparece el **elemento tienda**. También vemos que debajo de la etiqueta de apertura aparecen tres puntos. Si ponemos el ratón encima nos aparece este mensaje:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-05-ejemplos-09.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-05-ejemplos-09.png)
 
 Nos está indicando que en este documento XML **no hay gramática definida** y que por tanto no puede saber si la etiqueta tienda es correcta o no. Esto NO es un error, simplemente es un aviso. El documento que hemos generado **está bien formado**, pero NO es valido
 
 Ahora introducimos dos productos, usando la etiqueta `<producto>`. Al terminar, en la parte de OUTLINE vemos los dos nuevos productos introducidos, y cómo están dentro de tienda
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-05-ejemplos-10.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-05-ejemplos-10.png)
 
 En esta **animación** vemos su creación. Al principio hay que escribir la etiqueta `<producto>` completamante. Sin embargo, al segunda vez ya nos aparece en la sugerencias por lo que sólo hay que dar al **TAB**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-05-ejemplos-11.gif)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-05-ejemplos-11.gif)
 
 #### Errores de sintáxis
 
 La extensión XML del VSCode analiza el código XML y nos **informa** de si está bien formado. Vamos a cometer errores sintáticos para mostrar lo que sucede. En el ejemplo anterior modificamos la **letra p** de la etiqueta de cierre `</producto>` por `P`. Como XML es sensible a las mayúsculas, las etiquetas `</producto>` y `</Producto>` son distintas
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-05-ejemplos-11.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-05-ejemplos-11.png)
 
 En el editor se **subraya en rojo** la etiqueta de apertura `<producto>`. En la parte del esquema (OUTLINE) el primer producto también se pone en Rojo, indicando que hay un **fallo**. Si pasamos **el ratón** por **encima de la etiqueta** nos aparece más información sobre el error:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-05-ejemplos-12.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-05-ejemplos-12.png)
 
 Nos indica que la etique de apertura `<producto>` debe tener una de cierre con el mismo nombre: `</producto`>. Lo podemos cambiar nosotros o podemos darle a la opción **Quick Fix** que nos aparece:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-05-ejemplos-13.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-05-ejemplos-13.png)
 
 Al hacerlo nos aparecen dos opciones. Pinchamos en la primera: Reemplaza `Producto` con `producto`. Nos lo corregirá automáticamente y desaparecerá el error
 
 Vamos a forzar otro error. Ahora metemos una etiqueta sin el `>` final:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-05-ejemplos-14.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-05-ejemplos-14.png)
 
 Nos aparece un nuevo elemento, hola, en la parte izquierda, pero en rojo, porque contiene errores. En el editor lo vemos subrayado en rojo. Si ponemos el cursor encima vemos la causa del error:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-05-ejemplos-15.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-05-ejemplos-15.png)
 
 Nos indique que en el elemento hola o bien debe venier un atributo o bien se debe cerrar con `>`. Pinchamos en **Quick Fix**:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-05-ejemplos-17.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-05-ejemplos-17.png)
 
 Nos aparecen otras dos opciones. La buena es la segunda. Pinchamos en ella, y se nos completa la etiqueta de comienzo y se agrega la etiqueta de fin
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-05-ejemplos-18.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-05-ejemplos-18.png)
 
 ## Espacios de nombres
 
@@ -252,7 +252,7 @@ Cuando se **mezclan documentos XMLs** podría ocurrir que haya **etiquetas que t
 
 Para **solucionar la ambiguedad** se usan los **espacios de nombres**. La solución consiste en **añadir un prefijo**, al que se le asigna un **nombre** (URI) que lo identifique unívocamente. Esto se hace con el **atributo xmlns**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-06-ns-1.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-06-ns-1.png)
 
 En este ejemplo se han definido los **prefijos t1** y **t2**, que se encuentran en **espacios de nombres distintos**. Para identificar estos espacios de nombres se puede usar **cualquier cadena**. Pero típicamente se usa como **nomenclatura** una **URL**. Pero esto no quiere decir que en esa URL haya algo. **El analizador de XML NO se conecta a esas URLs**, sino que simplemente las usa para diferenciar los espacios de nombres y que **no haya ambiguedad**
 
@@ -295,53 +295,53 @@ Cada elemento se define con la etiqueta `<!ELEMENT nombre (contenido)>`, donde s
 
 Para crear las definiciones basta con **empezar a escribir DOCTYPE**. A los pocos caracteres nos aparecerá en la sugerencia. Pulsamos el **TAB**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-07-dtd-3.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-07-dtd-3.png)
 
 Nos aparecen varias líneas con la estructura completa para definir la sintáxis. Se utiliza el nombre `root-element` como elemento raíz:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-07-dtd-4.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-07-dtd-4.png)
 
 A continuación tecleamos el **nombre del elemento raiz**. En nuestro ejemplo es **tienda** y pulsamos en **TAB**. El cursor se mueve hacia el contenido de tienda, que por defecto se pone como #PCDATA
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-07-dtd-5.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-07-dtd-5.png)
 
 Como es el que queremos pulsamos **TAB**. El cursos se sitúa al final de la etiqueta de apertura `<tienda>`. Pulsamos ENTER y escribimos una cadena dentro
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-07-dtd-6.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-07-dtd-6.png)
 
 El proceso completo se muestra en esta **animación**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-07-dtd-7.gif)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-07-dtd-7.gif)
 
 La **validación del documento** se hace **automáticamente** en VSCode. Si no fuese válido se indicarían en rojo las etiquetas que dan problemas. Este **ejemplo es válido**, y por tanto no aparecen errores
 
 Si añadimos **cualquier etiqueta** dentro de tienda, el documento **NO será válido**, ya que en su gramática se ha especificado que sólo puede haber datos
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-07-dtd-2.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-07-dtd-2.png)
 
 #### Definición 2: Elemento dentro de elemento
 
 En este ejemplo se definen dos elementos: `tienda`, que es el raiz, y `producto`. El elemento tienda **sólo contiene el elemento producto** (sólo uno). El **elemento producto es simple**, y sólo contiene **datos**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-07-dtd-7.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-07-dtd-7.png)
 
 El tener **definida la gramática** de nuestro lenguaje tiene varias ventajas. Una de ellas es que el **VSCode conoce la estructura de nuestro lenguaje**, y por tanto **nos puede ayudar**. Si partimos del documento anterior sin haber colocado el elemento raiz, al escribir `ti` ya nos ofrece como sugerencia la etiqueta `tienda`. Esto antes no sucecía
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-07-dtd-8.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-07-dtd-8.png)
 
 Al darle al **TAB** nos aparece el elemento tienda, pero en rojo. Esto es debido a que **NO es un documento válido**. El contenido de la etiqueta tienda NO es válido, ya que sólo puede ser el elemento producto
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-07-dtd-9.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-07-dtd-9.png)
 
 Si en el cuerpo de `<tienda>` metemos otro elemento distinto de producto, tampoco será un documento válida y nos aparecerán elementos en rojo
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-07-dtd-10.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-07-dtd-10.png)
 
 Sólo cuando ponemos la etiqueta `producto`, entonces se convierte en un **documento válido** y no hay elementos en rojo
 
 Pero si añadimos un **producto adicional**, tampoco será un documento válido:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-07-dtd-11.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-07-dtd-11.png)
 
 #### Definición 3: Uno o más elementos dentro de otro elemento
 
@@ -371,7 +371,7 @@ Esto nos indica que tiende contiene uno o más productos. El siguiente documento
 
 En la parte de OUTLINE vemos todos los productos dentro de la tienda. El documento es válido porque no hay nada en rojo
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-07-dtd-12.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-07-dtd-12.png)
 
 #### Definición 4: Varios niveles de profundidad
 
@@ -406,7 +406,7 @@ En la **definición de la gramática** podemos establecer **todos los niveles de
 
 Como es un **documento válido**, no aparecen elementos en rojo en el esquema
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-07-dtd-13.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-07-dtd-13.png)
 
 #### Sufijos para los elementos
 
@@ -469,7 +469,7 @@ El **documento .xml** con datos de mi tienda sería este:
 ```
 Se trata de un **documento válido**, por lo que no hay etiquetas en rojo. En la parte del esquema vemos que aparece **{} Grammars**. Nos indica que la gramática del lenguaje está definida en un fichero separado
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-07-dtd-14.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-07-dtd-14.png)
 
 ### XML Schemas
 
@@ -534,39 +534,39 @@ Los **tipos básicos disponibles** son:
 
 La **plantilla** para **crear el esquema** la obtenemos fácilmente escribiendo `sch` donde nos aparece la sugerencia **New XML Schema**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-08-xsd-1.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-08-xsd-1.png)
 
 Pulsamos **TAB** y aparece la plantilla. El prefijo **xs** está resaltado para indicar que se puede cambiar por el que queramos
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-08-xsd-2.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-08-xsd-2.png)
 
 Lo dejamos como está, así que apretamos **TAB**. Debemos introducir el nombre del **elemento raiz** de nuestro lenguaje
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-08-xsd-3.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-08-xsd-3.png)
 
 Introducimos `tienda`. Y movemos el cursor para introducir el atributo **type** para definir el elemento tienda de **tipo String**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-08-xsd-4.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-08-xsd-4.png)
 
 Al teclear `ty` nos aparece la sugerencia de `type`
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-08-xsd-5.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-08-xsd-5.png)
 
 Pulsamos en **TAB**. Se autocompleta y el cursos se sitúa dentro de la cadena vacia, para escribir el tipo
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-08-xsd-6.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-08-xsd-6.png)
 
 Escribimos `xs:s` y nos aparecen las sugerencias con los **tipos básicos**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-08-xsd-7.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-08-xsd-7.png)
 
 Pulsamos **Tab** y ya lo tenemos. Ahora no aparecerá ningún elemento en rojo
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-08-xsd-8.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-08-xsd-8.png)
 
 En esta **animación** vemos el proceso completo:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-08-xsd-9.gif)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-08-xsd-9.gif)
 
 Ahora usamos el esquema en nuestro documento **01-xs-simple.xml**. Para ello hay que comenzar con la etiqueta raiz (`tienda`) donde se define el **espacio de nombres**. El espacio estandarizado tiene el **prefijo xsi** y el identificador es `"http://www.w3.org/2001/XMLSchema-instance"`. Para referenciar el fichero se usa el atributo `noNamespaceSchemaLocation`
 
@@ -581,25 +581,25 @@ Ahora usamos el esquema en nuestro documento **01-xs-simple.xml**. Para ello hay
 ```
 Por supuesto no tenemos que teclearlo todo nosotros. Basta con que escribamos `sch` y nos aparecerán las sugerencias
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-08-xsd-9.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-08-xsd-9.png)
 
 Seleccionamos la segunda: **New XML bound with noNamespaceLocation**
 
 Se nos **despliga** la plantilla
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-08-xsd-10.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-08-xsd-10.png)
 
 Escribimos el nombre de la **etiqueta raiz**: `tienda` y le damos al **TAB**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-08-xsd-11.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-08-xsd-11.png)
 
 Ahora escribimos el **nombre del fichero** con el esquema que queremos usar (01-xs-simple.xsd en nuestro caso)
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-08-xsd-12.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-08-xsd-12.png)
 
 Por último escribimos una cadena dentro tienda
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-08-xsd-13.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-08-xsd-13.png)
 
 Es un **documento válido**, ya que no aparecen mensajes en rojo
 
@@ -637,15 +637,15 @@ En este ejemplo vamos a crear el **elemento producto** dentro de tienda. Este es
 
 En el VSCode vemos que **está bien formado**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-08-xsd-14.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-08-xsd-14.png)
 
 Ahora creamos el documento **02-xs-compuesto-1.xml** que usa ese esquema. Empezamos poniendo sólo la etiqueta raiz:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-08-xsd-15.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-08-xsd-15.png)
 
 Nos sale un error: **no es un documento válido**, ya que tienda debe contener un producto. Añadimos un producto
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S04/images/xml-08-xsd-16.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S04/images/xml-08-xsd-16.png)
 
 Ahora ya es un **documento válido**
 

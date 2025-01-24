@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L03/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L03/Portada/Portada.png)
 
 # Sesión Laboratorio 4: Práctica 1-2
 
@@ -22,7 +22,7 @@
 
 ## Introducción
 
-Para completar el servidor web pedido necesitas utilizar los **módulos http**, **url** y **fs**. Es importante que te familiarices con ellos primero haciendo los ejemplos de la [sesión 3 de teoría](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S3:-Node.js.-M%C3%B3dulos). Una vez que sepas lo básico, te será más fácil encontrar **información adicional** en la documentación de los módulos
+Para completar el servidor web pedido necesitas utilizar los **módulos http**, **url** y **fs**. Es importante que te familiarices con ellos primero haciendo los ejemplos de la [sesión 3 de teoría](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki/S3:-Node.js.-M%C3%B3dulos). Una vez que sepas lo básico, te será más fácil encontrar **información adicional** en la documentación de los módulos
 
 ## Actividades NO guiadas
 
@@ -30,15 +30,15 @@ Ya tienes las especificaiones de la práctica, por lo que la puedes ir desarroll
 
 ### Ejercicio 1: URL
 
-Prueba todos los programas descritos en la sesión de teoría: [Módulo URL](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S3:-Node.js.-M%C3%B3dulos#m%C3%B3dulo-url). Ejecútalos, estúdialos y asegúrate de que comprendes su funcionamiento
+Prueba todos los programas descritos en la sesión de teoría: [Módulo URL](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki/S3:-Node.js.-M%C3%B3dulos#m%C3%B3dulo-url). Ejecútalos, estúdialos y asegúrate de que comprendes su funcionamiento
 
 ### Ejercicio 2: HTTP
 
-Haz los ejemplos de la sesión de teoría sobre [el módulo http](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S3:-Node.js.-M%C3%B3dulos#m%C3%B3dulo-http). Asegúrate de que comprendes cómo analizar los mensajes de solicitud y generar los de respuesta
+Haz los ejemplos de la sesión de teoría sobre [el módulo http](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki/S3:-Node.js.-M%C3%B3dulos#m%C3%B3dulo-http). Asegúrate de que comprendes cómo analizar los mensajes de solicitud y generar los de respuesta
 
 ### Ejercicio 3: FS
 
-Prueba los ejemplos descrito en la sesión de teoría: [Módulo fs](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S3:-Node.js.-M%C3%B3dulos#m%C3%B3dulo-fs)
+Prueba los ejemplos descrito en la sesión de teoría: [Módulo fs](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki/S3:-Node.js.-M%C3%B3dulos#m%C3%B3dulo-fs)
 
 ## Resumen de tareas a realizar
 

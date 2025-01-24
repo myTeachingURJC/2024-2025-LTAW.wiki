@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/Portada/Portada.png)
 
 # Sesión 1: Lenguajes de marcado. Markdown
 
@@ -50,7 +50,7 @@ Para **describir** o **explicar** un proyecto en ingeniería utilizamos un **len
 
 Imaginemos que estamos escribiendo un **documento técnico** para describir nuestro último proyecto hecho con *node.js*. Antes de entrar en materia escribimos una breve introducción sobre node.js:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/lenguaje-01.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/lenguaje-01.png)
 
 **Observamos** varias cosas:
 
@@ -67,7 +67,7 @@ Imaginemos ahora que este documento lo queremos escribir a través de **otra per
 
 No funciona porque tenemos que añadir **más información**, no sólo el texto a escribir. Tenemos que explicar o indicar a **qué categoría** pertenece cada palabra (apartado, sub-apartado, párrafo), o **qué atributos** tiene esta palabra (negrita, cursiva) por ejemplo
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/lenguaje-02.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/lenguaje-02.png)
 
 Cuando **usamos un lenguage** para **describir** otro **lenguaje** o hablar sobre él, lo denominamos **metalenguaje**. Así, para obtener un documento como nosotros queremos tendríamos que decir algo como lo siguiente. Entre paréntesis se incluyen las **palabras nuevas**, que **NO forman parte del texto** que queremos escribir. Son las **palabras del metalenguaje**
 
@@ -94,21 +94,21 @@ Definimos un **Lenguaje de marcado** o **lenguaje de marcas** como un **metaleng
 
 La manera de realizarlo es incluyendo en el texto unas **marcas** especiales, que aportan información a las diferentes partes del texto. En el ejemplo anterior, nuestras **marcas** eran comentario en español situados entre paréntesis (Ej. Activa negrita)
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/lenguaje-03.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/lenguaje-03.png)
 
 Una vez realizado el marcado, el documento adquiere **una estructura**, que típicamente es jerárquica: Hay una serie de elementos, y dentro de estos elementos, a su vez, hay otros elementos. Esto lo podemos representar mediante **cajas**, unas metidas dentro de otras. Cada caja dentro de otra tiene un **nivel** de profundidad mayor
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/lenguaje-04.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/lenguaje-04.png)
 
 Así, el **documento de ejemplo** sobre node.js lo representamos mediante **marcado** como se indica en la parte superior de la figura, y la **estructura** que proporciona sería la indicada en la parte inferior:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/lenguaje-05.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/lenguaje-05.png)
 
 Esta representación de la estructura la denominaremos **diagrama de contenedores** o **diagrama de cajas**, y lo que se resalta es que algunos elementos **contienen** otros elementos, que a su vez contienen otros elementos. Hay **contenedores** y **elementos terminales** o **no contenedores**
 
 Esta es una **representación en árbol**. Las estrucutras en árbol nos permite ver fácilmente **cómo navegar** por la estructura para alcanzar las diferentes partes. Estos árboles se **implementan** como **estructuras de datos** en la memoria para escribir programas que realicen  un **procesamiento automático** de la información
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/lenguaje-06.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/lenguaje-06.png)
 
 ### Procesamiento automático
 
@@ -116,7 +116,7 @@ Disponer de un documento descrito con un **lenguaje de marcado** nos permite **c
 
 En una **primera fase**, un **analizador síntáctico** lee el documento y crea la **estructura de árbol**, siempre y cuando la sintáxis del documento sea **correcta**. En caso de no serlo el analizador reporta un error
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/lenguaje-07.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/lenguaje-07.png)
 
 En una **segunda fase**, este árbol se le pasa a otro programa para que lo recorra y procese la información. Ejemplos de procesado automático sería la generación de una tabla de contenidos, la traducción a otro lenguaje (como HTML, PDF...), su representación en un dispositivo, etc.
 
@@ -124,7 +124,7 @@ En una **segunda fase**, este árbol se le pasa a otro programa para que lo reco
 
 Una parte muy importante del procesamiento es la **presentación**. Al tener la estructura del documento los **algoritmos** pueden asignar diferentes formas de **representar** los **elementos del árbol**. Es lo que se denomina el **estilo**. Así, para la representación en la pantalla de un ordedor, por ejemplo, se tendrá un estilo definido para el título del documento, el texto de los apartados, de los subapartados, etc... También será posible tener **diferentes estilos** (o temas) para un mismo medio: tema claro, tema oscuro, tema de alto contranste...
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/lenguaje-08.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/lenguaje-08.png)
 
 ## Sintaxis del marcado: Etiquetas
 
@@ -164,7 +164,7 @@ En el apartado anterior **hemos definido nuestro propio lenguaje de marcado**, u
 
 Esto es precisamente lo que permite el **lenguaje SGML**: Nos permite crear **nuestro propio lenguaje de marcado** adaptado a nuestras necesidades. Especifica la **sintáxis** de las etiquetas y nos permite difinir sus nombres y su estructura como **nosotros queramos**. El fichero donde **definimos** qué etiquetas son válidas y su sintáxis, se denomina **definición del tipo de documento** y su extensión es **.dtd** (DTD = Document Type Definition)
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/sgml-03.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/sgml-03.png)
 
 Las siglas de **SGML** significan **S**tandard **G**eneralized **M**arkup **L**anguage:  Lenguaje de marcado General Normalizado
 
@@ -219,11 +219,11 @@ Usando obml podemos escribir un **segundo documento**, que llamamos **test.obml*
 
 En este esquema se resume lo anterior. Usando SGML, hemos definido un nuevo lenguaje de marcado, el OBML, que tiene sus propias etiquetas. Esta definición se encuentra en el fichero **obml.dtd**. En este lenguaje hemos creado dos documentos: **nodejs.obml** y **test.obml**. Ambos documentos tienen una cabecera (DOCTYPE) en la que se indica que son de tipo obml, de forma que la herramienta que **procece** esos ficheros puede comprobar su **validez**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/sgml-01.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/sgml-01.png)
 
 **SGML** es en realidad **una fábrica de lenguajes de marcado**. A partir de él podemos definir otros lenguajes de marcado, como por ejemplo **HTML**. A partir del SGML se ha creado una **versión simplificada**: **XML**, también pensada para crear lenguaje de marcado. A partir de XML se definen otros lenguajes
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/sgml-02.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/sgml-02.png)
 
 El **lenguaje XML** lo veremos más adelante en la asignatura
 
@@ -252,7 +252,7 @@ Los encabezados se escriben con el caracter `#`. Se pueden tener hasta **6 nivel
 
 Este es el resultado que producen en su presentación
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/markdown-01.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/markdown-01.png)
 
 ### Texto y saltos de línea
 
@@ -275,7 +275,7 @@ dos espacios y un salto de línea
 
 Al renderizarlo vemos el efecto que tiene
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/markdown-02.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/markdown-02.png)
 
 ### Listas
 
@@ -293,7 +293,7 @@ Las **listas sin numeración** se crean con un asterisco `*` al comienzo de la l
 ```
 Se renderizan así:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/markdown-03.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/markdown-03.png)
 
 Podemos crear **listas ordenadas** escribiendo directamente los **números** seguidos de un **punto**
 
@@ -310,7 +310,7 @@ Estos son los puntos a seguir:
 
 Y este es el **renderizado**:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/markdown-04.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/markdown-04.png)
 
 ### Resaltado de texto
 
@@ -325,7 +325,7 @@ Ejemplo de **texto en negrita**
 
 Renderizado:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/markdown-05.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/markdown-05.png)
 
 ### Código
 
@@ -342,7 +342,7 @@ print(f"La variable a vale {a}")
 
 Esto se **renderiza** así:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/markdown-06.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/markdown-06.png)
 
 
 Si tras el los tres apóstrofos iniciales indicamos el lenguaje de programación usado, se realizará un resaltado de sintáxis básico. Así, como el código anterior es python, lo podríamos poner así:
@@ -358,7 +358,7 @@ print(f"La variable a vale {a}")
 
 y se **renderizaría** así:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/markdown-07.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/markdown-07.png)
 
 También podemos insertar **código dentro de la línea**, poniéndolo entre apóstrofos (`)
 
@@ -368,7 +368,7 @@ En python la expresión `print(f" a + b = {2 + 1} ")` produce como resultado `a 
 
 Se **renderiza** así:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/markdown-08.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/markdown-08.png)
 
 ### Enlaces internos y externos
 
@@ -389,7 +389,7 @@ Aquí hay información sobre [los enlaces](#Enlaces) en markdwon
 ```
 Esto es lo que se ve en el renderizado:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/markdown-09.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/markdown-09.png)
 
 ### Imágenes
 
@@ -410,7 +410,7 @@ Las imágenes se introducen en el documento con la siguiente sintáxis: `![](ima
 
 Si tenemos el fichero **Logo-urjc.png** en la misma carpeta donde está guardado este fichero en markdown, el **renderizado** sería el siguiente:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/markdown-10.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/markdown-10.png)
 
 ### Citas
 
@@ -428,7 +428,7 @@ Un par de citas de Isaac Asimov:
 
 Este es el **renderizado**:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/markdown-11.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/markdown-11.png)
 
 ### Tablas
 
@@ -444,7 +444,7 @@ Se pueden hacer **tablas** muy **básicas**. El **formato** es el que utilizaria
 
 El renderizado queda así:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/markdown-12.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/markdown-12.png)
 
 Esta es otra tabla que incluye **texto** y **enlaces**. Fijate que la cantidad de espacios usados no influye. Las celdas pueden estar descuadradas. Es el renderizador el que dibuja la tabla con el tamaño exacto:
 
@@ -458,7 +458,7 @@ Esta es otra tabla que incluye **texto** y **enlaces**. Fijate que la cantidad d
 
 Al **renderizarlo** queda así:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/markdown-13.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/markdown-13.png)
 
 ### Fórmulas matemáticas
 
@@ -525,27 +525,27 @@ Que se genera con esta sintáxis:
 
 En visual studio Code podemos escribir muy fácilmente documentos en markdown y renderizarlos. Para probar su funcionamiento abrimos el proyecto **LTAW-PRACTICAS** que ya tenemos creado y abrimos el fichero **README.md** dentro de la **carpeta P0**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/vscode-01.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/vscode-01.png)
 
 En la superior derecha vemos un icono (Open preview to the side) para abrir una **previsualización** del fichero markdown que está abierto. Lo pulsamos y vemos el **renderizado del REAME.md**. Si hemos hemos los ejercicios de la **práctica 0-1**, saldrá algo parecido a esto:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/vscode-02.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/vscode-02.png)
 
 Creamos un archivo nuevo: **S1.md**, dentro de la **carpeta P0**, donde practicaremos con el markdown. En él vamos a escribir los ejemplos que se han visto en el apartado anterior. En la parte inferior derecha vemos que pone: **Markdown**. Como hemos guardado el fichero con la extensión **.md**, VSCode sabe que es markdwon, y por tanto se activa el resaltado de sintaxis y todas las opciones disponibles para trabajar con markdown
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/vscode-03.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/vscode-03.png)
 
 Abrimos la **previsualización** y **ocultamos** la parte izquierda donde está el explorador:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/vscode-04.gif)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/vscode-04.gif)
 
 El previsualizador se **actualiza** según añadimos el código markdown, lo que resulta muy útil. Empezamos definiendo un **encabezado** y **escribiendo** un texto
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/vscode-05.gif)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/vscode-05.gif)
 
 y ahora vamos **añadiendo** todos los elementos descritos en la sección anterior, para **aprender** y **practicar** (Se deja como ejercicio). El documento final será parecido a este:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/vscode-06.gif)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/vscode-06.gif)
 
 ## Generar un fichero PDF a partir de Markdown
 
@@ -553,15 +553,15 @@ A partir de un documento en **markdown** se pueden generar documentos en **PDF**
 
 Para instalarla nos vamos a parte de las **extensiones** en VSCode y escribirmos **Markdown** en el buscador. Seleccionamos **Markdown PDF** y le damos a **install**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/vscode-07.gif)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/vscode-07.gif)
 
 Abrimos el documento S1.md y pulsamos con el botón derecho del ratón. Se nos desplegará un menú que tiene las opciones para exportar a los diferentes formatos. Pinchamos en **Export (PDF)**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/vscode-08.gif)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/vscode-08.gif)
 
 Al cabo de unos segundos se nos habrá generado el fichero **S1.pdf**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/vscode-09.gif)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/vscode-09.gif)
 
 ## Líneas futuras
 
@@ -605,7 +605,7 @@ Dado este documento descrito en **SGML**, usando el tipo de documento **urjc_ml*
 
 Este arbol representa la **estructura** del tipo de documento **universidad**, que está definido en el archivo llamado **universidad.dtd**. Los **nombres de las etiquetas** de cada elemento del árbol están escritos en los nodos. Estos **nombres son válidos** y se encuentra definidos dentro del **documento DTD**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/Ejercicio-02-1.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/Ejercicio-02-1.png)
 
 * **a)** Escribe el documento en SGML que representa esa estructura
 * **b)** ¿Cuántos elementos contenedores hay? Indica sus nombres
@@ -616,7 +616,7 @@ Este arbol representa la **estructura** del tipo de documento **universidad**, q
 
 Este arbol representa la **estructura** del tipo de documento **generic**, que está definido en el archivo llamado **generic.dtd**. Los **nombres de las etiquetas** de cada elemento del árbol están escritos en los nodos. Estos **nombres con válidos** y se encuentra definidos dentro del **documento DTD**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S01/Ejercicio-03-1.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/Ejercicio-03-1.png)
 
 * **a)** Escribe el documento en SGML que representa esa estructura
 * **b)** ¿Cuantos elementos hay en total?

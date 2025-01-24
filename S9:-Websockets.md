@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S09/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Portada/Portada.png)
 
 # Sesión 9: Websockets
 * **Tiempo**: 2h (50 + 50min)
@@ -56,35 +56,35 @@ Los **websockets** nos permiten tener comunicación **bidireccional** y **full-d
 
 * **Sistemas de monitorización**: Un servidor nos envía datos sobre el estado de lo que estamos monitorizando: alarmas, sensores, pacientes, máquinas, la bolsa...
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S09/Images/intro-01-monitorizacion.jpg)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Images/intro-01-monitorizacion.jpg)
 (Fuente: [collectdViewer](http://bergmans.com/WebSocket/collectdViewer.html))
 
 * **Chat Web**: Múltiples usuarios enviándose mensajes entre ellos, desde sus navegadores
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S09/Images/intro-02-chat.png)  
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Images/intro-02-chat.png)  
 
 (Fuente: [Socket.io](https://socket.io/demos/chat/))  
 
 * **Juegos multijugador**: Todos los juegadores ven en tiempo real lo que hacen los demás
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S09/Images/intro-03-juego.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Images/intro-03-juego.png)
 
 (Fuente: [Dinahmoe-Plink](http://labs.dinahmoe.com/plink/))  
 
 * **Pizarra interactiva multiusuario**: Todos los usuarios pueden pintar en la pizarra, y ven lo que el resto está dibujando
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S09/Images/intro-04-pizarra.png)  
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Images/intro-04-pizarra.png)  
 (Fuente: [Socket.io](https://socket.io/demos/whiteboard/))  
 
 ### Arquitectura
 
 **Todas** estas aplicaciones tienen una **arquitectura Cliente-servidor**. Hay un **servidor web** al que se conectan todos los clientes. Este servidor envía la **interfaz web** (html, css, imágenes, javascript...) a todos los clientes, mediante **HTTP**. Además, recopila la información que le envían los clientes y se la re-envía al resto de clientes
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S09/Images/intro-05-client-server-1.svg)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Images/intro-05-client-server-1.svg)
 
 Es decir, este servidor contiene las **páginas** para los navegadores (humanos) y ofrece **datos** a las aplicaciones **javascript** que se ejecutan en los clientes. En cada cliente al menos habrá **dos agentes** intercambiando información con el servidor: El **navegador** y la **aplicación Javascript** (que se ejecuta dentro del navegador a su vez)
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S09/Images/intro-06-client-server-2.svg)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Images/intro-06-client-server-2.svg)
 
 La clave está en el **intercambio de datos** entre la **aplicación JS** y el **servidor**
 
@@ -100,7 +100,7 @@ El **protocolo HTTP** estaba inicialmente pensado para solicitar **páginas web*
 
 * **Ciclos de Respuesta/Solicitud**.  Es un protocolo basado en Respuesta/Solicitud. **El servidor no hace nada activamente**. Espera a recibir peticiones y devolver respuestas. Si el servidor dispone de nueva información, **No se la puede entregar al cliente** hasta que éste no le haga **una petición**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S09/Images/intro-07-client-server-3.svg)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Images/intro-07-client-server-3.svg)
 
 * **HTTP es Half-dúplex**. El tráfico sólo fluye en una dirección cada vez. Bien del cliente al servidor (petición) o del servidor al cliente (respuesta). Pero **NO hay comunicación bidireccional simultánea** (Full-Duplex)
 
@@ -117,7 +117,7 @@ Sí, aunque no es ni mucho menos lo óptimo
 
 Ya conocemos una manera en la que nuestros programas Javascript puede realizar **peticiones HTTP** de manera paralela a las que hace el navegador, utilizando **AJAX**. La técnica del **sondeo periódico** consiste en enviar peticiones HTTP regularmente del cliente al servidor
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S09/Images/http-01.svg)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Images/http-01.svg)
 
 Con esto se consigue "casi tiempo real"... pero a costa de **incrementar mucho** el **ancho de banda** usado
 
@@ -125,7 +125,7 @@ Con esto se consigue "casi tiempo real"... pero a costa de **incrementar mucho**
 
 El **cliente** envía una **petición AJAX** al servidor, y se mantiene **abierta** hasta que **haya datos disponibles**. El **servidor** envía la **respuesta** al cliente. El cliente envía otra petición **inmeditamente**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S09/Images/http-02.svg)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Images/http-02.svg)
 
 Se gasta menos ancho de banda ya que el servidor **sólo envía respuestas** cuando hay nuevos **datos disponibles**. La velocidad está **limitada** por el ciclo respuesta-petición-respuesta
 
@@ -133,7 +133,7 @@ Se gasta menos ancho de banda ya que el servidor **sólo envía respuestas** cua
 
 El estándar [Server-Sent Events](https://en.wikipedia.org/wiki/Server-sent_events) describe cómo los **servidores** pueden **enviar datos directamente al cliente**, una vez que se ha establecido la **conexión inicial**. El cliente envía un mensaje para establecer la conexión y a partir de ahí el servidor envía respuestas cada vez que tiene datos disponibles. Esta conexión permancece abierta. 
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S09/Images/http-03.svg)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Images/http-03.svg)
 
 Se utiliza para hacer *streaming*. El inconveniente es que la comunicación es **unidireccional**: del Servidor al Cliente. Nos servidría para **aplicaciones de monitorización**, donde el servidor envía constantemente el estado del objeto a monitorizar, pero **NO** para **aplicaciones interactivas** como *chats* o *juegos multijugador*, donde los clientes deben enviar información al servidor
 
@@ -147,11 +147,11 @@ Se utiliza para hacer *streaming*. El inconveniente es que la comunicación es *
 
 Todos los problemas anteriores se solucionan utilizando [WebSockets](https://es.wikipedia.org/wiki/WebSocket). Nos proporcionan un **canal de comunicación bidireccional** y **full-duplex** entre cliente y servidor 
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S09/Images/http-04.svg)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Images/http-04.svg)
 
 PERO sobre un **único Socket TCP**, que se **comparte** con el usado para el **contenido HTTP**. Por ello, **atraviesa** sin problemas los **Firewalls** y **proxies** 
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S09/Images/web-sockets-01.svg)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Images/web-sockets-01.svg)
 
 WebSockets ES UN **PROTOCOLO INDEPENDIENTE**, que utiliza el **mismo puerto HTTP** ya existente. El **servidor web** es el que diferencia entre **HTTP** o **websockets**, atendiendo los mensajes acorde al tipo. Pero para el resto de elementos (proxies, firewalls) son accesos Web normales
 
@@ -182,11 +182,11 @@ Sec-WebSocket-Protocol: chat
 
 El código de respuesta es **101**, que indica que se ha **actualizado** el protocolo a **Websockets**. Es decir, que a partir de ese momento ya se pueden **intercambiar datos** a través de **Websockets**. En este dibujo se muestra el funcionamiento
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S09/Images/web-sockets-02.svg)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Images/web-sockets-02.svg)
 
 Las **tramas del protocolo** WebSockets tienen esta estructura. ¡Sólo tienen una cabecera obligatoria de 2 bytes!
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S09/Images/web-sockets-03.svg)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Images/web-sockets-03.svg)
 
 La **longitud máxima** de datos a enviar es de **64GBytes**
 
@@ -198,7 +198,7 @@ La **segunda trama** es el mismo mensaje pero enviado desde el cliente al servid
 
 La **última trama** es el mismo mensaje del ejemplo 1 pero fragmentado en dos tramas. En el primer fragmento se envía "Hel" y en el segundo "lo". Como va del servidor al cliente no hay máscara
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S09/Images/web-sockets-04.svg)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Images/web-sockets-04.svg)
 
 Con estos ejemplos nos damos cuenta de lo **cortas** que pueden ser las tramas. Esto mismo con el protocolo HTTP implicaría enviar muchísimos más bytes. Websockets es un protocolo **muy eficiente**
 
@@ -206,7 +206,7 @@ Aquí vemos más ejemplos. Las **tramas 4** y **5** se corresponden con tramas d
 
 Las tramas **6** y **7** son mensajes Binarios de envío de datos desde el servidor al Cliente. En la primera se envían 256 bytes. El campo de longitud vale **0x7E** (126) lo que indica que la longitud se debe leer de los 2 siguientes bytes. La la segunda se envían 64KiB. Para ello hay que poner **0x7F** en el campo de la longitud y en los **8** siguientes bytes el **tamaño de los datos**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S09/Images/web-sockets-05.svg)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Images/web-sockets-05.svg)
 
 ### URI para Websockets
 
@@ -319,7 +319,7 @@ Hemos usado los siguientes parámetros:
 
 Al ejecutarlo se **conecta al Websocket** y nos permite **enviar** los **mensajes de texto** que escribamos. Las notificaciones y mensajes recibidos se muestran en azul. En este **pantallazo** vemos un ejemplo de uso:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S09/Images/Ejemplos-01.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Images/Ejemplos-01.png)
 
 ##### NOTA: Instalación y pruebas en los ordenadores del laboratorio LINUX de la URJC:
 
@@ -331,7 +331,7 @@ $ npm install wscat
 
 Y ejecutar fichero `wscat` que se encuentra en el directorio `./node_modules/.bin/`
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S09/Images/Ejemplos-01-bis.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Images/Ejemplos-01-bis.png)
 
 #### Ejemplo 2: Cliente y servidor Websocket con wscat
 
@@ -349,11 +349,11 @@ wscat --slash -P -c localhost:8000
 
 Al lanzaro se conecta al servidor y nos lo notifica. Ahora todo lo que escribamos en el cliente aparecerá en el servidor, y vice-versa. En esta animación lo vemos en funcionamiento:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S09/Images/Ejemplos-02.gif)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Images/Ejemplos-02.gif)
 
 En este **pantallazo** se muestra toda la sesión de pruebas:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S09/Images/Ejemplos-03.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Images/Ejemplos-03.png)
 
 ##### NOTA: Pruebas en los ordenadores del laboratorio LINUX de la URJC:
 
@@ -508,11 +508,11 @@ Connected (press CTRL+C to quit)
 
 Al lanzarlo vemos en el servidor el mensaje de **Conexión establecida**. Escribimos unos **mensajes de prueba** y terminamos escribiendo `/close` 
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S09/Images/Ejemplos-05.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Images/Ejemplos-05.png)
 
 En esta **animación** lo vemos en funcionamiento
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S09/Images/Ejemplos-04.gif)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Images/Ejemplos-04.gif)
 
 #### Ejemplo 4: Cliente en Node.js (línea de comandos)
 
@@ -589,11 +589,11 @@ Mensaje recibido: Mensaje inicial
 
 En este **pantallazo** lo que ocurre. Tras algunos segundos se **cierra el servidor** con **Control-C**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S09/Images/Ejemplos-07.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Images/Ejemplos-07.png)
 
 En esta **animación** lo vemos en funcionamiento:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S09/Images/Ejemplos-06.gif)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Images/Ejemplos-06.gif)
 
 #### Ejemplo 5: Servidor Web + Websockets con express
 
@@ -625,11 +625,11 @@ console.log("Escuchando en puerto: " + PUERTO);
 
 En este **pantallazo** lo vemos en funcionamieto. En el navegador se está accediendo a la página **/test.html**, que incluye código javascript, css y una imagen. Desde dos terminales independientes se tienen **dos clientes** conectados al websocket, enviando mensajes cada 2 segundos
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S09/Images/Ejemplos-08.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Images/Ejemplos-08.png)
 
 En esta **animación** vemos su evolución
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S09/Images/Ejemplos-09.gif)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Images/Ejemplos-09.gif)
 
 #### Ejemplo 6: Cliente de Websockets en el Navegador
 
@@ -701,15 +701,15 @@ Escuchando en puerto: 8080
 
 Ahora desde el navegador nos conectamos a la URL: `localhost:8080/Ej-06.html`. Se envía el mensaje inicial, y el servidor hace eco. Apretamos el botón 3 veces, para enviar tres mensajes adicionales. Esto es lo que vemos:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S09/Images/Ejemplos-10.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Images/Ejemplos-10.png)
 
 En esta **animación** lo vemos en funcionamiento:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S09/Images/Ejemplos-11.gif)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Images/Ejemplos-11.gif)
 
 Si abrimos la pestaña **Network** de las herramienas del desarrollador para ver todas las peticiones realizadas, observamos que efectivamente ha habido una petición realizada desde Ej-06.js para conectarse a los websockets. El código devuelto es **101**, que indica que la conexión es correcta
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S09/Images/Ejemplos-12.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Images/Ejemplos-12.png)
 
 Sin embargo, ya **NO** veremos las peticiones que se realizan al pulsar el botón, ya que van por la **nueva conexión TCP** creada y que ya no está relacioanda con el protocolo HTTP (el navegador NO la ve)
 
@@ -906,11 +906,11 @@ Desde el navegador nos conectamos al recurso `localhost:8080/Ej-07.html`. Se env
 
 En este **pantallazo** vemos el resultado:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S09/Images/socket-io-02.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Images/socket-io-02.png)
 
 Y en esta **animación** lo vemos en acción. Aquí sólo estamos utilizando un cliente, pero te puedes conectar desde varios clientes a la vez (otras pestañas, el móvil...)
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S09/Images/socket-io-01.gif)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Images/socket-io-01.gif)
 
 ### Ejemplo 8: Mensajes y eventos
 
@@ -1055,7 +1055,7 @@ console.log("Escuchando en puerto: " + PUERTO);
 
 En esta **Animación** lo vemos en funcionamiento
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S09/Images/socket-io-03.gif)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Images/socket-io-03.gif)
 
 ### Ejemplo 9: Mini-chat
 
@@ -1175,7 +1175,7 @@ console.log("Escuchando en puerto: " + PUERTO);
 
 En esta **Animación** vemos la **consola del servidor** y **tres clientes** en los navegadores. Lo que escribe uno lo reciben todos los demás
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S09/Images/socket-io-04.gif)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Images/socket-io-04.gif)
 
 ¡¡Tenemos un mini-chat!!
 

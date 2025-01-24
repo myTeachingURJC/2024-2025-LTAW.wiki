@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L11/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L11/Portada/Portada.png)
 
 # Sesión Laboratorio 11: Práctica 4-1
 
@@ -33,7 +33,7 @@ Para **practicar con Electron** vamos a convertir el **servidor de chat** de la 
 
 El servidor tiene una **interfaz gráfica** donde nos muestra información: los últimos mensajes que se han enviado, el número de usuarios conectados, etc...  Este es el aspecto de un prototipo de ejemplo:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L11/Images/intro-01.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L11/Images/intro-01.png)
 
 ## Práctica 4 (ESPECIFICACIONES)
 
@@ -60,7 +60,7 @@ Puedes incluir las mejoras que consideres (¡Imaginación al poder!). No olvides
 
 Este es un pantallazo de otro servidor de chat en el que se incluye la URL en un código QR:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L11/Images/intro-02.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L11/Images/intro-02.png)
 
 ### EVALUACION
 * **Puntuación total**: 2 ptos
@@ -87,7 +87,7 @@ Para desarrollar esta práctica se proponen los siguientes ejercicios:
 
 ### Ejercicio 1
  
-Prueba todas las versiones de la aplicación de prueba (versión 1 - versión 10) mostradas en la [sesión 10 de teoría](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S10:-Electron). El objeto es que pruebes y aprendas cómo funciona Electron
+Prueba todas las versiones de la aplicación de prueba (versión 1 - versión 10) mostradas en la [sesión 10 de teoría](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki/S10:-Electron). El objeto es que pruebes y aprendas cómo funciona Electron
 
 ### Ejercicio 2
 
@@ -123,7 +123,7 @@ Ya lo tienes todo listo. Haz los retoques finales e implementa las mejoras optat
 
 ## Resumen de tareas a realizar
 
-- [ ] Haz todos los ejemplos mostrados en la [sesión 10 de teoría](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S10:-Electron)  
+- [ ] Haz todos los ejemplos mostrados en la [sesión 10 de teoría](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki/S10:-Electron)  
 - [ ] Haz los ejercicios 2 - 6 de esta sesión de prácticas
 
 ## Conclusiones

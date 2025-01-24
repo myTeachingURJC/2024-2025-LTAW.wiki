@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S05/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S05/Portada/Portada.png)
 
 # Sesión 5: JSON
 * **Tiempo**: 2h (50 + 50min)
@@ -46,7 +46,7 @@ El **protocolo HTTP** nació para servir **páginas web**, que están pensadas p
 
 Sin embargo, HTTP también se usa para que las **aplicaciones** intercambien **datos** con el **servidor**. Así, los servidores atienden tanto peticiones para **humanos** (páginas web) como peticiones para **aplicaciones** (servicios web)
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S05/Images/intro-01.svg)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S05/Images/intro-01.svg)
 
 El **intercambio** de datos entre las **aplicaciones** y el servidor se realiza mediante **formatos** que permiten estructurar estos datos, como **XML** o **JSON**. Recordemos que el protocolo HTTP intercambia **mensajes de texto**. Tanto XML como JSON utilizan texto
 
@@ -58,7 +58,7 @@ Vamos a ver algunos **ejemplos** de **acceso a los datos** ofrecidos por los ser
 
 Vamos a acceder a **nuestros datos en Github**. Por un lado podemos acceder a ellos como **Humanos**, a través de la **página web de usuario**. En mi caso es a través de esta URL: <https://github.com/Obijuan>
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S05/Images/Intro-01.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S05/Images/Intro-01.png)
 
 La **URL** para **acceder** directamente a los **datos** es esta: <https://api.github.com/users/Obijuan>. Como ejemplo hacemos una petición con **curl**
 
@@ -110,19 +110,19 @@ El servidor nos ha devuelto los datos en **formato JSON**. Si examinamos las **c
 curl -i https://api.github.com/users/Obijuan
 ```
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S05/Images/Intro-02.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S05/Images/Intro-02.png)
 
 Esto mismo lo podemos hacer desde el **navegador**. El **firefox** tiene un modo que permite ver los **datos JSON** recibidos. Si escribimos la **URL de acceso a los datos** obtendremos lo siguiente:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S05/Images/Intro-03.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S05/Images/Intro-03.png)
 
 **¡¡ESTO NO ES UNA PÁGINA WEB!!** Es un modo resaltado que tiene Firefox para ver los ficheros JSON devueltos por el servidor. Si pinchamos en la pestaña **Raw Data** veremos el **fichero JSON en crudo**:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S05/Images/Intro-04.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S05/Images/Intro-04.png)
 
 También podemos acceder a las cabeceras los mensajes HTTP intercambiados, pinchando en la pestaña **Headers**. Ahí vemos que efectivamente hemos recibido datos en **formato JSON**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S05/Images/Intro-05.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S05/Images/Intro-05.png)
 
 Puedes encontrar más información sobre la API de Github en este enlace: <https://docs.github.com/en/rest>
 
@@ -130,18 +130,18 @@ Puedes encontrar más información sobre la API de Github en este enlace: <https
 
 Existen servidores que **recopilan datos** sobre el **tiempo** y ofrecen **servicios web** para que nuestras aplicaciones los puedan utilizar (Por ejemplo en los teléfonos móviles). En la mayoría de ellos hay que utilizar una **API-KEY** (hay que registrarse, y consigues la API-KEY). Pero hay algunos muy sencillos que no la requieren. Uno de ellos es  [wttr.in](https://github.com/chubin/wttr.in) (Github). Por ejemplo, para ver el tiempo en madrid podemos acceder a esta URL: [https://wttr.in/madrid?0](https://wttr.in/madrid?0)
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S05/Images/Intro-06.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S05/Images/Intro-06.png)
 
 Sin embargo, si nos conectamos a esta URL: <https://wttr.in/madrid?0&format=j1> obtenemos directamente los datos en JSON
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S05/Images/Intro-07.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S05/Images/Intro-07.png)
 
 
 ### Genoma humano
 
 El [Proyecto Ensembl](https://www.ensembl.org/index.html) contiene el gnome completo de varios vertebrados, incluidos los humanos. Accediendo a sus páginas web se pueden hacer búsquedas de los genes. Por ejemplo, en esta captura se muestran la página con información sobre el [gen humano FRAT1](https://www.ensembl.org/Homo_sapiens/Gene/Summary?db=core;g=ENSG00000165879;r=10:97319271-97321915)
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S05/Images/Intro-09.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S05/Images/Intro-09.png)
 
 Ensembl tiene una enorme **base de datos** con muchísima información a la que se puede acceder vía **páginas web** (para humanos) o bien hacer búsquedas a través de **sus web services** (aplicaciones). Aquí puedes encontrar la [API completa](https://rest.ensembl.org/), que es pública
 
@@ -151,20 +151,20 @@ Este es un ejemplo de petición, en el que se obtienen las 100 primeras bases de
 https://rest.ensembl.org/sequence/id/ENSG00000165879?content-type=application/json;end=100
 ```
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S05/Images/Intro-10.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S05/Images/Intro-10.png)
 
 ### Otros servicios
 
 Mucha gente en internet tiene **pequeños servidores** que ofrecen servicios. La mayoría de ellos son simples experimentos que han hecho para aprender. Algunos de estos servicios son muy útiles para aprender a hacer tus propias aplicaciones que acceden a información remota
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S05/Images/Intro-11.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S05/Images/Intro-11.png)
 
 * **Chistes sobre Chuck Norris**: API: <http://www.icndb.com/api/>. Colección de chistes cortos sobre Chuck Norris, en inglés. Estos son algunos ejemplos:
   * <http://api.icndb.com/jokes/count>: Leer la cantidad de chistes disponibles en la base de datos
   * <http://api.icndb.com/jokes/random>: Obtener un chiste aleatorio
 * **Imágenes de gatos**: <https://aws.random.cat/meow>. Los gatos han sido los grandes impulsores de Internet. Accediendo a este servicio se obtiene una imagen aleatoria de gatos (Devuelve la URL de la foto)
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S05/Images/Intro-12.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S05/Images/Intro-12.png)
 
 ## El formato JSON
 
@@ -283,11 +283,11 @@ Todos estos son **ejemplos** de ficheros json válidos, que contienen **1 objeto
 
 El VSCode hace el **análisis sintáctico** de los **ficheros json** sobre la marcha, por lo que resulta muy útil. En este pantallazo vemos un ejemplo de un fichero json que contiene un objecto con las propiedades **nombre** y **posición**. Esta última es a su vez otro objeto
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S05/Images/json-vscode-01.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S05/Images/json-vscode-01.png)
 
 En la pestaña de OUTLINE vemos su estructura. Sabemos que es un **fichero bien formado** porque no hay elementos en rojo en esta estructura. Si ahora cometemos un error, lo que aparece es esto:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S05/Images/json-vscode-02.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S05/Images/json-vscode-02.png)
 
 En el editor está resaltado en **rojo** la **propiedad x**. Si ponemos el cursos encima nos indica la causa del error: Las propiedades deben estar siempre entre comillas. También vemos en la parte del esquema (OUTLINE) que hay elementos en rojo: hay errores
 
@@ -331,7 +331,7 @@ Y este es el archivo **JSON**:
 ```
 Si los ponemos en **paralelo** se comparan mejor. La relación es prácticamente uno a uno
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S05/Images/json-xml-01.svg)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S05/Images/json-xml-01.svg)
 
 Las **principales diferencias** son:
 
@@ -512,7 +512,7 @@ Los **clientes HTTP** se crean muy fácilmente en nodo, usando el módulo http/h
 
 ### Ejemplo 5: Cliente para obtener la temperatura de madrid
 
-El siguiente programa es un cliente que se conecta a la URL de **metaweather** que vimos en la sección [Accediendo a la información meteorológica](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S5:-JSON#accediendo-a-informaci%C3%B3n-meteorol%C3%B3gica)
+El siguiente programa es un cliente que se conecta a la URL de **metaweather** que vimos en la sección [Accediendo a la información meteorológica](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki/S5:-JSON#accediendo-a-informaci%C3%B3n-meteorol%C3%B3gica)
 
 Los datos recibidos, si la petición es correcta, se reciben por el stream de entrada y se van almacenando en la variable data. Cuando se ha terminado de recibir todos los datos convierte a variable y se accede a los campos de la estructura para obtener el lugar, la temperatura y la hora:
 

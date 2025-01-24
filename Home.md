@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/Portada/Portada.svg)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/Portada/Portada.svg)
 
 # Información
 
@@ -56,7 +56,7 @@
 
 # Licencia
 
-[![](https://github.com/myTeachingURJC/2023-2024-LTAW/blob/main/Portada/CC_BY-SA_icon.png)](https://creativecommons.org/licenses/by-sa/4.0/deed.en)  
+[![](https://github.com/myTeachingURJC/2024-2025-LTAW/blob/main/Portada/CC_BY-SA_icon.png)](https://creativecommons.org/licenses/by-sa/4.0/deed.en)  
 
 # Enlaces
 

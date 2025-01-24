@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/Portada/Portada.png)
 
 # Sesión Laboratorio 1: Práctica 0-1
 
@@ -54,7 +54,7 @@
 
 Las **herramientas** que usaremos serán el [navegador Firefox](https://www.mozilla.org/es-ES/firefox/), el [entorno de desarrollo VSCode](https://code.visualstudio.com/) y [Github](https://github.com)
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/herramientas-01.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/herramientas-01.png)
 
 ## Preparando el entorno de Github
 
@@ -62,15 +62,15 @@ Las **herramientas** que usaremos serán el [navegador Firefox](https://www.mozi
 
 Esta es una imagen de mi página de usuario de github:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/github-01.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/github-01.png)
 
 * **Prepara el respositorio de trabajo**. En este repositorio es donde irás haciendo las prácticas. Lo debes crear a partir de este repositorio **plantilla**: [LTAW-plantillas](https://github.com/myTeachingURJC/LTAW-plantillas). Entra en su web y pincha en el botón verde que dice **Use this template**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/github-02.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/github-02.png)
 
 Como nombre del repositorio pon este **LTAW-Practicas** (¡¡ESPECIFICACIÓN!!). Añade una **descripción** y pincha en el botón verde: **Create Repository from Template**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/github-03.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/github-03.png)
 
 En unos segundos se te creará un repositorio en **tu cuenta de github** con la estructura del repositorio plantilla
 
@@ -78,7 +78,7 @@ En unos segundos se te creará un repositorio en **tu cuenta de github** con la 
 
 Este es el que se me acaba de crear a mí, como usuario Obijuan, y es el que usaré para enseñaros los ejemplos. A vosotros os aparecerá lo mismo pero con vuestro nombre de usuario:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/github-04.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/github-04.png)
 
 Este será tu **repositorio OFICIAL donde hacer las prácticas**. En tu cuenta de Github puedes tener los repositorios que quieras y puedes hacer todas las pruebas que quieras, pero es en ESTE REPOSITORIO donde deberás desarrollar tus prácticas. Es el que se usará para **tu evaluación**
 
@@ -134,18 +134,18 @@ Es un IDE que está **muy extendido**, y lo usan **muchos desarrolladores**, por
 
 * Entra en la [página principal de VSCODE](https://code.visualstudio.com/)
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/VSCode-01.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/VSCode-01.png)
 
 * **Descárgate** el Ejecutable para tu plataforma
 * **Instala** el entorno
 
 Si usas **Ubuntu**, lo puedes instalar muy fácilmente desde el menú de **Ubuntu Software** (tienda de aplicaciones). Busca vscode e instálalo
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/VScode-02-ubuntu.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/VScode-02-ubuntu.png)
 
 * **Arranca VScode**. Si pulsas en el **menú Help/About** podrás ver la versión instalada, y el sistema operativo
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/VSCode-04.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/VSCode-04.png)
 
 La versión que se nos ha instalado es la **1.74.3**. Utilizaremos **esa o una superior** (hay releases con mucha frecuencia)
 
@@ -159,47 +159,47 @@ El repositorio **LTAW-Practicas** está alojado en github, que se encuentra en a
 
 Para clonar el respositorio **necesitamos obtener su URL**. Desde el **navegador**, Nos vamos a la **página principal del repositorio**, que en mi caso sería esta:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/VScode-05-github-clone-1.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/VScode-05-github-clone-1.png)
 
 (**NOTA**. Asegúrate que es TU REPOSITORIO!!  ¡¡NO CLONES EL MIO!! No hay nada que te impida clonarte mi repo, o el de otro estudiante, pero como NO es tu repositorio, NO tendrás permisos para subir ficheros)
 
 Pinchamos en el botón verde que pone **CODE**:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/VScode-05-github-clone-2.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/VScode-05-github-clone-2.png)
 
 La **URL** de nuestro repo se queda **copiada**.
 
 Ahora nos vamos al **VSCode** y pinchamos en el botón de la barra lateral izquierda que dice **Source Control**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/VScode-07-github-clone-3.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/VScode-07-github-clone-3.png)
 
 Y se nos desplegará una ventana lateral. Como queremos obtener el proyecto desde github, pinchamos en el botón AZUL que pone "Clone Repositoriy"
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/VScode-08-github-clone-4.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/VScode-08-github-clone-4.png)
 
 Se nos abre una entrada en la parte superior para que insertemos la URL de nuestro repositorio, la que habíamos copiado antes
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/VScode-09-github-clone-5.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/VScode-09-github-clone-5.png)
 
 La pegamos pulsando el **botón derecho + Paste**, o bien con el atajo **Ctrl-V**. Para el caso de mi URL, lo que aparecerá será esto (pero a tí te aparecerá otra URL, con el nombre de tu usuario de github)
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/VScode-10-github-clone-5.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/VScode-10-github-clone-5.png)
 
 Y pulsamos ENTER. Se nos abrirá otra ventana para indicar la carpeta donde queremos que se clone el repositorio. Utiliza la carpeta con el nombre que quieras, donde suelas dejar las prácticas de tus asignaturas. En este ejemplo yo he elegido la carpeta Prácticas que está en mi Home (En mi caso es una carpeta vacía, pero podría tener cosas dentro. NO hay problema)
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/VScode-11-github-clone-6.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/VScode-11-github-clone-6.png)
 
 Pulsa en la opción que dice "**Select Repository Location**"
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/VScode-12-github-clone-7.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/VScode-12-github-clone-7.png)
 
 Se **baja el contenido del repositorio** y se guarda en la carpeta que le has indicado. En la parte inferior te indica si quieres **abrir este proyecto** para empezar a trabajar. No hace falta abrirlo, se podría hacer después, pero en nuestro caso sí queremos trabajar. Así que pinchamos en **OPEN**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/VScode-12-github-clone-7-bis.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/VScode-12-github-clone-7-bis.png)
 
 Ahora nos pregunta si con fiamos de los autores de ese proyecto. Le decimos que sí, pinchando en **YES, I Trust the Authors**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/VScode-13-github-clone-8.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/VScode-13-github-clone-8.png)
 
 ¡Ya tenemos el proyecto bajado de github, abierto, y listo para trabajar! En la parte de la izquierda vemos las carpetas
 
@@ -209,11 +209,11 @@ Es importante tener en la cabeza que ahora **tenemos 2 repositorios**: uno está
 
 Vamos a hacer nuestros **primeros cambios** en el proyecto local. Desplegamos la **carepta P0** y pinchamos en el fichero **README.md** para que se nos abra en la parte derecha del VSCode:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-01.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-01.png)
 
 Ahora escribimos una línea de texto, por ejemplo "Probando el VSCode..."
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-02.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-02.png)
 
 Vemos lo que ha ocurrido. En la parte superior izquierda nos aparece un "1" en azul. Esto nos está indicando que hay un fichero modificado, que NO SE HA GUARDADO. En la derecha del README.md vemos un punto blanco: lo mismo, nos indica que este fichero está SIN GRABAR a fichero
 
@@ -221,7 +221,7 @@ En la parte izquierda del texto que hemos introducido nos aparecen una **línea 
 
 Ahora grabamos el fichero, bien desde la opción **File/Save** o bien pulsando el atajo **Ctrl-S** (modo pro). Al hacerlo vemos los siguientes cambios:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-03.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-03.png)
 
 La **línea vertical verde** sigue estando: nos indica que esas dos líneas son nuevas, y que no estaban en la versión anterior. Las hemos añadido (igual que antes). Las notificaciones anteriores han desaparecido porque ahora ya **no hay ningún archivo sin grabar**
 
@@ -229,7 +229,7 @@ Aparece una notificación nueva en la parte izquierda ("1"). Esto nos indica que
 
 Pinchamos en el icono que tiene la notificación, en la parte izquierda (SOURCE CONTROL). Aquí nos aparecen ahora s**ólo los ficheros con los cambios** con respecto a la versión anterior. No vemos el resto de fichero, sólo los modificados. En este caso sólo hay 1 modificado: README.md
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-04.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-04.png)
 
 ### Guardando el cambio en el repositorio local (commit)
 
@@ -237,25 +237,25 @@ Imaginemos que el cambio que hemos hecho es correcto, y lo queremos almacenar en
 
 * En una **primera fase** seleccionamos el fichero modificado como candidato a ser parte de la siguiente versión. Para ello pinchamos en el **botón +** que está a su derecha:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-05.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-05.png)
 
 Al hacerlo el fichero seleccionado **pasa a la parte superior**. Ahí es donde podemos ver todos los **ficheros que hemos aceptamos** para formar parte de la siguiente versión. En nuestro ejemplo sólo tenemos el fichero README.md de la carpeta P0:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-06.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-06.png)
 
 * En la **segunda fase** lo añadimos al **repositorio local**: es la operación que se conoce como **commit**
 
 Escribimos un **comentario** en la parte superior indicando qué es lo nuevo que hay en esta versión. Es obligatorio escribir siempre un mensaje por cada aportación realizada (commit). Por ejemplo ponemos: "**Mi primera modificación de un fichero**"
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-07.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-07.png)
 
 Y ahora pulsamos el botón superior de check (commit). Así es como se nos quedará la ventana: 
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-08.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-08.png)
 
 Nos está indicando que NO hay ficheros modificados con respecto a la última versión en el repostiorio. Es decir, que está todo actualizado. Pinchamos en el **icono superior izquierdo** (Explorer) para volver a la vista original de nuestro proyecto. Ahora no hay ningún fichero de color Naranaja
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-09.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-09.png)
 
 Si nos fijamos en la parte inferior izquierda, ha aparecido un símbolo nuevo que antes no estaba. Nos está indicando que **en nuestro repositorio local hay un cambio** (un commit) nuevo con respecto a lo que hay en el **repositorio remoto**. Es decir, que **NO están sincronizamos**
 
@@ -265,19 +265,19 @@ Podemos trabajar en local todo lo que queramos, añadiendo los commits necesario
 
 Lo potente de trabajar con los repositorios es que poder **ver la historia completa de cada fichero** de nuestro proyecto, desde que fue creado hasta la versión actual. Como acabamos de hacer un cambio, vamos a echar un vistazo a su historia. Seleccioamos el fichero **READM.md** de la **práctica P0** y en la parte inferior desplegamos la opción que pone **TIMELINE**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-10.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-10.png)
 
 Vemos los comentarios de los cambios introducidos, ordenados de más antiguo a más reciente, estando el más antiguo en la parte inferior. El fichero fue creado en el commit que tiene por comentario **initial commit** y luego fue modificado en **Mi primera modificación de un fichero**. Si pasamos el ratón por encima nos aparece más información sobre el commit en cuestión:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-11.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-11.png)
 
 Y si hacemos click en el commit en cuestión, en la parte derecha del VSCode se muestran los cambios: En la izquierda se encuentra el **fichero ANTES** de haber realizado el **Commit**, y en la derecha el **cambio introducido** por ese commit:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-12.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-12.png)
 
 Si pulsamos por ejemplo en el **commit inicial**, vemos los cambios introducidos:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-13.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-13.png)
 
 No había ninguna línea (por eso está en rojo la línea 1: no existía) y se han introducido dos líneas de texto, la 1 y la 2
 
@@ -293,66 +293,66 @@ Para seguir practicando, vamos a hace un segundo cambio, en el mismo fichero: RE
 
 Lo guardamos y hacemos el commit. En esta **animación** se muestra el proceso completo:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-14.gif)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-14.gif)
 
 Tras los cambios esto es lo que veremos en la ventana. En la parte inferior, en el historial, vemos que aparece el comentario de este último commit:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-15.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-15.png)
 
 ### Sincronizando los repositorios la primera vez
 
 En la parte inferior izquierda de la ventana de VSCode vemos que hay 2 commits que están en el repositorio LOCAL pendientes de subirse al repositorio REMOTOR. Es decir, que ambos repositorios no están sincronizados
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-16.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-16.png)
 
 La operación de llevar los cambios del repositorio LOCAL al REMOTO se denomina **push**. **La primera vez que realizamos esta sincronización** el proceso es diferente, ya que la aplicación VSCode **NO TIENE AUTORIZACIÓN** para acceder a tu cuenta de Github. Esta primera vez el proceso es más lento, pero las demás veces será muy rápido:
 
 Para indicar que queremos **sincronizarnos** pulsamos con el ratón en **botón de sincronización**, indicado en el dibujo anterior. Antes de pulsar, si simplemente dejamos el ratón encima, nos aparecerá más información:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-17.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-17.png)
 
 Nos indica que hay dos commits pendientes de subir (push). Antes de subirlos vamos a comprobar **a qué cuentas estamos conectados**. Como es la primera vez, no nos saldrá **ninguna**. Pinchamos en el **icono** que está encima del del ajuste, en la parte inferior izquierda:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-18.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-18.png)
 
 Y efectivamente nos indica que no estamos conectado (You are not sign in into any accounts). Esta será la opción que comprobaremos para ver si la conexión está activada o no
 
 Ahora pinchamos en el **icono de sync**. Nos sale una advertencia diciendo que VSCode se quiere conectar a github
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-19.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-19.png)
 
 Pulsamos en "Allow" para que se conecte. En el navegador (Firefox) nos aparecerá el siguiente mensaje para indicarnos que VSCode quiere acceder a Github:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-20.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-20.png)
 
 Si todo va bien, nos aparecerá en el navegador el mensaje de que el acceso se ha realizado con éxito, y además en el VSCode aparecerá otra ventana indicando que una extensión se quiere conectar al VSCode. Pinchamos en Open
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-21.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-21.png)
 
 
 ¡Y ya está configurado! A partir de ahora ya no nos pedirá que nos autentiquemos. La ventana de VSCode tendrá esta pinta:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-22.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-22.png)
 
 En la parte inferior el botón de sincronizar estará sin ningún número a su lado, indicando que no ambos repositorios, el local y el remoto, están sincronizados. Y por tanto nuestros cambios los hemos subido al repositorio
 
 Si pinchamos en el **icono de acceso a la cuenta** vemos que ahora ya sí que aparece que estamos conectados:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-23.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-23.png)
 
 Aparecerá tu **nombre de usuario** y la web donde estás conectado (Github)
 
 Para comprobar que efectivamente los cambios se han subido a nuestro repositorio remoto nos vamos al navegador y vemos nuestro repo:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-24.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-24.png)
 
 Aparece el **comentario** del último commit. En la otra parte señala vemos que dice **3 commits**: Son los 3 commits que hay en total en el repositorio. Si pinchamos ahí veremos los comentarios de todos ellos:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-25.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-25.png)
 
 Y por supuesto en el Directorio **P0** veremos nuestro fichero **README.md**:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-26.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-26.png)
 
 ¡Ya sabemos cómo subir nuestras contribuciones al repositorio de github!!
 
@@ -360,11 +360,11 @@ Y por supuesto en el Directorio **P0** veremos nuestro fichero **README.md**:
 
 Una vez que ya estamos autenticados, VSCode recordará nuestras credenciales y el proceso es más rápido. Para comprender el proceso completo, haremos un **tercer cambio**, añadiendo más texto al fichero README.md. Luego haremos el **commit** y finalmente el **push**. Se muestra en esta **animación**:
 
- ![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-27.gif)
+ ![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-27.gif)
 
 El proceso es muy rápido. La grabación del fichero se ha hecho con el atajo **Ctrl-S**. Así es como ha quedado nuestro proyecto:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-28.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-28.png)
 
 ### Descartando cambios
 
@@ -372,19 +372,19 @@ Cada vez que **modificamos** alguno de los ficheros del proyecto nos cambiará a
 
 Añadimos otro cambio al fichero README.md y lo guardamos
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-29.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-29.png)
 
 Entramos en el **Source Control** y localizamos la opción de **rechazar** el cambio: Es una flecha hacia atrás que está a la derecha del README.md:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-30.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-30.png)
 
 Hacemos click. Nos aparece un mensaje de confirmación
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-31.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-31.png)
 
 Pulsamos en **Discard changes**. Y volvemos al estado anterior. Ahora nos diche que NO hay cambios. Es decir, que estamos en la última versión
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-32.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-32.png)
 
 
 ### Añadiendo ficheros al proyecto
@@ -397,69 +397,69 @@ Para **añadir ficheros** a nuestro proyecto primero hay que **crearlos** desde 
 
 **Accedemos** a nuestra **carpeta del proyecto en el sistema** muy fácilmente seleccionando un archivo o carpeta en VSCode y dando a la opción **Open Containing Folder** que aparece al darle al botón derecho del ratón. Por ejemplo, nos ponemos encima de la carpeta P0 y le damos al botón derecho del ratón:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-33.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-33.png)
 
 Al pinchar en **Open Containing Folder** se nos abre el navegador de archivos de nuestro sistema en el directorio que contiene a esa carpeta:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-34.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-34.png)
 
 Ahora podemos navegar entre las carpetas con normalidad. Nos metemos dentro de **P0**:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-35.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-35.png)
 
-y copiamos ahí el fichero [logo-urjc.png](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/Logo-urjc.png) que hemos descargado previamente y que se encuentra en la carpeta de **descargas**:
+y copiamos ahí el fichero [logo-urjc.png](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/Logo-urjc.png) que hemos descargado previamente y que se encuentra en la carpeta de **descargas**:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-36.gif)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-36.gif)
 
 Nos vamos al VSCode y ahí podemos ver el **nuevo fichero**:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-37.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-37.png)
 
 Aparece en **color verde**. Significa que es un **fichero nuevo**, que está en la carpeta del proyecto pero que **NO está guardado en el repositorio**. En su parte derecha vemos que tiene la **letra U** (Untracked). Significa que no se le está haciendo un seguimiento a este fichero, porque no es está en repositorio. Es decir, que no hay control de versiones
 
 Es un **archivo de imagen**. VSCode nos permite verlo. Si pinchamos en el fichero se **visualiza la imagen** en la parte de la derecha:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-38.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-38.png)
 
 #### Añadiendo el fichero al repositorio (commit)
 
 Para incluir este fichero en el respositorio hay que seguir el mismo flujo de trabajo que anteriormente: nos vamos a CONTROL SOURCE y pinchamos en el botón de + para aceptar este fichero como una **contribución**:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-39.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-39.png)
 
 Al hacerlo pasa a la parte superior, para indicar que se va a añadir en el próximo commit. En su derecha aparece una **A**. Esto nos indica que es un fichero que se va a **AÑADIR al repositorio**: antes no estaba
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-40.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-40.png)
 
 Ahora hacemos el **commit** como ya sabemos: Escribimos un comentario y pulsamos en commit (O le damos al Ctrl-Enter)
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-41.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-41.png)
 
 Y **sincronizamos** con el repositorio remoto. Una vez terminado, así es como nos queda VSCode:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-42.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-42.png)
 
 Desde el navegador vemos que el fichero ya está subido al **repositorio remoto**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-43.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-43.png)
 
 #### Añadiendo un fichero de texto desde VSCode
 
 VSCode es un **editor de texto**, por lo que podemos crear ficheros fácilmente. Nos vamos al menú **File/New** y nos aparece una pestaña en la derecha, con el título de **Untitled-1**, donde podemos escribir. Introducimos un **texto** cualquiera
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-44.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-44.png)
 
 Lo guardamos en el fichero **prueba.txt**, desde el **menú File/Save** o pulsando el atajo **Ctrl-S**. Nos pedirá que introduzcamos el nombre del fichero: **prueba.txt**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-45.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-45.png)
 
 Pinchamos en **Save**. Nos aparece el nuevo fichero **prueba.txt** en verde, dentro de la carpeta P0:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-46.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-46.png)
 
 Ahora lo incluimos en el **repositorio** siguiendo exactamente el mismo flujo de trabajo que antes: Hacemos el **commit** y luego el **push** (sincronización). Una vez hecho, el fichero pasará a tener color blanco y a estar disponible en el **repositorio remoto**:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-47.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-47.png)
 
 ### Eliminando ficheros del repositorio
 
@@ -467,35 +467,35 @@ La **eliminación** de ficheros del repositorio se trata exactametne igual que c
 
 Para practicar añadimos el fichero **tmp.txt** al repositorio, que tiene un texto cualquiera. Hacemos **commit** y **push**. Partimos de este estado:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-48.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-48.png)
 
 El fichero **tmp.txt** lo borramos. Lo podemos hacer desde el **navegador de ficheros** del sistema, o desde el **propio VScode**. 
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-49.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-49.png)
 
 Si lo hemos hecho desde VSCode nos pide **confirmación** de que queremos **borrar el fichero**:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-50.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-50.png)
 
 Pinchamos en **Move to Trash**. El fichero desaparece del proyecto, pero nos aparece una **notificación** en el icono de **SOURCE CONTROL**:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-51.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-51.png)
 
 Nos vamos a la zona de SOURCE CONTROL y nos aparece que hay un cambio: el fichero temp.txt está **tachado** y aparede una **D roja** a su derecha. Quiere decir que **este cambio implica el borrado de este fichero del repositorio**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-52.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-52.png)
 
 Como cualquier otro cambio, lo **aceptamos** dándole al +, por lo que pasa a la parte superior. Ahí introducimos un **comentario** y pulsamos en commit (o Ctrl+Enter)
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-53.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-53.png)
 
 Tras el commit hacemos un push, para **sincronizar los repositorios**. Nuestro fichero **ha desaparecido**, tanto del repositorio local como del remoto. En el **repositorio remoto** vemos el comentario del último commit:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/captura-54.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-54.png)
 
 ## Solucionando problemas de acceso al repositorio
 
-Durante el curso 2023-2024 algunos estudiantes están teniendo problemas para acceder a sus repositorios desde VSCODE: no consiguen autenticarse
+Durante el curso 2024-2025 algunos estudiantes están teniendo problemas para acceder a sus repositorios desde VSCODE: no consiguen autenticarse
 
 Probablemente sus tokens personales de acceso han caducado y necesiten generar unas nuevas
 
@@ -534,8 +534,8 @@ Estos ejercicios hazlos dentro de la **carpeta P0** de tu repositorio **LTAW-PRA
 
 Sube estas dos imágenes al repositorio, cada una con su propio commit:
 
-* a)  Imagen: [Ejercicio2-img1.gif](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/Ejercicio2-img1.gif)
-* b)  Imagen: [Ejercicio2-img2.jpg](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L01/Ejercicio2-img2.jpg)
+* a)  Imagen: [Ejercicio2-img1.gif](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/Ejercicio2-img1.gif)
+* b)  Imagen: [Ejercicio2-img2.jpg](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/Ejercicio2-img2.jpg)
 
 ### Ejercicio 3
 

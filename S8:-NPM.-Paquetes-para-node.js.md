@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S08/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S08/Portada/Portada.png)
 
 # Sesión 8: NPM. Paquetes para Node.js
 * **Tiempo**: 2h (50 + 50min)
@@ -45,7 +45,7 @@ La **comunidad** ha creado muchos **módulos para node**, que no vienen en la in
 
 Node utiliza el [motor de Javascript V8](https://v8.dev/) de Google, que es **software libre** y está implementado en C++. Se pueden acceder a funciones y objetos disponibles en tres tipos módulos: Módulos **internos**, **módulos de Node** y **módulos externos**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S08/Images/modulos-01.svg)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S08/Images/modulos-01.svg)
 
 ### Módulos internos
 
@@ -107,19 +107,19 @@ En el repositorio de npm existen miles de **paquetes**. Lo primero es encontrar 
 
 Si estamos buscando algo podemos utilizar el [Buscador de paquetes npm](https://www.npmjs.com/) situado en la parte superior
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S08/Images/npm-01.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S08/Images/npm-01.png)
 
 Como ejemplo, vamos a buscar algo relacionado con los **códigos QR**. En el buscador escribirmos `qrcode`. Obtenemos 967 paquetes...
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S08/Images/npm-02.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S08/Images/npm-02.png)
 
 La segunda opción parece interesante: **qrcode-terminal**. Nos permite sacar **código QR por el terminal**. Vamos a probarlo. Si pinchamos en el nombre del paquete nos aparece la información sobre el paquete. En el apartado **install** está el comando que hay que usar para instalar este paquete: `npm i qrcode-terminal` (Lo vemos en el próximo apartado)
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S08/Images/npm-03.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S08/Images/npm-03.png)
 
 Si bajamos por la pantalla obtendremos **más información**. Esta documentación depende del desarrollador que ha hecho el paquete, por lo que habrá paquetes con buena informacion y otros con muy mala
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S08/Images/npm-04.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S08/Images/npm-04.png)
 
 ### Instalando paquetes como módulos
 
@@ -133,15 +133,15 @@ npm i qrcode-terminal
 
 En el **terminal** nos aparecerá algo como esto:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S08/Images/npm-05.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S08/Images/npm-05.png)
 
 Tras la instalación, en nuestro directorio de trabajo (npm-test), que inicialmente estaba vacío, habrán aparecido **dos elementos**: la carpeta `node_modules` y el fichero `package-lock.json`
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S08/Images/npm-06.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S08/Images/npm-06.png)
 
 * **node_modules**: Es la carpeta donde se instalan todos los módulos de los paquetes. Si entramos, vemos que se ha creado la carpeta **qrcode-terminal**, y dentro de ella hay más cosas
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S08/Images/npm-07.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S08/Images/npm-07.png)
 
 * **package.json**: Fichero con información sobre nuestro proyecto (Lo editaremos en las siguientes secciones)
 * **package-lock.json**: Describe el árbol de dependencias generado para que en otras máquinas se pueda replicar igual (sin tener que guardar en el repositorio el propio arbol de dependencias)
@@ -156,7 +156,7 @@ qrcode.generate("Holi!");
 
 Esto es lo que obtenemos en el **terminal**:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S08/Images/npm-08.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S08/Images/npm-08.png)
 
 Ha importado correctamente el módulo **qrcode-terminal**
 
@@ -169,7 +169,7 @@ npm r qrcode-terminal
 ```
 Esto es lo que vemos al ejecutarlo:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S08/Images/npm-09.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S08/Images/npm-09.png)
 
 Y si ahora echamos un vistazo observamos que dentro del directorio **node_modules** se ha eliminado la carpeta **qrcode-terminal**
 
@@ -187,7 +187,7 @@ npm i -g qrcode-terminal
 
 Desde la **línea de comandos** podemos ahora ejecutar el comando: `qrcode-terminal "Hola"`
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S08/Images/npm-10.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S08/Images/npm-10.png)
 
 ### Desinstalando paquetes globales
 
@@ -225,7 +225,7 @@ console.log(('En arco iris...').rainbow);
 console.log('Negro sobre blanco...!'.black.bgWhite);
 ```
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S08/Images/color-01.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S08/Images/color-01.png)
 
 # Proyectos en Node.js
 
@@ -290,7 +290,7 @@ console.log("Mi primer proyecto!".yellow);
 
 Lo ejecutamos normalmente. Esto es lo que obtenemos
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S08/Images/proyect-01.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S08/Images/proyect-01.png)
 
 Nuestro primero proyecto ya está listo. Ahora lo subimos al repositorio
 
@@ -298,7 +298,7 @@ Nuestro primero proyecto ya está listo. Ahora lo subimos al repositorio
 
 En este proyecto hola mundo tenemos en total **3 ficheros** y la carpeta **node_modules**. 
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S08/Images/proyect-02.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S08/Images/proyect-02.png)
 
 Sin embargo, la carpeta con **las dependencias**, *node_modules*, **NO HAY QUE SUBIRLA**. Esta carpeta puede llegar a ser muy grande, guardando en ella todas las dependencias de nuestro proyecto, y las dependencias necesarias para que funcionen esas dependencias
 
@@ -312,7 +312,7 @@ node_modules/
 
 De esta forma, git sabrá que ese es un fichero que NO se debe incluir en el control de versiones y nos saldrá en otro color en el VSCODE
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S08/Images/proyect-03.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S08/Images/proyect-03.png)
 
 Cualquier cambio que ocurra dentro del directorio node_modules, no se nos indicará en el VSCode. Es como si ese directorio NO existiese para el repositorio
 
@@ -351,13 +351,13 @@ $ npm start
 
 Esto es lo que nos **aparece en la consola** al hacerlo:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S08/Images/proyect-04.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S08/Images/proyect-04.png)
 
 ## Express: Desarrollo rápido de aplicaciones web
 
 [Express.js](https://www.npmjs.com/package/express) es un paquete de node.js para el **desarrollo rápido** de **aplicaciones web**. Actualmente lo están usando en producción empresas como **Paypal**, **Uber** o **IBM**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S08/Images/express-01.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S08/Images/express-01.png)
 
 Para probar Express en esta sesión vamos a seguir haciendo **ejemplos .js sencillos** (y no proyectos). Por ello instalamos **express** en el directorio de los ejemplos:
 
@@ -366,7 +366,7 @@ npm i express
 ```
 En el **terminal** nos aparecerá esto:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S08/Images/express-02.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S08/Images/express-02.png)
 
 ### Ejemplo 3: Mensaje de bienvenida
 
@@ -405,11 +405,11 @@ Servidor Express corriendo en puerto 8080
 
 En el **navegador** veremos esto:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S08/Images/express-03.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S08/Images/express-03.png)
 
 Si accedemos a cualquier otro recurso, que no está implementado, obtendremos esto:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S08/Images/express-04.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S08/Images/express-04.png)
 
 Express nos ha gestionado los **errores**
 
@@ -445,7 +445,7 @@ console.log("Servidor Express corriendo en puerto " + PORT);
 
 Lo probamos:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S08/Images/express-05.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S08/Images/express-05.png)
 
 ### Ejemplo 5: Páginas estáticas
 
@@ -499,7 +499,7 @@ boton.onclick = () => {
 }
 ```
 
-Y también metemos en el directorio la imagen: [logo-urjc.png](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S08/Ejemplos/public/logo-urjc.png)
+Y también metemos en el directorio la imagen: [logo-urjc.png](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S08/Ejemplos/public/logo-urjc.png)
 
 En el servidor lo único que tenemos que hacer es indicar que el directorio público contiene páginas estáticas. Esto lo hacemos añadiendo esta línea:
 
@@ -544,11 +544,11 @@ console.log("Servidor Express corriendo en puerto " + PORT);
 
 En esta **animación** lo vemos en funcionamiento
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S08/Images/express-01.gif)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S08/Images/express-01.gif)
 
 Y por supuesto, también nos funcionará desde el móvil si nos conectamos a la **IP de la máquina** donde está corriendo el **servidor**:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S08/Images/express-06.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S08/Images/express-06.png)
 
 # Autor
 

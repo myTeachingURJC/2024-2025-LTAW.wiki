@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S07/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S07/Portada/Portada.png)
 
 # Sesión 7: Peticiones AJAX
 * **Tiempo**: 2h (50 + 50min)
@@ -31,7 +31,7 @@
 
 Para lograr que las páginas web sean **más interactivas** se pueden añadir **programas en javascript** que **intercambian** pequeños **trozos de datos** con el **servidor**, en **segundo plano**, mientras el usuario navega normalmente por la página. Un **ejemplo** de esto son las **sugerencias** que nos muestran los buscadores mientras escribimos nuestro elemento a buscar 
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S07/Images/intro-01.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S07/Images/intro-01.png)
 
 En este ejemplo se está buscando a **Chuck Norris** en Google. Antes de terminar de escribirlo, el navegador nos ofrece **sugerencias de posibles búsquedas**. ¿De dónde han salido si todavía no le hemos dado al botón de buscar? El javascript que se ha ejecutado al entrar en la página del buscador es el que realiza estas peticiones al servidor, según vamos escribiendo
 
@@ -45,7 +45,7 @@ Así, el **servidor web** deberá atender a **dos tipos** de peticiones:
 
 El **protocolo** usado en ambos casos es **HTTP**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S07/Images/ajax-01.svg)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S07/Images/ajax-01.svg)
 
 Los datos se devuelven con **estructura**, y se usan formatos como **XML** o **JSON**. Originalmente AJAX estaba diseñado para trabajar con XML, sin embargo, actualmente se maneja con JSON. Es lo que haremos nosotros
 
@@ -143,17 +143,17 @@ const server = http.createServer((req, res) => {
 
 Lo probamos primero desde el navegador, conectándonos a su página principal `localhost:8080`
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S07/Images/servidor-json-01.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S07/Images/servidor-json-01.png)
 
 Ahora pinchamos en el **enlace** y vemos los **datos JSON**:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S07/Images/servidor-json-02.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S07/Images/servidor-json-02.png)
 
 ¡Ya tenemos la parte del servidor lista! Desde cualquier cliente ya tenemos acceso a los productos de la tienda
 
 También lo podemos probar desde **curl**:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S07/Images/servidor-json-03.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S07/Images/servidor-json-03.png)
 
 ### Ejemplo 2: Servidor JSON con carga de ficheros JS
 
@@ -263,7 +263,7 @@ boton_test.onclick = ()=> {
 
 En esta **animación** se muestra su funcionamiento:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S07/Images/Ej-01-anim-1.gif)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S07/Images/Ej-01-anim-1.gif)
 
 Repasemos **todo lo que ha ocurrido** cuando desde el navegador accedemos a nuestro servidor:
 
@@ -591,25 +591,25 @@ Escuchando en puerto: 8080
 
 Ahora desde el **navegador** nos conectamos a la **página principal**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S07/Images/test-ajax-01.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S07/Images/test-ajax-01.png)
 
 En la consola vemos la petición de la página principal (main page) y luego la del **cliente-2.js**. Este javascript se ha ejecutado, y en la consola vemos el mensaje: `Ejecutando Javascript`. El mensaje de error rojo que se ve en la consola es debido a la solicitud del favicon.ico. Lo ignoramos
 
 Al apretar el botón **Test JS** vemos el mensaje `Hola Desde JS!`
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S07/Images/test-ajax-02.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S07/Images/test-ajax-02.png)
 
 Ahora pinchamos en el botón de **Ver productos**.  En la consola vemos que el servidor ha recibido la petición. Y en la consola del navegador vemos el cliente que ha recibido todo correctamente. En la página web aparece la lista de los productos
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/blob/main/S07/Images/test-ajax-03.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/blob/main/S07/Images/test-ajax-03.png)
 
 Si volvemos a apretar en el botón de **Ver productos** se realiza otra petición
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/blob/main/S07/Images/test-ajax-04.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/blob/main/S07/Images/test-ajax-04.png)
 
 En esta animación se muestra el funcionamiento. Al final se cierra el servidor y la petición falla
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S07/Images/test-ajax-05.gif)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S07/Images/test-ajax-05.gif)
 
 ### Ejemplo 4: Petición AJAX con paso de parámetros
 
@@ -632,7 +632,7 @@ En el lado del servidor los parámetros los leemos como ya conocemos:
 
 En este servidor NO hacemos nada con los parámetros, simplemente los **mostramos en la consola** para comprobar que se reciben correctamente
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S07/Images/test-ajax-06.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S07/Images/test-ajax-06.png)
 
 ## Búsqueda de productos con autocompletado
 
@@ -640,15 +640,15 @@ Ya tenemos todo listo para **implementar** la última parte de la práctica 2: *
 
 En esta **animación** se muestra la implementación de un buscador con autocompletado. En la casilla de búsqueda se introduce el producto a buscar. Cada vez que se **introduce** una letra se realiza **una petición AJAX** para solicitar los productos que comienzan por esa cadena
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S07/Images/bucador-01.gif)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S07/Images/bucador-01.gif)
 
 En el **terminal** vemos lo que el servidor recibe y el array con los productos que cumplen esa búsqueda. Este es el array que se envía de vuelta al cliente para que lo muestre debajo de la caja de búsqueda
 
 Los **ficheros** que se corresponden con este ejemplo son: (Están todos en el repositorio)
 
-* **Servidor**: [Ej-05.js](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S07/Ejemplos/Ej-05.js)  
-* **Página principal html**: [Ej-05.html](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S07/Ejemplos/Ej-05.html)
-* **Cliente js**: [cliente-4.js](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S07/Ejemplos/cliente-4.js)  
+* **Servidor**: [Ej-05.js](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S07/Ejemplos/Ej-05.js)  
+* **Página principal html**: [Ej-05.html](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S07/Ejemplos/Ej-05.html)
+* **Cliente js**: [cliente-4.js](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S07/Ejemplos/cliente-4.js)  
 
 Se deja como **ejercicio** que **estudies el código** para que veas cómo funciona y lo puedas implementar en tu tienda de la práctica 2. Aquí se dejan las ideas principales:
 

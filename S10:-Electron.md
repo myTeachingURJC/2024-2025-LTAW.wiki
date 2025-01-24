@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S10/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S10/Portada/Portada.png)
 
 # Sesión 10: Electron
 * **Tiempo**: 2h (50 + 50min)
@@ -40,7 +40,7 @@
 
 [Electron](https://www.electronjs.org/) es un paquete para **node.js** que te permite crear **aplicaciones de escritorio** con **interfaces gráficas** usando las **tecnologías web**: HTML, Javascript y CSS. Las aplicaciones creadas son **multiplataforma**: Linux, macOS y Windows
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S10/Images/Intro-01.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S10/Images/Intro-01.png)
 
 Típicamente para crear **aplicaciones gráficas de escritorio** debes utilizar los **entornos nativos** de cada sistema operativo.  En el caso de Linux existen bibliotecas libres y multiplataformas, como por ejemplo **GTK** o **QT**. Sin embargo, dado que ya existen **tecnologías abiertas** que sirven para presentar la información (html, css y javascript), ¿Por qué no usarlas para hacer los interfaces gráficos de las aplicaciones? Así no es necesario aprender ninguna biblioteca particular para un sistema operativo
 
@@ -50,19 +50,19 @@ Aunque nunca hayas usado Electron, en realidad sí que has utilizado **aplicacio
 
 * **Visual code**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S10/Images/Intro-02.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S10/Images/Intro-02.png)
 
 * **MS Teams**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S10/Images/Intro-03.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S10/Images/Intro-03.png)
 
 * **WhatsApp Desktop**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S10/Images/Intro-04.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S10/Images/Intro-04.png)
 
 * En [esta página de Electron](https://www.electronjs.org/apps) hay muchas más...
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S10/Images/Intro-05.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S10/Images/Intro-05.png)
 
 ## Arquitectura
 
@@ -72,14 +72,14 @@ Electrón se basa en tres elementos fundamentales:
 * Node.js para el acceso al sistema de ficheros local y el sistema operaivo
 * API para acceder a funciones nativas del sistema operativo
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S10/Images/electron-01.svg)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S10/Images/electron-01.svg)
 
 En las aplicaciones de Electron tenemos dos tipos de procesos: 
 
 * El **proceso principal**: *main.js*. Es el que toma el control al arrancar la aplicación y lanza los navegadores. Gestiona los procesos renderizadores
 * El **proceso de renderizado** gestiona sólo su página web (y no tiene visibilidad del resto de elementos). Se encarga de lanzar las GUIs como páginas webs en los "navegadores", y los procesos de renderizado (render.js), uno por cada ventana
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S10/Images/electron-02.svg)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S10/Images/electron-02.svg)
 
 Electron incluye los **módulos ipcMain** e **ipcRenderer** para la **comunicación** entre ambos **procesos**. Cuando desde el **proceso principal** se quiere pintar algo en la **interfaz gráfica** se envía la información al **proceso de renderizado**
 
@@ -116,7 +116,7 @@ npn i electron
 
 Se nos instalará la **última versión de electron**, que en el momento de hacer esta documentación es la **18.0.1**. Como este mundo avanza muy rápido, en poco tiempo ya habrá otra versión más actualizada
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S10/Images/electron-03.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S10/Images/electron-03.png)
 
 Al realizar la instalación, npm **automáticamente** incluirá la versión de Electron usada en el fichero **package.json**. Si lo observamos ahora tiene esta pinta:
 
@@ -153,7 +153,7 @@ console.log("Arrancando electron...");
 
 Lo ejecutamos desde el terminal con el comando `npm start`:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S10/Images/electron-04.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S10/Images/electron-04.png)
 
 En la consola nos aparece el mensaje `Arrancando electron...` y el programa no termina. El **control lo tiene electron**, y para que termine hay que llamar a las funciones de su API. En esta primer versión lo interrumpimos pulsando `ctrl-c` desde la consola
 
@@ -178,7 +178,7 @@ electron.app.on('ready', ()=>{
 
 Lo **ejecutamos**. Esto es lo que vemos en la **consola**:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S10/Images/electron-05.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S10/Images/electron-05.png)
 
 Efectivamente vemos la **traza de Ready**. ¡Nuestro código ya tiene el control! 😀️
 
@@ -212,7 +212,7 @@ electron.app.on('ready', () => {
 
 Esto crea una **ventana** en blanco, ya que todavía **no hemos añadido nada**. Nos aparecerá en su parte superior el **menú por defecto**, que tiene las opciones de **File**, **Edit**, **View**, **Window** y **Help**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S10/Images/electron-06.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S10/Images/electron-06.png)
 
 Todavía no hace nada pero... **¡Hemos creado nuestra primera aplicación gráfica multiplataforma!** 😀️
 
@@ -250,11 +250,11 @@ electron.app.on('ready', () => {
 
 Ahora, al lanzar la aplicación nos aparecerá una **ventana en blanco**, de tamaño 600x400, sin ningún menú
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S10/Images/electron-07.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S10/Images/electron-07.png)
 
 Sin embargo, en los siguientes ejemplos dejaremos **activado el menú** porque utilizamos **las herramientas del desarrollador**, que se encuentran en la pestaña de **view**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S10/Images/electron-08.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S10/Images/electron-08.png)
 
 ### Cargando contenido web en la ventana (Versión 4)
 
@@ -300,7 +300,7 @@ electron.app.on('ready', () => {
 
 Al arrancar la app vemos la página de la escuela. El **título** de la ventana se ha sustituido por el proporcionado por la página web
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S10/Images/electron-09.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S10/Images/electron-09.png)
 
 ### Nuestra primera interfaz gráfica en HTML (Versión 5)
 
@@ -367,7 +367,7 @@ electron.app.on('ready', () => {
 
 Al lanzar la aplicación con `npm start` nos aparece una ventana con este contenido
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S10/Images/electron-10.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S10/Images/electron-10.png)
 
 ¡Nuestra primera interfaz gráfica en HTML funciona! 😀️
 
@@ -379,7 +379,7 @@ En esta asignatura no nos estamos preocupando demasiado por la securidad. Nos es
 
 Si ejecutamos el ejemplo anterior (versión 5) y abrimos la **consola del navegador** dentro de las **herramientas del desarrollador**, veremos un **aviso de seguridad** (warning)
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S10/Images/electron-11.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S10/Images/electron-11.png)
 
 (NOTA: El contenido de la página se ve en fondo negro porque tengo activado el tema **dark** en Chrome)
 
@@ -425,11 +425,11 @@ El fichero html nuevo nos queda como el siguiente:
 
 Ahora al **abrir la consola** ya **NO** vemos el aviso anterior
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S10/Images/electron-12.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S10/Images/electron-12.png)
 
 ### Añadiendo imágenes y estilo a la interfaz (Versión 7)
 
-La interfaz la definimos exactamente igual que cualquier página web. Como ejemplo vamos a añadir [esta imagen](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S10/Ejemplos/Version-7/logo-urjc.png) y un archivo de **estilo**
+La interfaz la definimos exactamente igual que cualquier página web. Como ejemplo vamos a añadir [esta imagen](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S10/Ejemplos/Version-7/logo-urjc.png) y un archivo de **estilo**
 
 * **Fichero:** index.html (version 7)
 
@@ -480,7 +480,7 @@ h1 {
 
 Esto es lo que aparece ahora al **ejecutar** la aplicación:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S10/Images/electron-13.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S10/Images/electron-13.png)
 
 ### Proceso de renderizado asociado a la interfaz (Versión 8)
 
@@ -538,15 +538,15 @@ En el fichero HTML añadimos la línea para cargar el script **index.js**:
 
 Al **arrancar** la aplicación y **apretar el botón** nos aparecerá el mensaje "TEST!" en el display
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S10/Images/electron-14.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S10/Images/electron-14.png)
 
 En la **consola del navegador** veremos los mensajes mostrados por el proceso **index.js**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S10/Images/electron-15.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S10/Images/electron-15.png)
 
 En esta **animación** lo vemos en funcionamiento
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S10/Images/electron-16.gif)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S10/Images/electron-16.gif)
 
 **¡Nuestra primera aplicación en Electron funciona!!**
 
@@ -674,11 +674,11 @@ btn_test.onclick = () => {
 
 Este proceso accede a la **información del sistema** y la inserta en los bloques `span`. PERO como no tiene permisos, se produce un error y la información NO se muestra:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S10/Images/electron-16.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S10/Images/electron-16.png)
 
 Si **abrimos la consola del navegador** veremos el **error** en rojo
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S10/Images/electron-17.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S10/Images/electron-17.png)
 
 El error nos informa de que NO conoce ningún objeto llamado `process`
 
@@ -733,7 +733,7 @@ electron.app.on('ready', () => {
 
 Y ahora al **ejecutar la aplicación** YA SI que vemos la **información del sistema**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S10/Images/electron-18.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S10/Images/electron-18.png)
 
 ### Comunicación entre el proceso principal y el de renderizado de la interfaz gráfica
 
@@ -928,7 +928,7 @@ electron.ipcRenderer.on('print', (event, message) => {
 
 Al **ejecutarlo** vemos en **rojo** el mensaje que ha enviado el proceso main al de renderizado
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S10/Images/electron-19.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S10/Images/electron-19.png)
 
 #### Paso de mensajes del proceso de renderizado al principal (Versión 11)
 
@@ -1038,11 +1038,11 @@ electron.ipcMain.handle('test', (event, msg) => {
 
 Al **ejecutarlo** y darle al **botón de Test** vemos que en la **consola** aparecen los **mensajes** recibiso del proceso de renderizado
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S10/Images/electron-20.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S10/Images/electron-20.png)
 
 En esta **animación** lo vemos en funcionamiento
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S10/Images/electron-21.gif)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S10/Images/electron-21.gif)
 
 ## Empaquetando la aplicación Electron (Versión 12)
 
@@ -1108,15 +1108,15 @@ npm run dist
 
 En la consola aparerán estos mensajes:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S10/Images/electron-21.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S10/Images/electron-21.png)
 
 El **empaquetador** ha creado un nuevo directorio: `dist`. En él encontraremos el fichero `mi-electron-app-0.1.0.AppImage` que contiene nuestra aplicación lista para ser ejecuta en cualquier Linux!
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S10/Images/electron-22.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S10/Images/electron-22.png)
 
 Para probarlo sólo es necesario asegurarnos que tiene **permisos de ejecución** y listo! Lo podemos ejecutar directamente desde el navegador de ficheros, o desde la consola
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S10/Images/electron-22.gif)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S10/Images/electron-22.gif)
 
 
 # Autor

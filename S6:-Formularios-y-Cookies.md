@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S06/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S06/Portada/Portada.png)
 
 # Sesión 6: Formularios y Cookies
 * **Tiempo**: 2h (50 + 50min)
@@ -38,7 +38,7 @@ Estudiaremos **dos mecanismos** de **intercambio de información** entre el clie
 
 Repasemos los **mecanismos de interecambio de datos** entre el cliente y servidor. Lo realizan a través de los **mensajes del protocolo HTTP**. Recordemos que hay dos: **mensajes de respuesta** y **mensajes de solicitud**. Ambos mensajes tiene una **línea de comienzo**, **cabeceras** y **cuerpo**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S06/Images/intro-01.svg)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S06/Images/intro-01.svg)
 
 Los datos del **cliente al servidor** se envían de **tres formas** diferentes:
 
@@ -68,7 +68,7 @@ Con los formularios hay **dos URLs** implicadas:
 
 En este dibujo se muestra un ejemplo de funcionamiento. Supongamos que un usuario está en la página de una tienda. En un momento determinado ve un prodcuto que quiere comprar. Pincha en el botón de comprar. Esto es un **enlace a la URL del formulario**: una página web donde está el formulario para que introduzca los datos para formalizar la compra
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S06/Images/form-01.svg)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S06/Images/form-01.svg)
 
 El usuario introduce los datos en las casillas del formulario que aparecen en la página y aprieta el **botón de enviar**. El navegador realiza una petición al servidor en la **URL de procesamiento de datos**. El servidor recibe los datos, los procesa y genera una **página web de respuesta** con el resultado
 
@@ -101,7 +101,7 @@ Para practicar usaremos un **formulario muy simple**, que sólo tiene dos **camp
 
 Si vemos la página desde el **navegador** nos saldrá esto:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S06/Images/form-02.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S06/Images/form-02.png)
 
 Las entradas se crean mediante la etiqueta **\<input\>**. Con el **atributo type** se define el tipo de entrada. En este caso estamos colocando tres entradas. Dos son de **tipo texto** (text), el **Nombre** y los **Apellidos**, y la otra es el **botón de envíar** (submit). Con el **atributo name** establecemos el nombre de la entrada, y será lo que el formulario enviará. En este formulario las dos entradas de texto se llaman **nombre** y **apellidos**
 
@@ -205,7 +205,7 @@ Recurso: /
 
 Y en el **navegador** veremos la página del formulario:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S06/Images/form-03.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S06/Images/form-03.png)
 
 Introducimos datos en los campos. Por ejemplo Nombre: Chuck y Apellidos: Norris y pinchamos en el **botón de Enviar**. El navegador cambiará a URL **http://localhost:8080/procesar**. En la consola veremos este mensaje:
 
@@ -226,7 +226,7 @@ Recurso: /procesar?nombre=Chuck&apellidos=Norris
 
 Y en el navegador veremos la **página web de respuesta:**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S06/Images/form-04.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S06/Images/form-04.png)
 
 El recurso al que se accede desde el navegador es:
 
@@ -238,7 +238,7 @@ Se le están pasando los parámetros **nombre** y **apellidos** con los valores 
 
 En esta **animación** se muestra su funcionamiento
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S06/Images/form-05.gif)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S06/Images/form-05.gif)
 
 ### Ejemplo 2: Probando el método POST
 
@@ -393,7 +393,7 @@ Escuchando en puerto: 8080
 
 En la **página de respuesta** está el nombre de **Darth Vader** también:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S06/Images/form-05.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S06/Images/form-05.png)
 
 Volvemos al formulario e introducimos el nombre de **Chuck Norris**:
 
@@ -411,7 +411,7 @@ Escuchando en puerto: 8080
 
 En la **página de respuesta** vemos esto
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S06/Images/form-06.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S06/Images/form-06.png)
 
 ## Cookies
 
@@ -421,7 +421,7 @@ Cuando un **Navegador** tiene Cookies de un determinado servidor, las incluye en
 
 En esta figura se resume el funcionamiento de una **cookie** utilizada para la **autenticación** del usuaruio **Chuck Norris** (Aunque Chuck Norris no necesita autenticarse: todos los servidores lo conocen 😂️)
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S06/Images/cookie-01.svg)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S06/Images/cookie-01.svg)
 
 A través de un formulario introduce su información para **autenticarse**: nombre de usuario y password. Al apretar el botón de **Login** se envía la información al servidor. Esto comprueba si los datos son correctos y como es el caso, crea un **identificador único** para Chuck Norris y se lo envía en la **cabecera del mensaje de respuesta** (A esto se le llama establecer una cookie)
 
@@ -438,7 +438,7 @@ Set-Cookie: user=Chuck
 Set-Cookie: cart=producto1
 ```
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S06/Images/cookie-02.svg)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S06/Images/cookie-02.svg)
 
 
 El **cliente** envía la cookie completa (todos los pares nombre-valor) en cada mensaje de solicitud con la cabecera: `Cookie`
@@ -447,7 +447,7 @@ El **cliente** envía la cookie completa (todos los pares nombre-valor) en cada 
 Cookie: user=Chuck; cart=producto1
 ```
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S06/Images/cookie-03.svg)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S06/Images/cookie-03.svg)
 
 ### Viendo las cookies en el navegador
 
@@ -455,19 +455,19 @@ Entre las herramientas del desarrollador disponibles en el navegador encontramos
 
 Para probarlo vamos a conectarnos a nuestra página de usuario de github y a abrir el inspector de almacenamiento desde **Web developer/Storage inspector**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S06/Images/cookie-04.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S06/Images/cookie-04.png)
 
 En el panel inferior izquierdo vemos todos los elementos que se **almacenan** en el Navegador. Pinchamos en **Cookies** y en el dominio **https://github.com**. Las dos primeras columnas se correspondens con los **pares nombre - valor** que están actualmente almacenados. Si seleccionamos un valor obtenemos más información en la parte de la derecha. Por ejemplo, la propiedad `dotcom_user` es el nombre de usuario de github. En mi caso su valor es **Obijuan**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S06/Images/cookie-05.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S06/Images/cookie-05.png)
 
 Pinchando en el valor con el **botón derecho** nos aparece un **menú contextual** que nos permite añadir valores, borrarlos, etc... Esto será necesario utilizarlo para hacer pruebas de nuestra tienda, en las prácticas
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S06/Images/cookie-06.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S06/Images/cookie-06.png)
 
 Ahora nos vamos al **monitor de red** (Pestaña Network) y recargamos la página de github. Pinchamos en la **primera solicitud** y en la pestaña **Headers** para ver sus cabeceras. Desplazamos el **panel derecho** hacia abajo para ver las **cabeceras** del **mensaje de solicitud**. Ahi podemos ver cómo efectivamente en el mensaje de solicutd se han enviado **todos** los pares nombre-valor que tiene el navegador almacenados. Están dentro de la cabecera `Cookie`
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S06/Images/cookie-07.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S06/Images/cookie-07.png)
 
 
 ### Usando Cookies en Node.js
@@ -550,15 +550,15 @@ Cookie: user=obijuan; carrito=FPGA
 
 También lo podemos probar con el **navegador**. Lanzamos la primera petición: `http://localhost:8080/` y abrimos el visualizador de cookies. Como es la primera vez, no tenemos ninguna definida para este dominio:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S06/Images/cookie-08.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S06/Images/cookie-08.png)
 
 Pinchando en la tecla `+` de la derecha y a continuación en el símbolo de recarga que está a su derecha añadimos una **cookie aleatoria**, que podemos editar haciendo doble click en su nombre si queremos
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S06/Images/cookie-09.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S06/Images/cookie-09.png)
 
 Si ahora **recargamos la página**, la cookie se incluye en la petición, y la veremos en la consola:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S06/Images/cookie-10.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S06/Images/cookie-10.png)
 
 En cualquier petición que hagamos se incluye la cookie. Si la borramos comprobaremos que no aparece en el mensaje recibido por el servidor
 
@@ -566,15 +566,15 @@ En cualquier petición que hagamos se incluye la cookie. Si la borramos comproba
 
 En este ejemplo se muestra una **página de prueba** de una tienda. Si en la solicitud NO hay una cookie con el valor `user` definido se muestra esta página:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S06/Images/cookie-11.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S06/Images/cookie-11.png)
 
 Si la solicitud tiene una cookie en la que se encuentra el identificador `user` asignado al nombre del usuario (`user=nombre`) entonces se muestra el **nombre del usuario**: el servidor ha recocido al usuario
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S06/Images/cookie-12.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S06/Images/cookie-12.png)
 
 Se pueden hacer pruebas fácilmente desde el **Storage Inpector**, asignando nuevos identificadores en la cookie, o eliminándonos:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S06/Images/cookie-13.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S06/Images/cookie-13.png)
 
 El **código** es el siguiente, y su **funcionamiento** se explica a continuación:
 
@@ -676,17 +676,17 @@ Por tanto, sólo en el caso en que se encuentre la cadena *user=nombre* en la co
 
 En este ejemplo se muestra un sistema de login muy básico. Partimos del estado inicial: no tenemos cookie en el navegador, y accedermos a la página principal. Nos aparece lo siguiente:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S06/Images/cookie-14.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S06/Images/cookie-14.png)
 
 Como **NO** tenemos la cookie, no nos reconoce como usuario. En la página principal tenemos la opción de Conectarnos. Pinchamos en **Login**. Aquí nos debería sacar un formulario para realizar la autenticación (usuario y login), pero como es un ejemplo básico para entender cómo funciona, directamente accedemos al recurso **/login** donde suponemos que la autenticación ha sido correcta, y que nuestro usuario es **chuck**
 
 El servidor asigna la cookie `user=chuck` y la devuelve junto con la página que indica que el login se ha realizado correctamente:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S06/Images/cookie-15.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S06/Images/cookie-15.png)
 
 Ahora pinchamos en el enlace de la **página principal**. Al volver a acceder a ella el navegador **envía la cookie** y el servidor nos **reconoce** como el **usuario Chuck** y nos lo indica en la página
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S06/Images/cookie-16.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S06/Images/cookie-16.png)
 
 El código completo es este:
 
@@ -798,7 +798,7 @@ Se ha creado la función **get_user()** para **obtener el usuario** a partir de 
 
 En esta animación se muestra el funcionamiento. Se ha dejado abierto el *Store inspector* para ver el estado de las cookies
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S06/Images/cookie-17.gif)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S06/Images/cookie-17.gif)
 
 ## Carrito de la compra
 

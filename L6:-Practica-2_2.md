@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L05/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L05/Portada/Portada.png)
 
 # Sesión Laboratorio 6: Práctica 2-2
 
@@ -36,11 +36,11 @@ Para **implementar la práctica 2**, e ir aprendiendo durante el camino, te prop
 
 ### Ejercicio 1: Practicar con formularios
 
-Haz los ejemplos del 1 al 3 que vimos en la [sesión 6 de Teoría](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S6:-Formularios-y-Cookies). Súbelos a la **carpeta P2/S6** de tu repositorio. Estudia y asimila estos ejemplos. Te permitirán entender **cómo funcionan los formularios**
+Haz los ejemplos del 1 al 3 que vimos en la [sesión 6 de Teoría](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki/S6:-Formularios-y-Cookies). Súbelos a la **carpeta P2/S6** de tu repositorio. Estudia y asimila estos ejemplos. Te permitirán entender **cómo funcionan los formularios**
 
 ### Ejercicio 2: Página de Acceso en la tienda (Login)
 
-Añade un **enlace en tu tienda** para que los usuarios puedan acceder (login). Al pinchar sobre ese enlace debe aparecer un **formulario** pidiendo el **nombre del usuario** (por simplicidad en la práctica sólo pedimos el nombre y se deja como mejora el pedir un password). La tienda nos debe responder con una página HTML en la que nos de la **bienvenida** si el usuario introducido se encuentra dentro de la **base de datos** definida en el fichero **tienda.json** hecho en el [ejercicio 2 de la sesión L5](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/L5:-Practica-2_1#ejercicio-2-estructura-del-fichero-tiendajson), o una **página de error** indicando que el usuario es desconocido
+Añade un **enlace en tu tienda** para que los usuarios puedan acceder (login). Al pinchar sobre ese enlace debe aparecer un **formulario** pidiendo el **nombre del usuario** (por simplicidad en la práctica sólo pedimos el nombre y se deja como mejora el pedir un password). La tienda nos debe responder con una página HTML en la que nos de la **bienvenida** si el usuario introducido se encuentra dentro de la **base de datos** definida en el fichero **tienda.json** hecho en el [ejercicio 2 de la sesión L5](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki/L5:-Practica-2_1#ejercicio-2-estructura-del-fichero-tiendajson), o una **página de error** indicando que el usuario es desconocido
 
 Utiliza el **método GET** para el **envío de datos** desde el cliente al servidor
 
@@ -56,7 +56,7 @@ Sube los ficheros a la **carpeta P2** de tus prácticas, ya que serán parte de 
 
 ### Ejercicio 4: Practicar con Cookies
 
-Haz los ejemplos del 4 al 6 que vimos en la [sesión 6 de Teoría](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S6:-Formularios-y-Cookies). Súbelos a la **carpeta P2/S6** de tu repositorio. Estudia y asimila estos ejemplos. Te permitirán entender cómo funcionan las cookies. Las usaremos para la implementación del **Login** y del **carrito de la compra**
+Haz los ejemplos del 4 al 6 que vimos en la [sesión 6 de Teoría](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki/S6:-Formularios-y-Cookies). Súbelos a la **carpeta P2/S6** de tu repositorio. Estudia y asimila estos ejemplos. Te permitirán entender cómo funcionan las cookies. Las usaremos para la implementación del **Login** y del **carrito de la compra**
 
 ### Ejercicio 5: Página de acceso (Login, versión 2)
 
@@ -80,7 +80,7 @@ Modifica lo que hiciste en el **ejercicio 3** para **guardar en la base de datos
 
 ## Resumen de tareas a realizar
 
-- [ ] Ejemplos 1-6 de la [sesión 6 de Teoría](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S6:-Formularios-y-Cookies). Súbelos a la **carpeta P2/S6**
+- [ ] Ejemplos 1-6 de la [sesión 6 de Teoría](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki/S6:-Formularios-y-Cookies). Súbelos a la **carpeta P2/S6**
 - [ ] Ejercicios 2-8 propuestos en esta sesión para implementar tu práctica. Súbelos a la carpeta **P2**
 - [ ] Asimila todo lo visto e intégralo para construir tu tienda según las especificaciones de la práctica 2
 

@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S03/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S03/Portada/Portada.png)
 
 # Sesión 3: Node.js. Módulos
 
@@ -52,7 +52,7 @@ En esta sesión veremos **tres módulos** incluidos en nodejs:
 * **http**: para analizar los mensajes y generar las respuestas
 * **fs**: para acceder a los ficheros del sistema de archivos
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S03/images/meme-node-01.jpg)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S03/images/meme-node-01.jpg)
 
 Con estos módulos ya se pueden realizar la **práctica 1** completa
 
@@ -88,7 +88,7 @@ Sin embargo, la  **clase URL** se usa tanto que es directamente visible desde nu
 
 Una URL está formada por la **unión** de diferentes **campos**. En esta figura se muestra una URL de ejemplo y el nombre que reciben los campos
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S03/images/url-01.svg)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S03/images/url-01.svg)
 
 Se denomina **origen** a la primera parte de la URL, que comprende el protocolo, el nombre de la máquina y el puerto. A continuación viene el **recurso** y después el **fragmento**
 
@@ -104,21 +104,21 @@ Vamos a ver algunos ejemplos URLs que tienen todos estos campos. Las URLS cambia
 
 * **Ejemplo 1**
 
-Este es un ejemplo de URL que contiene un fragmento. Es el link para acceder a la [sección del módulo http](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S3:-Node.js.-M%C3%B3dulos#m%C3%B3dulo-HTTP) de esta página
+Este es un ejemplo de URL que contiene un fragmento. Es el link para acceder a la [sección del módulo http](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki/S3:-Node.js.-M%C3%B3dulos#m%C3%B3dulo-HTTP) de esta página
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S03/images/url-02.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S03/images/url-02.png)
 
 La URL completa es esta:
 
 ```
-https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S3:-Node.js.-M%C3%B3dulos#m%C3%B3dulo-http
+https://github.com/myTeachingURJC/2024-2025-LTAW/wiki/S3:-Node.js.-M%C3%B3dulos#m%C3%B3dulo-http
 ```
 
 * **Ejemplo 2**
 
 Esta otra URL es un enlace a un [Vídeo de Youtube](https://www.youtube.com/watch?list=PLmnz0JqIMEzUKrrcKhBNfWbb1Th0o9tET&t=5&v=b2puPzjQ2Bo)
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S03/images/url-03.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S03/images/url-03.png)
 
 La URL completa es esta
 
@@ -137,7 +137,7 @@ La búsqueda son todos los caracteres que hay a continuación del carácter `?`.
 
 Este es un ejemplo de una URL de Amazon: [Cubo de Rubik en amazon](https://www.amazon.es/RUBIKS-IMPOSIBLE-Rompecabezas-Dificultad-6063974/dp/B09J927GQY/ref=sr_1_8?__mk_es_ES=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=30WT18IBTIVM2&keywords=rubik&qid=1676364950&sprefix=rubik%2Caps%2C97&sr=8-8)
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S03/images/url-04.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S03/images/url-04.png)
 
 La URL completa es muy larga:  
 
@@ -166,13 +166,13 @@ console.log(myURL);
 ```
 En este ejemplo se está **construyendo una URL** con muchos campos. Un vez creado el objeto myURL se imprime en la consola y esto es lo que aparece:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S03/images/url-05.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S03/images/url-05.png)
 
 ### Métodos de acceso al objeto URL
 
 Una vez que tenemos un **objeto url**, accedemos a todos sus campos de la manera indicada en este figura
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S03/images/url-06.svg)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S03/images/url-06.svg)
 
 ### Ejemplo 1: Imprimiendo los campos de una URL
 
@@ -214,7 +214,7 @@ console.log("  * Fragmento: " + myURL.hash);
 
 Al **ejecutarlo** obtenemos esto
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S03/images/url-07.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S03/images/url-07.png)
 
 La información que se imprime en la **consola** es esta:
 
@@ -253,7 +253,7 @@ const http = require('http');
 
 Los **mensajes de solicitud** son **objetos** que pertenecen a la **clase** [http.IncomingMessage](https://nodejs.org/docs/latest-v14.x/api/http.html#http_class_http_incomingmessage). Al recibir un **mensaje de solicitud**, el **módulo http** nos da **acceso al objeto** que contiene el mensaje. Tìpicamente este objeto los llamamos **req**
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S03/images/http-req-01.svg)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S03/images/http-req-01.svg)
 
 El **acceso** a cada parte del mensaje se realiza mediante estos **métodos**:
 
@@ -375,7 +375,7 @@ $
 ```
 En el **lado del servidor** obtenemos esto:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S03/images/http-01.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S03/images/http-01.png)
 
 Aquí vemos la salida con más detalle:
 
@@ -537,7 +537,7 @@ Al llegar la petición se imprime primero el **mensaje A** y después el **mensa
 
 Los **mensajes de respuesta** son **objetos** que pertenecen a la **clase** [http.ServerResponse](https://nodejs.org/docs/latest-v14.x/api/http.html#http_class_http_serverresponse). Al recibir un **mensaje de solicitud**, el **módulo http** nos crea un objeto con el mensaje de respuesta vacío, que típicamente llamaremos **res**. 
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S03/images/http-res-01.svg)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S03/images/http-res-01.svg)
 
 **Añadimos información** al mensaje de respuesta con estos **métodos**: 
 
@@ -631,7 +631,7 @@ console.log("Ejemplo 5. Angry server!. Escuchando en puerto: " + PUERTO);
 
 El navegador no hace nada diferente. Recibe el código de respuesta y **muestra la información que le envía el servidor**. Cada servicio web suele tener su própia página de error. Si nos conectamos al **Angry server** desde la herramienta **Network** vemos que efectivamente las peticiones realizadas fallan:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S03/images/http-02.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S03/images/http-02.png)
 
 Cada servicio web suele tener su própia página de error. Por ejemplo si nos conectamos a github a [esta URL](https://github.com/trolface):
 
@@ -640,7 +640,7 @@ https://github.com/trolface
 ```
 nos sale una página de error como esta
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S03/images/http-03.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S03/images/http-03.png)
 
 ### Más ejemplos de servidores
 
@@ -688,7 +688,7 @@ console.log("Ejemplo 6. Happy Server HTML!. Escuchando en puerto: " + PUERTO);
 ```
 Si lo probamos desde el **navegador** veremos que nos aparece una pantalla como esta:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S03/images/http-04.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S03/images/http-04.png)
 
 Y si lo probamos con Curl vemos el texto HTML en la consola:
 
@@ -711,7 +711,7 @@ $ curl  127.0.0.1:8080
 
 Y por supuesto lo podemos probar desde nuestro **teléfono móvil**. Veremos una cosa así:
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S03/images/http-05.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S03/images/http-05.png)
 
 #### Ejemplo 7: Página principal y página de error
 
@@ -798,7 +798,7 @@ Si se trata de un recurso **diferente al raiz** se actualizan las variables con 
 
 En esta **animación** lo vemos en funcionamiento. Primero se accede a la **página principal**, luego a otro recurso y después otra vez a la página pricipal
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/S03/images/http-06.gif)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S03/images/http-06.gif)
 
 ## Módulo fs
 

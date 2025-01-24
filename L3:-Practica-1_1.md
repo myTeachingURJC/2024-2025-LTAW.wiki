@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L03/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L03/Portada/Portada.png)
 
 # Sesión Laboratorio 3: Práctica 1-1
 
@@ -32,7 +32,7 @@
 
 En cualquier **aplicación web** hay dos partes: la del **servidor** (back-end) y la del **navegador** (front-end). El objetivo de esta práctica será hacer la **aplicación web** de una **tienda básica**, que integre estas dos partes. Aunque nos centraremos en **aprender node.js** e implementar el **servidor web**, también tendrás que desarrollar la parte del *front-end*, que ya conoces de la asignatura de CSAAI
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/blob/main/L03/intro-01.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/blob/main/L03/intro-01.png)
 
 Esta es una captura de la **tienda** realizada por [Álvaro Gutierrez](https://github.com/agutig) en el curso 2022-2023
 
@@ -91,7 +91,7 @@ Una vez instalado comprueba que tienes la **versión correcta** y que se puede e
 node -v
 ```
 
-![](https://github.com/myTeachingURJC/2023-2024-LTAW/raw/main/L03/intro-02.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L03/intro-02.png)
 
 Si te sale la versión es que todo está funcionando correctamente y ¡lo tienes listo para trabajar! 😀️
 
@@ -101,15 +101,15 @@ Ya tienes las especificaiones de la práctica, por lo que la puedes ir desarroll
 
 ### Ejercicio 1: Javascript
 
-Prueba todos los programas en javascript descrito en la sesión de teoría: [Recordando javascript](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S2:-Node.js#recordando-javascript). Ejecútalos desde el terminal de VSCode, usando node. Estúdialos y asegúrate de que comprendes su funcionamiento
+Prueba todos los programas en javascript descrito en la sesión de teoría: [Recordando javascript](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki/S2:-Node.js#recordando-javascript). Ejecútalos desde el terminal de VSCode, usando node. Estúdialos y asegúrate de que comprendes su funcionamiento
 
 ### Ejercicio 2: Temporizadores
 
-Prueba el ejemplo de uso de los temporizadores de la sesión de teoría: [Temporizadores](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S2:-Node.js#temporizadores). Asegúrate de que comprendes su funcionamiento
+Prueba el ejemplo de uso de los temporizadores de la sesión de teoría: [Temporizadores](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki/S2:-Node.js#temporizadores). Asegúrate de que comprendes su funcionamiento
 
 ### Ejercicio 3: Servidores web Hola mundo
 
-Prueba los ejemplos de servidores web descrito en la sesión de teoría: [Servidores web Hola mundo](https://github.com/myTeachingURJC/2023-2024-LTAW/wiki/S2:-Node.js#servidores-web-hola-mundo). Empieza por el 1, y sigue consecutivamente hasta llegar al servidor 5. Analiza qué cambios se han hecho al pasar de un servidor a otro, para comprender bien todos los detalles
+Prueba los ejemplos de servidores web descrito en la sesión de teoría: [Servidores web Hola mundo](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki/S2:-Node.js#servidores-web-hola-mundo). Empieza por el 1, y sigue consecutivamente hasta llegar al servidor 5. Analiza qué cambios se han hecho al pasar de un servidor a otro, para comprender bien todos los detalles
 
 Cuando llegues al servidor 5, pruébalo también desde el teléfono móvil
 
