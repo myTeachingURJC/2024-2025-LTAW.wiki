@@ -33,7 +33,7 @@
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 * [Jose María Cañas](https://gsyc.urjc.es/jmplaza/)
 
-![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/logos-urjc-gsyc-peloto-jderobot.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/refs/heads/main/Portada/Logo-urjc-gsyc.svg)  
 
 # Licencia
 
