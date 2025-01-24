@@ -40,9 +40,8 @@
 [![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/refs/heads/main/Portada/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en)  
 
 
-
 # Enlaces
 
-* [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
-* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
+* [Escuela de Ingeniería de Fuenlabrada](https://www.urjc.es/universidad/facultades/escuela-de-ingenieria-de-fuenlabrada)  
+* [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)  
 
