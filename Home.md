@@ -16,28 +16,8 @@
 
 # Estudiantes
 
-* [ALAMA LOJA, ZAIRA GUADALUPE](https://github.com/zgalama)  
-* [MACHADO SÁNCHEZ, LAURA DEL PILAR](https://github.com/lpmachado2020)  
-* [CAMUENDO CARLOSAMA, PABLO ESTEBAN](https://github.com/R4CC00N)  
-* [VILLARROEL VILLCA, DIEGO MARIO](https://github.com/dmvillarroel2020)  
-* [CRUCETA PALOMINO, CARLOS](https://github.com/CarlosCruceta)  
-* [HERNÁNDEZ NIELLA, LAURA](https://github.com/lauriushn)  
-* [SIDI MOHAMED SALECK, MUHAMAD](https://github.com/msidi2019)  
-* [VELLES SÁNCHEZ, JAVIER](https://github.com/jvelles)  
-* [MARTÍNEZ ALONSO, FÉLIX](https://github.com/felixmaral)  
-* [LUMBRERAS ROMERO, ALVARO](https://github.com/alvaro-lum)  
-* [BELLÓN ELIPE, SAMUEL](https://github.com/samuelb01)  
-* [SOLORZANO CARCELÉN, SANDRA NICOLE](https://github.com/koppan21)  
-* [CAMPOS TORRE, MARÍA CECILIA](https://github.com/maria-cecilia-c)  
-* [ARIAS ROJAS, JUAN JOSÉ](https://github.com/JuJoarias)  
-* [VILORIA YZQUIER, CAMILA VALENTINA](https://github.com/camivvy)  
-* [CLARKE ÁLVAREZ, PABLO](https://github.com/pclarke17)  
-* [GRANDE GARCÍA, ALEJANDRO](https://github.com/AleGran)  
-* [BURGOA ACHÁ, JOHANN RAÚL](https://github.com/jrburgoa)  
-* [ANDRÉS RODRÍGUEZ DE TRÍO, IGNACIO](https://github.com/ignardt)  (Erasmus)
-* [MARTÍN GRANJA, DIEGO](https://github.com/diiegomartin) (Erasmus)  
 
-**Total estudiantes**: 20
+**Total estudiantes**: 
 
 # Cursos anteriores
 
