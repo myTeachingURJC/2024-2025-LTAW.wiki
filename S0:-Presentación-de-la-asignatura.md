@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S00/Portada/Portada.png)  
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/refs/heads/main/S00/Portada/Portada.svg)  
 
 # Sesión 0: Presentación
 
