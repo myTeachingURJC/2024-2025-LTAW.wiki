@@ -218,7 +218,13 @@ El siguiente paso es pinchar en la opción **Clone repository** y luego en **Clo
 
 ![](https://github.com/myTeachingURJC/2024-2025-LTAW/blob/main/L01/VScode-login-02.png)  
 
+Si es la primera vez que lo hacemos, Github comenzará el **proceso de registro** (login). Nos aparecerá un mensaje para pedirnos permiso. Pinchamos en **Allow**
 
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/blob/main/L01/VScode-login-03.png)  
+
+
+
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/blob/main/L01/VScode-login-04.png)  
 
 🚧 🚧
 (DEBUG)
