@@ -62,7 +62,7 @@ Las **herramientas** que usaremos serán el [navegador Firefox](https://www.mozi
 
 Esta es una imagen de mi página de usuario de github:
 
-![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/github-01.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/blob/main/L01/github-01.png)
 
 * **Prepara el respositorio de trabajo**. En este repositorio es donde irás haciendo las prácticas. Lo debes crear a partir de este repositorio **plantilla**: [LTAW-plantillas](https://github.com/myTeachingURJC/LTAW-plantillas). Entra en su web y pincha en el botón verde que dice **Use this template**
 
