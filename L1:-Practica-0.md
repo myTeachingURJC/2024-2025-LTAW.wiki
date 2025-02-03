@@ -151,9 +151,6 @@ La versión que se nos ha instalado es la **1.93.0**. Utilizaremos **esa o una s
 
 ## VSCode y Github
 
-🚧 🚧
-(DEBUG)
-
 Nuestro **repositorio de github**, con las prácticas, lo **gestionaremos desde VSCode**. También se podría hacer desde la consola (línea de comandos), pero **aprenderemos a usarlo desde VSCode**
 
 ### Clonando el repositorio
@@ -205,6 +202,13 @@ Ahora nos pregunta si con fiamos de los autores de ese proyecto. Le decimos que 
 ![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/VScode-13-github-clone-8.png)
 
 ¡Ya tenemos el proyecto bajado de github, abierto, y listo para trabajar! En la parte de la izquierda vemos las carpetas
+
+### Clonando el repositorio desde muestra cuenta de github (Opción 2)
+
+En vez de hacer copy&paste con la URL del repositorio, tenemos la posibilidad de clonarlo directamente desde el vscode indicando el nombre del repositorio. En este caso VSCode deberá **logearse** a nuestra cuenta de github y desde ahí tiene acceso a todos los repositorios alojados en github (incluidos los de nuestra cuenta)
+
+🚧 🚧
+(DEBUG)
 
 ### Haciendo una modificación
 
