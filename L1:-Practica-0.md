@@ -242,10 +242,18 @@ Se nos abre el proyecto. ¡Ya estamos listos para trabajar!
 
 ![](https://github.com/myTeachingURJC/2024-2025-LTAW/blob/main/L01/VScode-13-github-clone-8.png)  
 
-🚧 🚧
-(DEBUG)
+### Comprobando si estamos logeados
+
+En cualquier momento podemos comprobar si estamos logeados en github (y con qué usuario) pinchando en el icono de la parte inferior izquierda de VSCode, como se indica en esta imagen
+
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/blob/main/L01/VScode-login-09.png)  
+
+Desde ahí, también, podemos desconectarnos (sign out) si queremos
 
 ### Haciendo una modificación
+
+🚧 🚧
+(DEBUG)
 
 Es importante tener en la cabeza que ahora **tenemos 2 repositorios**: uno está en github (en la nube), que llamamos **repositorio remoto** y el otro está en nuestra **máquina local**. Los cambios que hagamos desde VSCode nos afectan a lo que tenemos en nuestra máquina local, pero **NO** al repositorio remoto
 
