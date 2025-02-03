@@ -361,9 +361,6 @@ Si **Nos hemos logeado previamente**, la operación de **sync** se hace automát
 
 Si no estuviésemos logeados, el proceso comenzará automáticamente, y será similar al indicado en la sección [Clonando el repositorio desde nuestra cuenta de github](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki/L1:-Practica-0#clonando-el-repositorio-desde-muestra-cuenta-de-github-opci%C3%B3n-2)  
 
-🚧 🚧
-(DEBUG)
-
 Para comprobar que efectivamente los cambios se han subido a nuestro repositorio remoto nos vamos al navegador y vemos nuestro repo:
 
 ![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-24.png)
@@ -389,6 +386,9 @@ El proceso es muy rápido. La grabación del fichero se ha hecho con el atajo **
 ![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-28.png)
 
 ### Descartando cambios
+
+🚧 🚧
+(DEBUG)
 
 Cada vez que **modificamos** alguno de los ficheros del proyecto nos cambiará a color naranja y tendrá la letra M en su derecha. Estos cambios podemos aceptarlos como ya sabemos y haciendo luego el **commit**, o bien los podemos **rechazar**, volviendo a la versión anterior
 
