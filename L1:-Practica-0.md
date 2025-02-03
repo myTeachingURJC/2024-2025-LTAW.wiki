@@ -151,7 +151,10 @@ La versión que se nos ha instalado es la **1.93.0**. Utilizaremos **esa o una s
 
 ## VSCode y Github
 
-Nuestro **repositorio de github**, con las prácticas, lo **gestionaremos desde VSCode**. También se podría hacer desde el Atom o bien desde la consola (línea de comandos), pero **aprenderemos a usarlo desde VSCode**
+🚧 🚧
+(DEBUG)
+
+Nuestro **repositorio de github**, con las prácticas, lo **gestionaremos desde VSCode**. También se podría hacer desde la consola (línea de comandos), pero **aprenderemos a usarlo desde VSCode**
 
 ### Clonando el repositorio
 
