@@ -222,7 +222,7 @@ Si es la primera vez que lo hacemos, Github comenzará el **proceso de registro*
 
 ![](https://github.com/myTeachingURJC/2024-2025-LTAW/blob/main/L01/VScode-login-03.png)  
 
-
+Se abre una pestaña nueva en el navegador para que seleccionemos el usuario al que queremos que tenga permisos de acceso. Pinchamos en **Continue**
 
 ![](https://github.com/myTeachingURJC/2024-2025-LTAW/blob/main/L01/VScode-login-04.png)  
 
