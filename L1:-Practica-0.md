@@ -21,6 +21,7 @@
 * [VSCode y Github](#vscode-y-github)  
   * [Clonando el repositorio](#clonando-el-repositorio)  
   * [Clonando el repositorio desde nuestra cuenta de github (Opción 2)](#clonando-el-repositorio-desde-muestra-cuenta-de-github-opci%C3%B3n-2)  
+  * [Comprobando si estamos logeados](#comprobando-si-estamos-logeados)  
   * [Haciendo una modificación](#haciendo-una-modificaci%C3%B3n)  
   * [Guardando el cambio en el repositorio local (Commit)](#guardando-el-cambio-en-el-repositorio-local-commit)  
   * [Historial de aportaciones](#historial-de-aportaciones-commits)  
