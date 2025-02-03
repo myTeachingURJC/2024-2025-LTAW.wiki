@@ -208,6 +208,18 @@ Ahora nos pregunta si con fiamos de los autores de ese proyecto. Le decimos que 
 
 En vez de hacer copy&paste con la URL del repositorio, tenemos la posibilidad de clonarlo directamente desde el vscode indicando el nombre del repositorio. En este caso VSCode deberá **logearse** a nuestra cuenta de github y desde ahí tiene acceso a todos los repositorios alojados en github (incluidos los de nuestra cuenta)
 
+Esta es la opción que yo te recomiendo que uses porque permite a VSCode **logearse** con github, y establecer un vínculo entre github y VSCode. Más adelante, cuando habamos commits, es algo que tendremos que hacer también, por ello es mejor hacerlo ahora
+
+Primero asegúrate que te has logeado en github desde el navegador. Sabrás que estás logeado si ves tu foto en la esquina superior derecha. Por ejemplo, en mi caso, este es el pantallazo de mi cuenta, donde ya estoy logeado
+
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/blob/main/L01/VScode-login-01.png)  
+
+El siguiente paso es pinchar en la opción **Clone repository** y luego en **Clone from Github**
+
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/blob/main/L01/VScode-login-02.png)  
+
+
+
 🚧 🚧
 (DEBUG)
 
