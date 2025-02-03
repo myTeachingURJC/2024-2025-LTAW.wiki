@@ -88,7 +88,7 @@ Para manejar los **repositorios** tenemos que tener **instalada** la herramienta
 
 ```
 $ git --version
-git version 2.34.1
+git version 2.43.0
 ```
 
 Si ya lo tienes instalado, al ejecutar este comando te aparecerá la **versión** (cualquier versión nos servirá. Esta es la que tengo yo instalada en mi equipo). Si no lo tienes instalado te aparecerá un **mensaje de error** diciendo algo así como que **El comando git es incorrecto o no se ah encontrado** 
