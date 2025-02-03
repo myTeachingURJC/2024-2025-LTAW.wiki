@@ -226,6 +226,22 @@ Se abre una pestaña nueva en el navegador para que seleccionemos el usuario al 
 
 ![](https://github.com/myTeachingURJC/2024-2025-LTAW/blob/main/L01/VScode-login-04.png)  
 
+Ahora volverá automáticamente a VSCode y como ya está realizado el registro, el VSCode podrá acceder a los repositorios de nuestra cuenta de github. En mi caso el primer repo que aparece es precisamente el de **LTAW-PRACTICAS**:
+
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/blob/main/L01/VScode-login-05.png)
+
+Se nos abre el explorador de ficheros para que indiquemos el lugar donde queremos clonar el repositorio de prácticas. Una vez localizado pinchamos en **Seleccionar**
+
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/blob/main/L01/VScode-login-06.png)    
+
+VScode nos pregunta si queremos abrir ese proyecto. Pinchamos en **Open**
+
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/blob/main/L01/VScode-login-07.png)  
+
+Se nos abre el proyecto. ¡Ya estamos listos para trabajar!
+
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/blob/main/L01/VScode-13-github-clone-8.png)  
+
 🚧 🚧
 (DEBUG)
 
