@@ -16,8 +16,10 @@
 
 # Estudiantes
 
+* [Daniel Borja Fernández](https://github.com/dborja2021)  
+* [Patricia Pérez Ochayta](https://github.com/PatriciaPOchayta)  
 
-* [BORJA FERNÁNDEZ, DANIEL](https://github.com/dborja2021)  
+### Pendiente de recibir usuario github
 * BURGOA ACHÁ, JOHANN RAÚL
 * CALDERÓN GONZÁLEZ, ADRIÁN
 * FERNANDEZ NAVARRO, MARIO
@@ -31,7 +33,7 @@
 * MORENO FERNÁNDEZ, LAURA
 * MORENO SALOMÓN, YURIY ALEJANDRO
 * PÉREZ GÓMEZ, DANIEL
-* PÉREZ OCHAYTA, PATRICIA
+
 * PLAZA AENLLE, LUCAS
 * RUIZ SEVILLA, RAÚL
 * SANTA CRUZ DEL MORAL, DAVID
