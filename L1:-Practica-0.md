@@ -253,9 +253,6 @@ Desde ahí, también, podemos desconectarnos (sign out) si queremos
 
 ### Haciendo una modificación
 
-🚧 🚧
-(DEBUG)
-
 Es importante tener en la cabeza que ahora **tenemos 2 repositorios**: uno está en github (en la nube), que llamamos **repositorio remoto** y el otro está en nuestra **máquina local**. Los cambios que hagamos desde VSCode nos afectan a lo que tenemos en nuestra máquina local, pero **NO** al repositorio remoto
 
 Vamos a hacer nuestros **primeros cambios** en el proyecto local. Desplegamos la **carepta P0** y pinchamos en el fichero **README.md** para que se nos abra en la parte derecha del VSCode:
@@ -356,7 +353,17 @@ En la parte inferior izquierda de la ventana de VSCode vemos que hay 2 commits q
 
 ![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L01/captura-16.png)
 
-La operación de llevar los cambios del repositorio LOCAL al REMOTO se denomina **push**. **La primera vez que realizamos esta sincronización** el proceso es diferente, ya que la aplicación VSCode **NO TIENE AUTORIZACIÓN** para acceder a tu cuenta de Github. Esta primera vez el proceso es más lento, pero las demás veces será muy rápido:
+La operación de llevar los cambios del repositorio LOCAL al REMOTO se denomina **push**. **La primera vez que realizamos esta sincronización** el proceso es diferente, ya que la aplicación VSCode **NO TIENE AUTORIZACIÓN** para acceder a tu cuenta de Github. Esta primera vez el proceso es más lento, pero las demás veces será muy rápido.
+
+Si **Nos hemos logeado previamente**, la operación de **sync** se hace automáticamente. Al apretar se envían todos los commits al repositorio remoto y vemos en la parte inferior que no quedan commits pendientes:
+
+![](https://raw.githubusercontent.com/myTeachingURJC/2024-2025-LTAW/main/L01/captura-22.png)  
+
+Si no estuviésemos logeados, el proceso comenzará automáticamente, y será similar al indicado en la sección []()  
+
+🚧 🚧
+(DEBUG)
+
 
 Para indicar que queremos **sincronizarnos** pulsamos con el ratón en **botón de sincronización**, indicado en el dibujo anterior. Antes de pulsar, si simplemente dejamos el ratón encima, nos aparecerá más información:
 
