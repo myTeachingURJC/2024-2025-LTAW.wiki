@@ -18,6 +18,7 @@
 
 * [Daniel Borja Fernández](https://github.com/dborja2021)  
 * [Patricia Pérez Ochayta](https://github.com/PatriciaPOchayta)  
+* [Diego Sota Rebollo](https://github.com/yodak025)  
 
 ### Pendiente de recibir usuario github
 * BURGOA ACHÁ, JOHANN RAÚL
@@ -33,11 +34,9 @@
 * MORENO FERNÁNDEZ, LAURA
 * MORENO SALOMÓN, YURIY ALEJANDRO
 * PÉREZ GÓMEZ, DANIEL
-
 * PLAZA AENLLE, LUCAS
 * RUIZ SEVILLA, RAÚL
 * SANTA CRUZ DEL MORAL, DAVID
-* SOTA REBOLLO, DIEGO
 * TORRES HERNÁNDEZ, ALVARO
 * ZHOU, HAO
 
