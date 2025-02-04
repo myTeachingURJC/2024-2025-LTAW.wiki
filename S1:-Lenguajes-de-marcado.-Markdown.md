@@ -33,6 +33,7 @@
   * [Fórmulas matemáticas](#f%C3%B3rmulas-matem%C3%A1ticas)  
   * [Notas](#notas)  
   * [Diagramas](#diagramas)  
+  * [Ficheros 3D en STL](#ficheros-3d-en-stl)  
   * [Código HTML](#c%C3%B3digo-html)  
     * [Comentarios](#comentarios)  
     * [Desplegado de información](#desplegado-de-informaci%C3%B3n)  
