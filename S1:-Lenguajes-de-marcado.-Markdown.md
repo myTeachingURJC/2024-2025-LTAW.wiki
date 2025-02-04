@@ -618,6 +618,21 @@ Sin embargo, el markdown de Github permite poner notas más vistosas:
         C-->D;
 ```
 
+```marmaid
+---
+title: Simple sample
+---
+stateDiagram-v2
+    [*] --> Still
+    Still --> [*]
+
+    Still --> Moving
+    Moving --> Still
+    Moving --> Crash
+    Crash --> [*]
+
+```
+
 graph TD;
     A-->B;
     A-->C;
