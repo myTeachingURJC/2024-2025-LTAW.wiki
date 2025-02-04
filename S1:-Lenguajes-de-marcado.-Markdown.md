@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/blob/main/S01/Portada/Portada.svg)
 
 # Sesión 1: Lenguajes de marcado. Markdown
 
