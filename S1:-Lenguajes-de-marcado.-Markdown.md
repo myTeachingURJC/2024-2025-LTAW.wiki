@@ -521,6 +521,13 @@ Que se genera con esta sintáxis:
 
 **NOTA**: Como se trata de una extensión NO estandarizada, funciona bien sólo en las aplicaciones que lo soportan. Por ejemplo en gitbub. Sin embargo, la extensión **Markdown PDF** que veremos en el siguiente apartado, no es capaz de renderizar correctamente las ecuaciones, todavía
 
+### Notas
+
+> **_NOTE:_**  The note content.  
+
+🚧 🚧
+(DEBUG)
+
 ## Practicando Markdown con VSCode
 
 En visual studio Code podemos escribir muy fácilmente documentos en markdown y renderizarlos. Para probar su funcionamiento abrimos el proyecto **LTAW-PRACTICAS** que ya tenemos creado y abrimos el fichero **README.md** dentro de la **carpeta P0**
