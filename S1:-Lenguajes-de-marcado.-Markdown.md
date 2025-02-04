@@ -553,7 +553,7 @@ Podemos añadir líneas horizontales para resaltar la nota más:
 
 Sin embargo, el markdown de Github permite poner notas más vistosas:
 
-> [!NOTE]  
+> [!NOTA]  
 > Highlights information that users should take into account, even when skimming.
 
 > [!TIP]
