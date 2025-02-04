@@ -855,6 +855,17 @@ endsolid Mesh
 ````
 
 
+```stl
+solid Mesh
+  facet normal -1 0 0
+    outer loop
+      vertex 0 0 0
+      vertex 0 0 10
+      vertex 0 10 0
+    endloop
+  endfacet
+endsolid Mesh
+```
 
 🚧 🚧
 (DEBUG)
