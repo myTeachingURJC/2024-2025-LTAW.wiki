@@ -528,12 +528,15 @@ A veces nos interesa añadir notas al texto, para resaltar ciertas ideas, coment
 
 ---
 > **_NOTA:_**  Esta es una nota creada con markdown estándard
+
 ---
 
 La creamos con las siguientes marcas:
 
 ```md
+---
 > **_NOTA:_**  Esta es una nota creada con markdown estándard
+---
 ```
 
 Sin embargo, el markdown de Github permite poner notas más vistosas:
