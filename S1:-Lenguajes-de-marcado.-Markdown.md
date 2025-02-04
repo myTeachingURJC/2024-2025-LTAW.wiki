@@ -611,11 +611,27 @@ En los **documentos markdown** que se suben a github se pueden meter **etiquetas
 
 #### Comentarios
 
+Los comentarios en HTML nos permiten introducir información adicional en el Markdown, que NO SERÁ RENDERIZADA
+
+```markdown
+<!-- Esto es un comentario -->
+```
+
+Un uso muy frecuente de los comentarios es OCULTAR partes de nuestro documento markdown. Al colocar los comentarios el markdown situado en el interior se deshabilita, y esto nos permite ocultar texto temporalmente
+
+<!--
+#### test
+-->
+
 🚧 🚧
 (DEBUG)
 
 * Desplegado de información
 * STLs...
+https://github.com/lroa2019/MECATRONICA-2024-2025/wiki#l2-clase-markdown
+* Diagramas (marmaid)
+
+
 
 ## Practicando Markdown con VSCode
 
