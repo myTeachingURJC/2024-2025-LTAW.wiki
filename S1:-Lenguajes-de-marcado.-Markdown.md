@@ -1041,5 +1041,6 @@ Realizar la actividad pedida en el apartado [Practicando markdown con VSCode](#p
 
 * [Manual de markdown para Github](https://docs.github.com/es/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)  
 * [Lenguaje de marcado](https://es.wikipedia.org/wiki/Lenguaje_de_marcado). Wikipedia
+* [Rendering STL in Markdown on Github](https://www.vanderveer.io/github-markdown-render-stl/)  
 * [Escuela de Ingeniería de Fuenlabrada (URJC)](https://www.urjc.es/universidad/facultades/escuela-de-ingenieria-de-fuenlabrada)  
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
