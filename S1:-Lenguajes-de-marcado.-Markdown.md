@@ -627,7 +627,7 @@ La etiqueta `<details>` de HTML nos permite introducir información que se plieg
 
 <details>
   <summary>Más información</summary>
-  Esta información aparece al **desplagarse**....
+  Esta información aparece al desplagarse....
   </summary>
 </details>
 
