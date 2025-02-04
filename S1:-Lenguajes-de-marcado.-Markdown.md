@@ -608,7 +608,9 @@ Sin embargo, el markdown de Github permite poner notas más vistosas:
 
 ### Diagramas
 
-* [mermaid](https://mermaid.js.org/#/)  
+Se pueden crear diagramas fácilmente utilizando la sintáxis de [mermaid](https://mermaid.js.org/#/) 
+
+Este es un ejemplo de un grafo:
 
 ```mermaid
     graph TD;
@@ -616,6 +618,12 @@ Sin embargo, el markdown de Github permite poner notas más vistosas:
         A-->C;
         B-->D;
         C-->D;
+```
+
+De obtiene con este código:
+
+```markdown
+  \```
 ```
 
 ```mermaid
