@@ -20,13 +20,14 @@
 * [Patricia Pérez Ochayta](https://github.com/PatriciaPOchayta)  
 * [Diego Sota Rebollo](https://github.com/yodak025)  
 * [Daniel Pérez Gómez](https://github.com/dperezg2021)  
+* [Carlos Gómez-escalonilla del casar](https://github.com/carlosgomezcasar)  
+* [Lucas Plaza Aenlle](https://github.com/lplaaza)  
+* [Sergio Gil Pulido](https://github.com/sergilp)  
 
 ### Pendiente de recibir usuario github
 * BURGOA ACHÁ, JOHANN RAÚL
 * CALDERÓN GONZÁLEZ, ADRIÁN
 * FERNANDEZ NAVARRO, MARIO
-* GIL PULIDO, SERGIO
-* GÓMEZ-ESCALONILLA DEL CASAR, CARLOS
 * GRANDE GARCÍA, ALEJANDRO
 * GUAYGUA WALPER, LORENA
 * HIDALGO ORTEGA, VÍCTOR
@@ -34,7 +35,6 @@
 * JIMÉNEZ LUIS, RAÚL
 * MORENO FERNÁNDEZ, LAURA
 * MORENO SALOMÓN, YURIY ALEJANDRO
-* PLAZA AENLLE, LUCAS
 * RUIZ SEVILLA, RAÚL
 * 😎 SANTA CRUZ DEL MORAL, DAVID
 * TORRES HERNÁNDEZ, ALVARO
