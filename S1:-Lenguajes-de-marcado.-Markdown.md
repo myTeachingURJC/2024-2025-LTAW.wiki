@@ -1031,15 +1031,15 @@ Realizar la actividad pedida en el apartado [Practicando markdown con VSCode](#p
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
-![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/logos-urjc-gsyc-peloto-jderobot.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/refs/heads/main/Portada/Logo-urjc-gsyc.svg)
 
 # Licencia
 
-![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+[![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/refs/heads/main/Portada/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
 
 # Enlaces
 
 * [Manual de markdown para Github](https://docs.github.com/es/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)  
 * [Lenguaje de marcado](https://es.wikipedia.org/wiki/Lenguaje_de_marcado). Wikipedia
+* [Escuela de Ingeniería de Fuenlabrada (URJC)](https://www.urjc.es/universidad/facultades/escuela-de-ingenieria-de-fuenlabrada)  
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
-* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
