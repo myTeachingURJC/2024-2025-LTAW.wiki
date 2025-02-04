@@ -617,11 +617,18 @@ Los comentarios en HTML nos permiten introducir información adicional en el Mar
 <!-- Esto es un comentario -->
 ```
 
-Un uso muy frecuente de los comentarios es OCULTAR partes de nuestro documento markdown. Al colocar los comentarios el markdown situado en el interior se deshabilita, y esto nos permite ocultar texto temporalmente
+Un uso muy frecuente de los comentarios es **OCULTAR** partes de nuestro documento markdown. Al colocar los comentarios el markdown situado en el interior se deshabilita, y esto nos permite ocultar texto temporalmente
 
-<!--
-#### test
--->
+#### Desplegado de información
+
+La etiqueta `<details>` de HTML nos permite introducir información que se pliega/despliega. Lo vemos en este ejemplo:
+
+
+<details>
+  <summary>Más información</summary>
+  Esta información aparece al desplagarse....
+  </summary>
+</details>
 
 🚧 🚧
 (DEBUG)
