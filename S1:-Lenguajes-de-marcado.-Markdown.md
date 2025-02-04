@@ -23,6 +23,7 @@
   * [Encabezados](#encabezados)  
   * [Texto y saltos de línea](#texto-y-saltos-de-l%C3%ADnea)  
   * [Listas](#listas)  
+  * [Lista de tareas](#lista-de-tareas)  
   * [Resaltado de texto](#resaltado-de-texto)
   * [Código](#c%C3%B3digo)  
   * [Enlaces internos y externos](#enlaces-internos-y-externos)  
