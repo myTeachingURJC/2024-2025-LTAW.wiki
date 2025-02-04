@@ -712,7 +712,7 @@ Este arbol representa la **estructura** del tipo de documento **generic**, que e
 
 ### Ejercicio 4
 
-Dado el siguiente documento escrito en markdown, dibuja: 
+Dado el siguiente documento escrito en markdown,
 
 ```markdown
 # FPGAs
@@ -733,6 +733,7 @@ Dado el siguiente documento escrito en markdown, dibuja:
 4. iceBreaker
 5. TinyFPGA
 ```
+Dibuja: 
 
 * **a)** Su **diagrama de contenedores**
 * **b)** Su **estructura en árbol**
