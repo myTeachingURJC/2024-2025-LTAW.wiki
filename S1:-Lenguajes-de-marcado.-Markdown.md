@@ -313,6 +313,17 @@ Y este es el **renderizado**:
 
 ![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S01/markdown-04.png)
 
+### Lista de tareas
+
+Puedes crear lista de tareas, marcadas y no marcadas. Por ejemplo:
+
+- [x] Estudiar markdown
+- [x] Practicar con markdown
+- [ ] Hacer la wiki
+
+🚧 🚧
+(DEBUG)
+
 ### Resaltado de texto
 
 El texto se puede resaltar en cursiva colocando un `*` al comienzo y otro al final. Para resaltar en negrita se colocan dos asteriscos consecutivos `**`
