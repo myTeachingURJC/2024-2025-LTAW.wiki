@@ -614,6 +614,9 @@ En los **documentos markdown** que se suben a github se pueden meter **etiquetas
 🚧 🚧
 (DEBUG)
 
+* Desplegado de información
+* STLs...
+
 ## Practicando Markdown con VSCode
 
 En visual studio Code podemos escribir muy fácilmente documentos en markdown y renderizarlos. Para probar su funcionamiento abrimos el proyecto **LTAW-PRACTICAS** que ya tenemos creado y abrimos el fichero **README.md** dentro de la **carpeta P0**
