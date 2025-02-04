@@ -629,6 +629,15 @@ graph TD;
 
 * [graphviz](https://graphviz.org/)  
 
+{% dot attack_plan.svg
+    digraph G {
+        rankdir=LR
+        Earth [peripheries=2]
+        Mars
+        Earth -> Mars
+    }
+%}
+
 ### Ficheros 3D en STL
 
 
