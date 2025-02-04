@@ -318,12 +318,17 @@ Y este es el **renderizado**:
 
 Puedes crear lista de tareas, marcadas y no marcadas. Por ejemplo:
 
+```markdown
 - [x] Estudiar markdown
 - [x] Practicar con markdown
 - [ ] Hacer la wiki
+```
 
-🚧 🚧
-(DEBUG)
+Produce este renderizado:
+
+- [x] Estudiar markdown
+- [x] Practicar con markdown
+- [ ] Hacer la wiki
 
 ### Resaltado de texto
 
