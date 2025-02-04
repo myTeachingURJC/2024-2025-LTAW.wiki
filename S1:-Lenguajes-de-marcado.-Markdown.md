@@ -526,7 +526,9 @@ Que se genera con esta sintáxis:
 
 A veces nos interesa añadir notas al texto, para resaltar ciertas ideas, comentar posibles errores, etc. Una manera de hacerlo con Markdown estándar sería algo como esto:
 
+---
 > **_NOTA:_**  Esta es una nota creada con markdown estándard
+---
 
 La creamos con las siguientes marcas:
 
@@ -536,7 +538,7 @@ La creamos con las siguientes marcas:
 
 Sin embargo, el markdown de Github permite poner notas más vistosas:
 
----
+
 **NOTE**
 
 It works with almost all markdown flavours (the below blank line matters).
