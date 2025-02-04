@@ -608,15 +608,14 @@ Sin embargo, el markdown de Github permite poner notas más vistosas:
 
 ### Diagramas
 
- (marmaid)
+* [mermaid](https://mermaid.js.org/#/)  
+* [graphviz](https://graphviz.org/)  
+
 ### Ficheros 3D en STL
 
 
 🚧 🚧
 (DEBUG)
-
-* STLs...
-https://github.com/lroa2019/MECATRONICA-2024-2025/wiki#l2-clase-markdown
 
 
 ### Código HTML
