@@ -627,14 +627,13 @@ La etiqueta `<details>` de HTML nos permite introducir información que se plieg
 
 <details>
   <summary>Más información</summary>
-  Esta información aparece al desplagarse....
+  Esta información aparece al **desplagarse**....
   </summary>
 </details>
 
 🚧 🚧
 (DEBUG)
 
-* Desplegado de información
 * STLs...
 https://github.com/lroa2019/MECATRONICA-2024-2025/wiki#l2-clase-markdown
 * Diagramas (marmaid)
