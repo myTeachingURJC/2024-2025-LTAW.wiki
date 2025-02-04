@@ -553,21 +553,38 @@ Podemos añadir líneas horizontales para resaltar la nota más:
 
 Sin embargo, el markdown de Github permite poner notas más vistosas:
 
-> [!NOTA]  
-> Highlights information that users should take into account, even when skimming.
+> [!NOTE]  
+> Esta es una nota del Markdown de Github
 
 > [!TIP]
-> Optional information to help a user be more successful.
+> Se usa para dar información adicional (Trucos)
 
 > [!IMPORTANT]  
-> Crucial information necessary for users to succeed.
+> Información importante!
 
 > [!WARNING]  
-> Critical content demanding immediate user attention due to potential risks.
+> Información crítica que requiere una atención especial del usuario
 
 > [!CAUTION]
-> Negative potential consequences of an action.
+> Precaución! Este comando puede borrar tu disco duro!
 
+
+```md
+> [!NOTE]  
+> Esta es una nota del Markdown de Github
+
+> [!TIP]
+> Se usa para dar información adicional (Trucos)
+
+> [!IMPORTANT]  
+> Información importante!
+
+> [!WARNING]  
+> Información crítica que requiere una atención especial del usuario
+
+> [!CAUTION]
+> Precaución! Este comando puede borrar tu disco duro!
+```
 
 
 🚧 🚧
