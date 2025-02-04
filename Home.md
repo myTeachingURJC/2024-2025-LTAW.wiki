@@ -23,20 +23,20 @@
 * [Carlos Gómez-escalonilla del casar](https://github.com/carlosgomezcasar)  
 * [Lucas Plaza Aenlle](https://github.com/lplaaza)  
 * [Sergio Gil Pulido](https://github.com/sergilp)  
+* [Raul Jiménez Luis](https://github.com/rjimenezz)  
+* [Laura Moreno Fernández](https://github.com/lmorenof2021)  
+* [Mario Fernández Navarro](https://github.com/mfernandezn2021)  
+* [Adrián Calderón González](https://github.com/acalderon2021)  
+* [Yuriy Alejandro Moreno Salomón](https://github.com/yamoreno2021)  
+* 😎 [David Santa Cruz del Moral](https://github.com/dsanta2021)  
 
 ### Pendiente de recibir usuario github
 * BURGOA ACHÁ, JOHANN RAÚL
-* CALDERÓN GONZÁLEZ, ADRIÁN
-* FERNANDEZ NAVARRO, MARIO
 * GRANDE GARCÍA, ALEJANDRO
 * GUAYGUA WALPER, LORENA
 * HIDALGO ORTEGA, VÍCTOR
 * JIMENEZ ALONSO, ELOY
-* JIMÉNEZ LUIS, RAÚL
-* MORENO FERNÁNDEZ, LAURA
-* MORENO SALOMÓN, YURIY ALEJANDRO
 * RUIZ SEVILLA, RAÚL
-* 😎 SANTA CRUZ DEL MORAL, DAVID
 * TORRES HERNÁNDEZ, ALVARO
 * ZHOU, HAO
 
