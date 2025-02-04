@@ -606,7 +606,9 @@ Sin embargo, el markdown de Github permite poner notas más vistosas:
 
 ### Código HTML
 
+En los **documentos markdown** que se suben a github se pueden meter **etiquetas HTML**. Esto nos permite utilizar toda la potencia de este lenguaje para hacer páginas más bonitas, aunque se recomienda no abusar
 
+#### Comentarios
 
 🚧 🚧
 (DEBUG)
