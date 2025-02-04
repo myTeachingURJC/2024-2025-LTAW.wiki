@@ -547,7 +547,7 @@ A veces nos interesa añadir notas al texto, para resaltar ciertas ideas, coment
 
 La creamos con las siguientes marcas:
 
-```md
+```markdown
 > **_NOTA:_**  Esta es una nota creada con markdown estándard
 ```
 
@@ -559,7 +559,7 @@ Podemos añadir líneas horizontales para resaltar la nota más:
 
 ---
 
-```md
+```markdown
 ---
 > **_NOTA:_**  
 >  Esta es otra nota creada con markdown estándard
@@ -586,7 +586,7 @@ Sin embargo, el markdown de Github permite poner notas más vistosas:
 > Precaución! Este comando puede borrar tu disco duro!
 
 
-```md
+```markdown
 > [!NOTE]  
 > Esta es una nota del Markdown de Github
 
