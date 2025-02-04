@@ -29,16 +29,17 @@
 * [Adrián Calderón González](https://github.com/acalderon2021)  
 * [Yuriy Alejandro Moreno Salomón](https://github.com/yamoreno2021)  
 * 😎 [David Santa Cruz del Moral](https://github.com/dsanta2021)  
+* [Hao Zhou](https://github.com/hzhou2021)  
 
 ### Pendiente de recibir usuario github
-* BURGOA ACHÁ, JOHANN RAÚL
-* GRANDE GARCÍA, ALEJANDRO
+* 🔄 BURGOA ACHÁ, JOHANN RAÚL
+* 🔄 GRANDE GARCÍA, ALEJANDRO
 * GUAYGUA WALPER, LORENA
 * HIDALGO ORTEGA, VÍCTOR
 * JIMENEZ ALONSO, ELOY
 * RUIZ SEVILLA, RAÚL
 * TORRES HERNÁNDEZ, ALVARO
-* ZHOU, HAO
+
 
 **Total estudiantes**: 21
 
