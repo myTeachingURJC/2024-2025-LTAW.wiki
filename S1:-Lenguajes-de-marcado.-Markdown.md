@@ -603,6 +603,9 @@ Sin embargo, el markdown de Github permite poner notas más vistosas:
 > Precaución! Este comando puede borrar tu disco duro!
 ```
 
+### Código html
+
+
 
 🚧 🚧
 (DEBUG)
