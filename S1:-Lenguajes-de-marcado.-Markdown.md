@@ -627,9 +627,18 @@ La etiqueta `<details>` de HTML nos permite introducir información que se plieg
 
 <details>
   <summary>Más información</summary>
-  Esta información aparece al desplagarse....
-  </summary>
+  Esta información aparece al **desplagarse**....
 </details>
+
+    <details>
+      <summary>There's code inside this dropdown...</summary>
+      <br>
+      
+      This is how you add `code` in a dropdown:
+      ```javascript
+      console.log("Hello, world!");
+      ```
+    </details>
 
 🚧 🚧
 (DEBUG)
