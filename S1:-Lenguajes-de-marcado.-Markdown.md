@@ -620,11 +620,19 @@ Este es un ejemplo de un grafo:
         C-->D;
 ```
 
-De obtiene con este código:
+Se obtiene con este código:
 
-```markdown
-  \```
+````markdown
+```mermaid
+    graph TD;
+        A-->B;
+        A-->C;
+        B-->D;
+        C-->D;
 ```
+````
+
+Este es otro ejemplo de un **diagrama de estados**:
 
 ```mermaid
 ---
@@ -638,39 +646,25 @@ stateDiagram-v2
     Moving --> Still
     Moving --> Crash
     Crash --> [*]
-
 ```
 
-graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
+Que se obteiene con:
 
+````markdown
+```mermaid
+---
+title: Simple sample
+---
+stateDiagram-v2
+    [*] --> Still
+    Still --> [*]
 
-
-
-* [graphviz](https://graphviz.org/)  
-
-
-```graphviz
-digraph finite_state_machine {
-    rankdir=LR;
-    size="8,5"
-
-    node [shape = doublecircle]; S;
-    node [shape = point ]; qi
-
-    node [shape = circle];
-    qi -> S;
-    S  -> q1 [ label = "a" ];
-    S  -> S  [ label = "a" ];
-    q1 -> S  [ label = "a" ];
-    q1 -> q2 [ label = "ddb" ];
-    q2 -> q1 [ label = "b" ];
-    q2 -> q2 [ label = "b" ];
-}
+    Still --> Moving
+    Moving --> Still
+    Moving --> Crash
+    Crash --> [*]
 ```
+````
 
 ### Ficheros 3D en STL
 
