@@ -526,18 +526,24 @@ Que se genera con esta sintáxis:
 
 A veces nos interesa añadir notas al texto, para resaltar ciertas ideas, comentar posibles errores, etc. Una manera de hacerlo con Markdown estándar sería algo como esto:
 
----
 > **_NOTA:_**  Esta es una nota creada con markdown estándard
-
----
 
 La creamos con las siguientes marcas:
 
 ```md
----
 > **_NOTA:_**  Esta es una nota creada con markdown estándard
----
 ```
+
+Podemos añadir líneas horizontales para resaltar la nota más:
+
+---
+> **_NOTA:_**  
+>  Esta es una nota creada con markdown estándard
+
+---
+
+
+
 
 Sin embargo, el markdown de Github permite poner notas más vistosas:
 
