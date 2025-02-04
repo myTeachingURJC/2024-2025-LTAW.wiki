@@ -606,6 +606,19 @@ Sin embargo, el markdown de Github permite poner notas más vistosas:
 > Precaución! Este comando puede borrar tu disco duro!
 ```
 
+### Diagramas
+
+ (marmaid)
+### Ficheros 3D en STL
+
+
+🚧 🚧
+(DEBUG)
+
+* STLs...
+https://github.com/lroa2019/MECATRONICA-2024-2025/wiki#l2-clase-markdown
+
+
 ### Código HTML
 
 En los **documentos markdown** que se suben a github se pueden meter **etiquetas HTML**. Esto nos permite utilizar toda la potencia de este lenguaje para hacer páginas más bonitas, aunque se recomienda no abusar
@@ -624,27 +637,19 @@ Un uso muy frecuente de los comentarios es **OCULTAR** partes de nuestro documen
 
 La etiqueta `<details>` de HTML nos permite introducir información que se pliega/despliega. Lo vemos en este ejemplo:
 
-
 <details>
   <summary>Más información</summary>
-  Esta información aparece al **desplagarse**....
+  Esta información aparece al desplagarse....
 </details>
 
+
+```markdown
 <details>
-  <summary>There's code inside this dropdown...</summary>
-  <br>
-  This is how you add `code` in a dropdown:
-```javascript
-    console.log("Hello, world!");
-```
+  <summary>Más información</summary>
+  Esta información aparece al desplagarse....
 </details>
+```
 
-🚧 🚧
-(DEBUG)
-
-* STLs...
-https://github.com/lroa2019/MECATRONICA-2024-2025/wiki#l2-clase-markdown
-* Diagramas (marmaid)
 
 
 
