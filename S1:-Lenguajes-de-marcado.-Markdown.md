@@ -534,6 +534,15 @@ La creamos con las siguientes marcas:
 > **_NOTA:_**  Esta es una nota creada con markdown estándard
 ```
 
+Sin embargo, el markdown de Github permite poner notas más vistosas:
+
+---
+**NOTE**
+
+It works with almost all markdown flavours (the below blank line matters).
+
+---
+
 🚧 🚧
 (DEBUG)
 
