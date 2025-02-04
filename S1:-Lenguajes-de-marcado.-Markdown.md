@@ -618,7 +618,7 @@ Sin embargo, el markdown de Github permite poner notas más vistosas:
         C-->D;
 ```
 
-```marmaid
+```mermaid
 ---
 title: Simple sample
 ---
