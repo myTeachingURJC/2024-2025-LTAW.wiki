@@ -854,19 +854,6 @@ endsolid Mesh
 ```
 ````
 
-
-```stl
-solid Mesh
-  facet normal -1 0 0
-    outer loop
-      vertex 0 0 0
-      vertex 0 0 10
-      vertex 0 10 0
-    endloop
-  endfacet
-endsolid Mesh
-```
-
 ### Código HTML
 
 En los **documentos markdown** que se suben a github se pueden meter **etiquetas HTML**. Esto nos permite utilizar toda la potencia de este lenguaje para hacer páginas más bonitas, aunque se recomienda no abusar
