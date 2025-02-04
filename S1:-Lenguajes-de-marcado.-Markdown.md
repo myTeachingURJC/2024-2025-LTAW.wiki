@@ -30,6 +30,7 @@
   * [Citas](#citas)  
   * [Tablas](#tablas)  
   * [Fórmulas matemáticas](#f%C3%B3rmulas-matem%C3%A1ticas)  
+  * [Notas](#notas)  
 * [Practicando markdown con VSCode](#practicando-markdown-con-vscode)  
 * [Generar un fichero PDF a partir de markdown](#generar-un-fichero-pdf-a-partir-de-markdown)  
 * [Líneas futuras](#l%C3%ADneas-futuras)  
