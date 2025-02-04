@@ -674,88 +674,88 @@ Es posible también mostrar **objetos 3D** que estén en formato STL (de texto).
 
 ```stl
 solid Mesh
-  facet normal -1.000000 0.000000 0.000000
+  facet normal -1 0 0
     outer loop
-      vertex 0.000000 0.000000 0.000000
-      vertex 0.000000 0.000000 10.000000
-      vertex 0.000000 10.000000 0.000000
+      vertex 0 0 0
+      vertex 0 0 10
+      vertex 0 10 0
     endloop
   endfacet
-  facet normal -1.000000 0.000000 0.000000
+  facet normal -1 0 0
     outer loop
-      vertex 0.000000 10.000000 0.000000
-      vertex 0.000000 0.000000 10.000000
-      vertex 0.000000 10.000000 10.000000
+      vertex 0 10 0
+      vertex 0 0 10
+      vertex 0 10 10
     endloop
   endfacet
-  facet normal 1.000000 0.000000 0.000000
+  facet normal 1 0 0
     outer loop
-      vertex 10.000000 0.000000 10.000000
-      vertex 10.000000 0.000000 0.000000
-      vertex 10.000000 10.000000 0.000000
+      vertex 10 0 10
+      vertex 10 0 0
+      vertex 10 10 0
     endloop
   endfacet
-  facet normal 1.000000 -0.000000 0.000000
+  facet normal 1 -0 0
     outer loop
-      vertex 10.000000 0.000000 10.000000
-      vertex 10.000000 10.000000 0.000000
-      vertex 10.000000 10.000000 10.000000
+      vertex 10 0 10
+      vertex 10 10 0
+      vertex 10 10 10
     endloop
   endfacet
-  facet normal 0.000000 -1.000000 0.000000
+  facet normal 0 -1 0
     outer loop
-      vertex 10.000000 0.000000 0.000000
-      vertex 10.000000 0.000000 10.000000
-      vertex 0.000000 0.000000 0.000000
+      vertex 10 0 0
+      vertex 10 0 10
+      vertex 0 0 0
     endloop
   endfacet
-  facet normal 0.000000 -1.000000 0.000000
+  facet normal 0 -1 0
     outer loop
-      vertex 0.000000 0.000000 0.000000
-      vertex 10.000000 0.000000 10.000000
-      vertex 0.000000 0.000000 10.000000
+      vertex 0 0 0
+      vertex 10 0 10
+      vertex 0 0 10
     endloop
   endfacet
-  facet normal 0.000000 1.000000 0.000000
+  facet normal 0 1 0
     outer loop
-      vertex 10.000000 10.000000 10.000000
-      vertex 10.000000 10.000000 0.000000
-      vertex 0.000000 10.000000 0.000000
+      vertex 10 10 10
+      vertex 10 10 0
+      vertex 0 10 0
     endloop
   endfacet
-  facet normal 0.000000 1.000000 0.000000
+  facet normal 0 1 0
     outer loop
-      vertex 10.000000 10.000000 10.000000
-      vertex 0.000000 10.000000 0.000000
-      vertex 0.000000 10.000000 10.000000
+      vertex 10 10 10
+      vertex 0 10 0
+      vertex 0 10 10
     endloop
   endfacet
-  facet normal 0.000000 0.000000 -1.000000
+  facet normal 0 0 -1
     outer loop
-      vertex 0.000000 10.000000 0.000000
-      vertex 10.000000 10.000000 0.000000
-      vertex 0.000000 0.000000 0.000000
+      vertex 0 10 0
+      vertex 10 10 0
+      vertex 0 0 0
     endloop
   endfacet
-  facet normal 0.000000 0.000000 -1.000000
+  facet normal 0 0 -1
     outer loop
-      vertex 0.000000 0.000000 0.000000
-      vertex 10.000000 10.000000 0.000000
-      vertex 10.000000 0.000000 0.000000
+      vertex 0 0 0
+      vertex 10 10 0
+      vertex 10 0 0
     endloop
   endfacet
-  facet normal 0.000000 0.000000 1.000000
+  facet normal 0 0 1
     outer loop
-      vertex 10.000000 10.000000 10.000000
-      vertex 0.000000 10.000000 10.000000
-      vertex 0.000000 0.000000 10.000000
+      vertex 10 10 10
+      vertex 0 10 10
+      vertex 0 0 10
     endloop
   endfacet
-  facet normal 0.000000 0.000000 1.000000
+  facet normal 0 0 1
     outer loop
-      vertex 10.000000 10.000000 10.000000
-      vertex 0.000000 0.000000 10.000000
-      vertex 10.000000 0.000000 10.000000
+      vertex 10 10 10
+      vertex 0 0 10
+      vertex 10 0 10
     endloop
   endfacet
 endsolid Mesh
@@ -764,97 +764,6 @@ endsolid Mesh
 Se obteiene con este código:
 
 ````markdown
-```stl
-solid Mesh
-  facet normal -1.000000 0.000000 0.000000
-    outer loop
-      vertex 0.000000 0.000000 0.000000
-      vertex 0.000000 0.000000 10.000000
-      vertex 0.000000 10.000000 0.000000
-    endloop
-  endfacet
-  facet normal -1.000000 0.000000 0.000000
-    outer loop
-      vertex 0.000000 10.000000 0.000000
-      vertex 0.000000 0.000000 10.000000
-      vertex 0.000000 10.000000 10.000000
-    endloop
-  endfacet
-  facet normal 1.000000 0.000000 0.000000
-    outer loop
-      vertex 10.000000 0.000000 10.000000
-      vertex 10.000000 0.000000 0.000000
-      vertex 10.000000 10.000000 0.000000
-    endloop
-  endfacet
-  facet normal 1.000000 -0.000000 0.000000
-    outer loop
-      vertex 10.000000 0.000000 10.000000
-      vertex 10.000000 10.000000 0.000000
-      vertex 10.000000 10.000000 10.000000
-    endloop
-  endfacet
-  facet normal 0.000000 -1.000000 0.000000
-    outer loop
-      vertex 10.000000 0.000000 0.000000
-      vertex 10.000000 0.000000 10.000000
-      vertex 0.000000 0.000000 0.000000
-    endloop
-  endfacet
-  facet normal 0.000000 -1.000000 0.000000
-    outer loop
-      vertex 0.000000 0.000000 0.000000
-      vertex 10.000000 0.000000 10.000000
-      vertex 0.000000 0.000000 10.000000
-    endloop
-  endfacet
-  facet normal 0.000000 1.000000 0.000000
-    outer loop
-      vertex 10.000000 10.000000 10.000000
-      vertex 10.000000 10.000000 0.000000
-      vertex 0.000000 10.000000 0.000000
-    endloop
-  endfacet
-  facet normal 0.000000 1.000000 0.000000
-    outer loop
-      vertex 10.000000 10.000000 10.000000
-      vertex 0.000000 10.000000 0.000000
-      vertex 0.000000 10.000000 10.000000
-    endloop
-  endfacet
-  facet normal 0.000000 0.000000 -1.000000
-    outer loop
-      vertex 0.000000 10.000000 0.000000
-      vertex 10.000000 10.000000 0.000000
-      vertex 0.000000 0.000000 0.000000
-    endloop
-  endfacet
-  facet normal 0.000000 0.000000 -1.000000
-    outer loop
-      vertex 0.000000 0.000000 0.000000
-      vertex 10.000000 10.000000 0.000000
-      vertex 10.000000 0.000000 0.000000
-    endloop
-  endfacet
-  facet normal 0.000000 0.000000 1.000000
-    outer loop
-      vertex 10.000000 10.000000 10.000000
-      vertex 0.000000 10.000000 10.000000
-      vertex 0.000000 0.000000 10.000000
-    endloop
-  endfacet
-  facet normal 0.000000 0.000000 1.000000
-    outer loop
-      vertex 10.000000 10.000000 10.000000
-      vertex 0.000000 0.000000 10.000000
-      vertex 10.000000 0.000000 10.000000
-    endloop
-  endfacet
-endsolid Mesh
-```
-````
-
-
 ```stl
 solid Mesh
   facet normal -1 0 0
@@ -943,6 +852,10 @@ solid Mesh
   endfacet
 endsolid Mesh
 ```
+````
+
+
+
 🚧 🚧
 (DEBUG)
 
