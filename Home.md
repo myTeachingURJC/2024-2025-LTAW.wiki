@@ -34,10 +34,10 @@
 * 🔄 [Johann Raúl Burgoa Achá](https://github.com/jrburgoa)  
 * [Lorena Guaygua Walper](https://github.com/lguaygua2020)  
 * [Eloy Jimenez Alonso](https://github.com/ejimeneza2020)  
+* 🔄 [Alejandro Grande García](https://github.com/AleGran)  
 
 ### Pendiente de recibir usuario github
 
-* 🔄 GRANDE GARCÍA, ALEJANDRO
 * RUIZ SEVILLA, RAÚL
 * TORRES HERNÁNDEZ, ALVARO
 
