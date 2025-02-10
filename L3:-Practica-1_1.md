@@ -135,6 +135,19 @@ obijuan@JANEL:~$ nvm -v
 0.40.1
 ```
 
+Instalamos la última versión estable:
+
+```bash
+obijuan@JANEL:~$ nvm install 22.13.1
+Downloading and installing node v22.13.1...
+Downloading https://nodejs.org/dist/v22.13.1/node-v22.13.1-linux-x64.tar.xz...
+######################################################################### 100.0%
+Computing checksum with sha256sum
+Checksums matched!
+Now using node v22.13.1 (npm v10.9.2)
+Creating default alias: default -> 22.13.1 (-> v22.13.1)
+obijuan@JANEL:~$
+```
 
 
 ## Actividades NO guiadas
