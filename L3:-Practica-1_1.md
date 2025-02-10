@@ -95,6 +95,12 @@ node -v
 
 Si te sale la versión es que todo está funcionando correctamente y ¡lo tienes listo para trabajar! 😀️
 
+### Usando nvm
+
+🚧 TODO 🚧
+
+https://github.com/nvm-sh/nvm
+
 ## Actividades NO guiadas
 
 Ya tienes las especificaiones de la práctica, por lo que la puedes ir desarrollando por tu cuenta. Para practicas y aprender node.js te sugiero que realices los siguientes ejercicios. Si los haces, sitúalos dentro de la **carpeta P1/S2**
