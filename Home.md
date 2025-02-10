@@ -30,13 +30,14 @@
 * [Yuriy Alejandro Moreno Salomón](https://github.com/yamoreno2021)  
 * 😎 [David Santa Cruz del Moral](https://github.com/dsanta2021)  
 * [Hao Zhou](https://github.com/hzhou2021)  
+* [Víctor Hidalgo Ortega](https://github.com/VictorHidalgo2)  
+* 🔄 [Johann Raúl Burgoa Achá](https://github.com/jrburgoa)  
+* [Lorena Guaygua Walper](https://github.com/lguaygua2020)  
+* [Eloy Jimenez Alonso](https://github.com/ejimeneza2020)  
 
 ### Pendiente de recibir usuario github
-* 🔄 BURGOA ACHÁ, JOHANN RAÚL
+
 * 🔄 GRANDE GARCÍA, ALEJANDRO
-* GUAYGUA WALPER, LORENA
-* HIDALGO ORTEGA, VÍCTOR
-* JIMENEZ ALONSO, ELOY
 * RUIZ SEVILLA, RAÚL
 * TORRES HERNÁNDEZ, ALVARO
 
