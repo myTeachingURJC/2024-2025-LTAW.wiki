@@ -101,6 +101,42 @@ Si te sale la versión es que todo está funcionando correctamente y ¡lo tienes
 
 https://github.com/nvm-sh/nvm
 
+```bash
+obijuan@JANEL:~$ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.1/install.sh | bash
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100 16563  100 16563    0     0   479k      0 --:--:-- --:--:-- --:--:--  490k
+=> Downloading nvm from git to '/home/obijuan/.nvm'
+=> Cloning into '/home/obijuan/.nvm'...
+remote: Enumerating objects: 381, done.
+remote: Counting objects: 100% (381/381), done.
+remote: Compressing objects: 100% (324/324), done.
+remote: Total 381 (delta 43), reused 176 (delta 29), pack-reused 0 (from 0)
+Receiving objects: 100% (381/381), 383.82 KiB | 2.44 MiB/s, done.
+Resolving deltas: 100% (43/43), done.
+* (HEAD detached at FETCH_HEAD)
+  master
+=> Compressing and cleaning up git repository
+
+=> Appending nvm source string to /home/obijuan/.bashrc
+=> Appending bash_completion source string to /home/obijuan/.bashrc
+=> Close and reopen your terminal to start using nvm or run the following to use it now:
+
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
+[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+obijuan@JANEL:~$
+```
+
+Cerrar el terminal y abrir uno nuevo. Comprobamos que está correctamente instalado:
+
+```bash
+obijuan@JANEL:~$ nvm -v
+0.40.1
+```
+
+
+
 ## Actividades NO guiadas
 
 Ya tienes las especificaiones de la práctica, por lo que la puedes ir desarrollando por tu cuenta. Para practicas y aprender node.js te sugiero que realices los siguientes ejercicios. Si los haces, sitúalos dentro de la **carpeta P1/S2**
