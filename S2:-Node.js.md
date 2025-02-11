@@ -506,6 +506,7 @@ Los **temporizadores** son elementos a los que tenemos **acceso directo**, sin t
 
 En este ejemplo se llama a **4 funciones de retrollamada**. Una es **tarea1()**, definida como una función clásica, para que se ejecute al cabo de 1 segundo. La otra está definida dentro de los parámetros de **setTimeout()**, e imprime un mensaje en la consola transcurridos 2 segundos desde el comienzo. La tercera es una llamada periódica, a través de **setInterval**. Se imprimen el mensaje "Tic..." cada 200ms. Y por último hay una cuarta llamada que se encarga de **eliminar el temporizador periódico** para que el programa termine
 
+* Programa: `timer-01.js`
 ```node
 //-- Ejemplo de uso de un temporizador
 
