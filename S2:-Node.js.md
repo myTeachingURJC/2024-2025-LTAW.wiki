@@ -268,7 +268,7 @@ Se utiliza un **bucle** para **imprimir un mensaje 10 veces**. El número de ite
 const N = 10; 
 
 //-- Bucle para imprimir N mensajes
-for (i = 0; i < N; i++) {
+for (let i = 0; i < N; i++) {
     console.log("Mensaje " + i);
 }
 ```
