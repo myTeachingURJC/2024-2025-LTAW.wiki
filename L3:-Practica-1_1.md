@@ -187,9 +187,57 @@ Lo que sale en **color verde** significa que está instalado y que se puede usar
 
 Si por ejemplo quisiéramos usar la versión v18.20.6, para un proyecto determinado, usamos el comando `nvm use 18.20.6`. Pero como está **en color rojo**, primero hay que instalarlo:
 
+```bash
+obijuan@f-l2009-pc11:~$ nvm install 18.20.6
+Downloading and installing node v18.20.6...
+Downloading https://nodejs.org/dist/v18.20.6/node-v18.20.6-linux-x64.tar.xz...
+######################################################################### 100.0%
+Computing checksum with sha256sum
+Checksums matched!
+Now using node v18.20.6 (npm v10.8.2)
+obijuan@f-l2009-pc11:~$
+```
 
+Mostramos lo que hay instalado:
 
-🚧 TODO 🚧
+```bash
+obijuan@f-l2009-pc11:~$ nvm list
+->     v18.20.6
+       v22.14.0
+         system
+default -> 22.14 (-> v22.14.0)
+iojs -> N/A (default)
+unstable -> N/A (default)
+node -> stable (-> v22.14.0) (default)
+stable -> 22.14 (-> v22.14.0) (default)
+lts/* -> lts/jod (-> v22.14.0)
+lts/argon -> v4.9.1 (-> N/A)
+lts/boron -> v6.17.1 (-> N/A)
+lts/carbon -> v8.17.0 (-> N/A)
+lts/dubnium -> v10.24.1 (-> N/A)
+lts/erbium -> v12.22.12 (-> N/A)
+lts/fermium -> v14.21.3 (-> N/A)
+lts/gallium -> v16.20.2 (-> N/A)
+lts/hydrogen -> v18.20.6
+lts/iron -> v20.18.3 (-> N/A)
+lts/jod -> v22.14.0
+```
+
+Al realizar la instalación ya se empieza utilizar por defecto la nueva versión instalada:
+
+```bash
+obijuan@f-l2009-pc11:~$ node --version
+v18.20.6
+```
+
+Si queremos volver a usar la **v22.14.0**, ejecutamos `nvm use 22.14`
+
+```bash
+obijuan@f-l2009-pc11:~$ nvm use 22.14
+Now using node v22.14.0 (npm v10.9.2)
+obijuan@f-l2009-pc11:~$ node --version
+v22.14.0
+```
 
 ## Actividades NO guiadas
 
