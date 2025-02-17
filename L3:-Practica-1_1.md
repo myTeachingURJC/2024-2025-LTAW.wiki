@@ -102,9 +102,13 @@ Si te sale la versión es que todo está funcionando correctamente y ¡lo tienes
 
 Es un **script** para **la línea de comandos** que nos permite **instalar** cualquier versión de node, así como cambiar de una a otra **muy fácilmente**
 
-🚧 TODO 🚧
+Para instalarlo en máquinas línux (incluido en los ordenadores del laboratorio) hay que poner este comando:
 
+```bash
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.1/install.sh | bash
+```
 
+Este es un ejemplo de instalación:
 
 ```bash
 obijuan@JANEL:~$ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.1/install.sh | bash
@@ -133,17 +137,17 @@ export NVM_DIR="$HOME/.nvm"
 obijuan@JANEL:~$
 ```
 
-Cerrar el terminal y abrir uno nuevo. Comprobamos que está correctamente instalado:
+**Cerrar el terminal** y **abrir** uno nuevo. Comprobamos que está correctamente instalado:
 
 ```bash
 obijuan@JANEL:~$ nvm -v
 0.40.1
 ```
 
-Instalamos la última versión estable:
+Ahora instalamos **la última versión estable**:
 
 ```bash
-obijuan@JANEL:~$ nvm install 22.13.1
+obijuan@JANEL:~$ nvm install 22.14
 Downloading and installing node v22.13.1...
 Downloading https://nodejs.org/dist/v22.13.1/node-v22.13.1-linux-x64.tar.xz...
 ######################################################################### 100.0%
@@ -153,7 +157,7 @@ Now using node v22.13.1 (npm v10.9.2)
 Creating default alias: default -> 22.13.1 (-> v22.13.1)
 obijuan@JANEL:~$
 ```
-
+🚧 TODO 🚧
 
 ## Actividades NO guiadas
 
