@@ -17,6 +17,7 @@
   * [Mejoras](#mejoras)  
   * [EVALUACIÓN](#evaluacion)  
 * [Puesta en marcha de nodejs](#puesta-en-marcha-de-nodejs)  
+* [Usando nvm: Node Version Manager](#usando-nvm-node-version-manager)   
 * [Actividades NO guiadas](#actividades-no-guiadas)  
   * [Ejercicio 1](#ejercicio-1)
   * [Ejercicio 2](#ejercicio-2)
