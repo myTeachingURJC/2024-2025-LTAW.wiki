@@ -157,6 +157,38 @@ Now using node v22.14.0 (npm v10.9.2)
 Creating default alias: default -> 22.14 (-> v22.14.0)
 obijuan@f-l2009-pc11:~$
 ```
+
+Con el comando `nvm list` se muestran todas las version de node disponibles
+
+```bash
+obijuan@f-l2009-pc11:~$ nvm list
+->     v22.14.0
+         system
+default -> 22.14 (-> v22.14.0)
+iojs -> N/A (default)
+unstable -> N/A (default)
+node -> stable (-> v22.14.0) (default)
+stable -> 22.14 (-> v22.14.0) (default)
+lts/* -> lts/jod (-> v22.14.0)
+lts/argon -> v4.9.1 (-> N/A)
+lts/boron -> v6.17.1 (-> N/A)
+lts/carbon -> v8.17.0 (-> N/A)
+lts/dubnium -> v10.24.1 (-> N/A)
+lts/erbium -> v12.22.12 (-> N/A)
+lts/fermium -> v14.21.3 (-> N/A)
+lts/gallium -> v16.20.2 (-> N/A)
+lts/hydrogen -> v18.20.6 (-> N/A)
+lts/iron -> v20.18.3 (-> N/A)
+lts/jod -> v22.14.0
+obijuan@f-l2009-pc11:~$
+```
+
+Lo que sale en **color verde** significa que está instalado y que se puede usar directamente
+
+Si por ejemplo quisiéramos usar la versión v18.20.6, para un proyecto determinado, usamos el comando `nvm use 18.20.6`. Pero como está **en color rojo**, primero hay que instalarlo:
+
+
+
 🚧 TODO 🚧
 
 ## Actividades NO guiadas
