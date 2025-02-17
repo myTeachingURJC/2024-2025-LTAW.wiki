@@ -174,7 +174,7 @@ Usa el servidor 5 para analizar los mensajes de solicitud y respuesta con la **h
 
 ## Resumen de tareas a realizar
 
-- [ ] Instala node 20.11.0
+- [ ] Instala node 22.14.0
 - [ ] Prueba los ejemplos de repaso de javascript
 - [ ] Prueba el ejemplo del temporizador
 - [ ] Prueba los ejemplos de servidores web, desde el 1 hasta el 5
