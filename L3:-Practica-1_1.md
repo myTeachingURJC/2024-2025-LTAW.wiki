@@ -98,9 +98,9 @@ Si te sale la versión es que todo está funcionando correctamente y ¡lo tienes
 
 ### Usando nvm: Node version manager
 
-Node.js está avanzando muy rápidamente, y cada poco tiempo hay nuevas versiones disponibles. Puede ocurrir que algunos proyectos estén para una versión más antiguo, y otros para una más nueva. Para desarrollar cómodamente resulta útil poder cambiar fácilmente de una versión de node.js a otra. Aquí es donde viene en nuestra ayuda el [nvm](https://github.com/nvm-sh/nvm)
+**Node.js** está **avanzando muy rápidamente**, y cada poco tiempo hay **nuevas versiones** disponibles. Puede ocurrir que algunos proyectos estén para una versión más antigua, y otros para una más nueva. Para desarrollar cómodamente resulta útil poder **cambiar fácilmente** de una versión de node.js a otra. Aquí es donde viene en nuestra ayuda el [nvm](https://github.com/nvm-sh/nvm)
 
-Es un script para la línea de comandos que nos permite instalar cualquier versión de node, así como cambiar de una a otra **muy fácilmente**
+Es un **script** para **la línea de comandos** que nos permite **instalar** cualquier versión de node, así como cambiar de una a otra **muy fácilmente**
 
 🚧 TODO 🚧
 
