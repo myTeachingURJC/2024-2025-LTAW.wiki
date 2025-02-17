@@ -66,7 +66,7 @@ Una mejora que se propone es la siguiente:
 
 ## Puesta en marcha de Nodejs
 
-**Instala** nodejs en tus sistema operativo favorito. Puedes **descargarlo** desde [la web de nodejs](https://nodejs.org). La **versión** que utilizaremos será la última estable: **22.14.0** (Aunque en el laboratorio de momento está instalada la 18.14.0)  
+**Instala** nodejs en tus sistema operativo favorito. Puedes **descargarlo** desde [la web de nodejs](https://nodejs.org). La **versión** que utilizaremos será la última estable: **22.14.0** (Aunque en el laboratorio de momento está instalada la 18.19.1)  
 
 Desde **Ubuntu 24.04** lo puedes instalar con los siguientes comandos:
 
