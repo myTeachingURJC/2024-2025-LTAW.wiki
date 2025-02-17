@@ -144,18 +144,18 @@ obijuan@JANEL:~$ nvm -v
 0.40.1
 ```
 
-Ahora instalamos **la última versión estable**:
+Ahora instalamos **la última versión estable**. Ejecutamos el comando `nvm install 22.14`. NVM se descarga la versión de node y la instala en la cuenta del usuario
 
 ```bash
-obijuan@JANEL:~$ nvm install 22.14
-Downloading and installing node v22.13.1...
-Downloading https://nodejs.org/dist/v22.13.1/node-v22.13.1-linux-x64.tar.xz...
+obijuan@f-l2009-pc11:~$ nvm install 22.14
+Downloading and installing node v22.14.0...
+Downloading https://nodejs.org/dist/v22.14.0/node-v22.14.0-linux-x64.tar.xz...
 ######################################################################### 100.0%
 Computing checksum with sha256sum
 Checksums matched!
-Now using node v22.13.1 (npm v10.9.2)
-Creating default alias: default -> 22.13.1 (-> v22.13.1)
-obijuan@JANEL:~$
+Now using node v22.14.0 (npm v10.9.2)
+Creating default alias: default -> 22.14 (-> v22.14.0)
+obijuan@f-l2009-pc11:~$
 ```
 🚧 TODO 🚧
 
