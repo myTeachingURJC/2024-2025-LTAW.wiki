@@ -157,6 +157,7 @@ El recurso es **RUBIKS-IMPOSIBLE-Rompecabezas-Dificultad-6063974/dp/B09J927GQY/r
 
 Los objetos URL los creamos con la instrucción **new URL(String)**, siendo String todos los caracteres de la URL. No hace falta incluir nada explícitamente, ya que la clase URL es visible directamente
 
+* Fichero: **Ej00-urj.js**
 ```node
 //-- Construir un objeto URL
 const myURL = new URL('https://sub.example.com:8080/p/a/t/h?query1=string1&query2=string2#hash');
