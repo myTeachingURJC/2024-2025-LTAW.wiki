@@ -290,6 +290,7 @@ El **constructor URL** permite crear la url a partir del recurso (primer paráme
 
 Es un ejemplo de un "Happy server" que **analiza** el **mensaje de solitud** y nos **imprime** en la consola toda su información
 
+* Fichero: **Ej02-print-req.js**
 ```node
 const http = require('http');
 
