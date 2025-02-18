@@ -868,7 +868,7 @@ Fin del fichero fich1
 
 La **lectura del fichero** se hace en esta línea:
 
-```
+```node
 const data = fs.readFileSync('fich1.txt','utf8');
 ```
 
