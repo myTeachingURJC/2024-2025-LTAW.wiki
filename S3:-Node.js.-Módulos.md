@@ -656,6 +656,7 @@ Estos son algunos ejemplos de servidores para practicar
 
 Este servidor es un **Happy server** pero que en vez de devolver siempre una cadena de texto, devuelve una **cadena en formato HTML**. Esta cadena la dejamos **definida** dentro del **propio código**, en la **variable constante pagina**
 
+* Fichero: **Ej06-server-html.js**
 ```node
 const http = require('http');
 
