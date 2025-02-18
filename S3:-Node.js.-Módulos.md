@@ -946,7 +946,7 @@ try {
 ```
 Al **ejecutarlo** aparece esto en la consola:
 
-```
+```bash
 $ node fs-03-error.js 
 Error!!
 ENOENT: no such file or directory, open 'fich11.txt'
