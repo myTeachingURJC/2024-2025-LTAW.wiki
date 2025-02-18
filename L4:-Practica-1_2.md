@@ -46,7 +46,7 @@ Prueba los ejemplos descrito en la sesión de teoría: [Módulo fs](https://gith
 - [ ] Prueba los ejemplos del módulo HTTP
 - [ ] Prueba los ejemplos del módulo FS
 - [ ] ¡Ya tienes todo lo necesario para hacer tu práctica!
-- [ ] Consulta la [documentación de node](https://nodejs.org/docs/latest-v18.x/api/index.html) para tener más información sobre cosas que necesites
+- [ ] Consulta la [documentación de node](https://nodejs.org/docs/latest-v22.x/api/index.html) para tener más información sobre cosas que necesites
 
 ## Conclusiones
 
