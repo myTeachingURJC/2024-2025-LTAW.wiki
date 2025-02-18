@@ -185,6 +185,7 @@ http://localhost:8080/mi_tienda/listados.html?articulo=pendrive&color=blanco#des
 
 Y luego se **imprimen** todos sus campos
 
+* Fichero: **Ej01-print-url.js**
 ```node
 //-- Construir un objeto URL
 const myURL = new URL('http://localhost:8080/mi_tienda/listados.html?articulo=pendrive&color=blanco#descripcion');
