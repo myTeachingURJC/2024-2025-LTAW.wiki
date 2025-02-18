@@ -242,8 +242,8 @@ En la parte final, se imprime directamente los valores de los parámetros **art�
 
 El [módulo http](https://nodejs.org/docs/latest-v14.x/api/http.html#http_http) de nodejs nos permite implementar **clientes** y **servidores**. Contiene dos **clases** muy importantes para gestionar los **mensajes de solicitud** y de **respusta**
 
-* [http.IncomingMessage](https://nodejs.org/docs/latest-v16.x/api/http.html#class-httpincomingmessage): Para trabajar con los **mensajes de solicitud** del prototoclo **http**
-* [http.ServerResponse](https://nodejs.org/docs/latest-v16.x/api/http.html#http_class_http_serverresponse): Para trabajar con los **mensajes de respuesta** del protocolo **http**
+* [http.IncomingMessage](https://nodejs.org/docs/latest-v22.x/api/http.html#class-httpincomingmessage): Para trabajar con los **mensajes de solicitud** del prototoclo **http**
+* [http.ServerResponse](https://nodejs.org/docs/latest-v22.x/api/http.html#class-httpserverresponse): Para trabajar con los **mensajes de respuesta** del protocolo **http**
 
 Para **acceder** a todos los elementos del módulo http, utilizamos esta línea al comienzo de nuestro programas en node.js:
 
