@@ -993,6 +993,6 @@ El **funcionamiento es igual** que el ejemplo anterior, salvo que es **asíncron
 # Enlaces
 
 * [Documentación de Node.js. Muchos ejemplos](https://nodejs.dev/learn)
-* [Documentación del módulo URL](https://nodejs.org/docs/latest-v14.x/api/url.html)
+* [Documentación del módulo URL](https://nodejs.org/docs/latest-v22.x/api/url.html)
 * [Escuela de Ingeniería de Fuenlabrada (URJC)](https://www.urjc.es/universidad/facultades/escuela-de-ingenieria-de-fuenlabrada)  
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
