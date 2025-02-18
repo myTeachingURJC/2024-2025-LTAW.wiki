@@ -726,6 +726,7 @@ El servidor de este ejemplo ya **no** es un Happy server. Su comportamiento toda
 
 Ambas páginas son **cadenas en html** que están **definidas dentro** del propio servidor (no se accede al sistema de ficheros)
 
+* Fichero: **Ej07-server-html.js**
 ```node
 const http = require('http');
 
