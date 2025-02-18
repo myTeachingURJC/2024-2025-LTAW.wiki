@@ -555,6 +555,7 @@ Los **mensajes de respuesta** son **objetos** que pertenecen a la **clase** [htt
 
 En este ejemplo se muestra un **Happy server** en el que se **genera el mensaje de respuesta** llamando a los métodos del objeto
 
+* Fichero: **Ej04-res-ok.js**
 ```node
 const http = require('http');
 
