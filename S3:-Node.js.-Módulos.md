@@ -825,6 +825,7 @@ La lectura síncrona se hace con la función `readFileSync(nombre, codificacion)
 
 En este ejemplo se lee el fichero de texto **fich1.txt**, que se encuentra en el mismo directorio en el que se está ejecutando el ejemplo. Como la lectura es síncrona, las instrucciones de este programa se ejecutan en orden, y los mensajes en la consola salen en orden también
 
+* Fichero: **Ej08-read-sync.js**  
 ```node
 //-- Importar el módulo FS
 const fs = require('fs');
