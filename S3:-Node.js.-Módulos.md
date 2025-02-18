@@ -926,6 +926,7 @@ Los **errores** se gestionan de diferente manera según que las lecturas sean **
 
 Cuando estamos haciendo una **lectura síncrona** de un fichero, detectamos los errores mediante **excepciones**. En este ejemplo se produce un error porque estamos usando un **fichero que no existe**:
 
+* Fichero: **Ej10-error-sync.js**
 ```node
 const fs = require('fs');
 
