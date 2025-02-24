@@ -35,11 +35,11 @@
 * [Lorena Guaygua Walper](https://github.com/lguaygua2020)  
 * [Eloy Jimenez Alonso](https://github.com/ejimeneza2020)  
 * 🔄 [Alejandro Grande García](https://github.com/AleGran)  
+* [Álvaro Torres Hernández](https://github.com/atorres1996)  
 
 ### Pendiente de recibir usuario github
 
 * RUIZ SEVILLA, RAÚL
-* TORRES HERNÁNDEZ, ALVARO
 
 
 **Total estudiantes**: 21
