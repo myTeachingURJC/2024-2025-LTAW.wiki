@@ -721,6 +721,10 @@ Ahora este documento sería válido:
 
 ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
 
+# Créditos
+
+* Logo de XML de la portada. By RRZEicons - Own work, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=18462363
+
 # Enlaces
 
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
