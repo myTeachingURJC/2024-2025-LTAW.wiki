@@ -565,6 +565,10 @@ let request = https.get(ENDPOINT, (res) => {
 
 ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
 
+# Créditos
+
+* Logo de JSON: De Douglas Crockford - Trabajo propio utilizando: http://clipartist.info//openclipart.org/2011/Sept/September/06-Tuesday/JSON_Logo.svg, Dominio público, https://commons.wikimedia.org/w/index.php?curid=29329762
+
 # Enlaces
 
 * [API REST de Github](https://docs.github.com/en/rest)  
