@@ -32,7 +32,7 @@
     * [Esquema 1: Elemento simple](#esquema-1-elemento-simple)
     * [Esquema 2: Elemento dentro de otro elemento](#esquema-2-elemento-dentro-de-otro-elemento)  
   * [XML DOM](#xml-dom)
-* [Autor](#autores)
+* [Autor](#autor)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
