@@ -474,6 +474,7 @@ También podemos hacer la **operación inversa**: pasar una **variable** a **for
 
 En este ejemplo leemos el mismo **fichero JSON** de entrada del ejemplo 3, modificamos el nombre del producto 2 a `Icesbreaker`, y guardamos la nueva información en el fichero **Ej-04-tienda-modificacion.js**
 
+* **Fichero**: Ej-04-tienda-modificacion.js
 ```js
 //-- Lectura y modificación de un fichero JSON
 const fs = require('fs');
@@ -485,7 +486,7 @@ const FICHERO_JSON = "Ej-03-tienda-json-fich.json"
 const FICHERO_JSON_OUT = "Ej-04-tienda-modificacion.json"
 
 //-- Leer el fichero JSON
-const  tienda_json = fs.readFileSync(FICHERO_JSON);
+const  tienda_json = fs.readFileSync(FICHERO_JSON, 'utf8');
 
 //-- Crear la estructura tienda a partir del contenido del fichero
 const tienda = JSON.parse(tienda_json);
