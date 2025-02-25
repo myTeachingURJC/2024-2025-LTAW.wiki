@@ -31,7 +31,7 @@
     * [Ejemplo 4: Modificación de la tienda y escritura a un fichero](#ejemplo-4-modificaci%C3%B3n-de-la-tienda-y-escritura-a-un-fichero) 
 * [Clientes JSON](#clientes-json)
   * [Ejemplo 5: Cliente para obtener la temperatura de madrid](#ejemplo-5-cliente-para-obtener-la-temperatura-de-madrid)  
-* [Autor](#autores)
+* [Autor](#autor)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
