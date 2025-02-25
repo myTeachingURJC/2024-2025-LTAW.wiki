@@ -33,6 +33,7 @@
   * [Ejemplo 5: Cliente para obtener la temperatura de madrid](#ejemplo-5-cliente-para-obtener-la-temperatura-de-madrid)  
 * [Autor](#autor)
 * [Licencia](#licencia)
+* [Créditos](#cr%C3%A9ditos)  
 * [Enlaces](#enlaces)
 
 
