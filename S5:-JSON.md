@@ -348,6 +348,7 @@ El **formato JSON** es un subconjunto de la forma en la que se crean **objetos l
 
 Creamos el elemento tienda que contiene dos productos. Luego recorremos la estructura y mostrarmos en la consola información:
 
+* **Fichero**: Ej-01-tienda-literal.js
 ```js
 //-- Crear la variable tienda, que es una estructura formada
 //-- por dos productos
@@ -392,6 +393,7 @@ Para acceder al **nombre de los productos** se puede utilizar bien la notación 
 
 El funcionamiento del ejemplo es el mismo que el anterior
 
+* **Fichero**: S05/Ejemplos/Ej-02-tienda-json-cad.js 
 ```js
 //-- Cadena con la estructura de la tienda en JSON
 const tienda_json = `[
@@ -422,7 +424,7 @@ tienda.forEach((element, index)=>{
 
 Este es el mismo ejemplo pero ahora la **cadena JSON** se lee directamente de este **fichero**:
 
-Fichero: **Ej-03-tienda-json-fich.json**:
+* **Fichero**: Ej-03-tienda-json-fich.json:
 
 ```json
 [
@@ -440,6 +442,7 @@ Fichero: **Ej-03-tienda-json-fich.json**:
 
 Desde el **programa en javascript** se **lee** este **fichero** y se **crea** la **variable tienda** con esta estructura
 
+* **Fichero**: S05/Ejemplos/Ej-03-tienda-json-fich.js
 ```js
 //-- Crear una variable con la estructura definida
 //-- en un fichero JSON
@@ -450,7 +453,7 @@ const fs = require('fs');
 const FICHERO_JSON = "Ej-03-tienda-json-fich.json"
 
 //-- Leer el fichero JSON
-const  tienda_json = fs.readFileSync(FICHERO_JSON);
+const  tienda_json = fs.readFileSync(FICHERO_JSON, 'utf8');
 
 //-- Crear la estructura tienda a partir del contenido del fichero
 const tienda = JSON.parse(tienda_json);
