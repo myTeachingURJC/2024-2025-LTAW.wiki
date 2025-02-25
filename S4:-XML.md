@@ -98,7 +98,7 @@ Más detalles de las etiquetas, con algunos ejemplos de uso
 ```xml
 <?xml version="1.0" encoding="UTF-8" ?>
 ```
-* **Etiqueta raiz** y **definición del documento** `<!DOCTYPE raiz opciones>`: Indica cuál es la **etiqueta Raiz** y opcionalmente se puede indicar el **archivo DTD** con la definición del lengauje (Su gramática). La etiqueta DOCTYPE es opcional en XML
+* **Etiqueta raiz** y **definición del documento** `<!DOCTYPE raiz opciones>`: Indica cuál es la **etiqueta Raiz** y opcionalmente se puede indicar el **archivo DTD** con la definición del lenguaje (Su gramática). La etiqueta DOCTYPE es opcional en XML
 
 ```xml
 <!-- Ejemplo: Declaracion de la etiqueta raiz -->
