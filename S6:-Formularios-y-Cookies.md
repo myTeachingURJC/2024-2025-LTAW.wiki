@@ -585,6 +585,7 @@ Se pueden hacer pruebas fácilmente desde el **Storage Inpector**, asignando nue
 
 El **código** es el siguiente, y su **funcionamiento** se explica a continuación:
 
+* Fichero: **Ej-05-cookie-saludo.js**  
 ```js
 //-- Página dinámica que detecta si la petición ha
 //-- venido de un usuario
@@ -653,6 +654,7 @@ console.log("Escuchando en puerto: " + PUERTO);
 
 La **plantilla** de la página está en el fichero **Ej-05.html**. Es un HTML en el que se ha definido el parámetro `HTML_EXTRA` para incluir información adicional, utilizando el método **replace**
 
+* Fichero: **Ej-05.html**  
 ```html
 <!DOCTYPE html>
 <html lang="en">
