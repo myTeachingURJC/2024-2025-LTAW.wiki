@@ -498,6 +498,7 @@ Para **establecer un valor** de la cookie en el **mensaje de respuestas** usamos
 
 En este ejemplo se usa un "Happy Server" que muestra en la consola **la cookie recibida** en la petición, si la hubiese. El código es el siguiente:
 
+* Fichero: **Ej-04-show-cookie.js**  
 ```js
 //-- Imprimir la cookie recibida
 
