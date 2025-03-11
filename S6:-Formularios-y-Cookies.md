@@ -827,6 +827,7 @@ Una vez que la compra se ha realizado, el carrito ya se puede vaciar, asignando 
 
 # Enlaces
 
+* [Formularios HTML](https://www.w3schools.com/html/html_forms.asp) (W3School)    
 * [Escuela de Ingeniería de Fuenlabrada (URJC)](https://www.urjc.es/universidad/facultades/escuela-de-ingenieria-de-fuenlabrada)  
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
 
