@@ -298,6 +298,7 @@ En este ejemplo **procesamos los datos recibidos**. Tanto el nombre como el apel
 
 El nombre y apellidos recibidos se obtienen **ejecutando** estos métodos:
 
+* Fichero: **Ej-03-form-process.js**  
 ```js
 //-- Leer los parámetros
   let nombre = myURL.searchParams.get('nombre');
@@ -307,6 +308,7 @@ En las peticiones en las que no se incluyan estos parámetros, su valor será `n
 
 Para la página de respuesta, que está en el fichero **form1-resp2.html**, se utiliza una plantilla. Es una página HTML normal que tiene definidos unos nombres especiales: `NOMBRE`, `APELLIDOS` y `HTML_EXTRA`:
 
+* Fichero: **form1-resp2.html**  
 ```html
 <!DOCTYPE html>
 <html lang="en">
