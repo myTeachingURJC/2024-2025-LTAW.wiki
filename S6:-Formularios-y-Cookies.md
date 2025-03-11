@@ -541,14 +541,14 @@ Con **Curl** se prueba muy fácilmente. Lanzamos **dos peticiones**. La primera 
 
 Peticiones:
 
-```
+```bash
 curl localhost:8080
 curl -H "Cookie: user=obijuan; carrito=FPGA" localhost:8080
 ```
 
 En la consola de node veremos lo siguiente:
 
-```
+```bash
 $ node Ej-04.js 
 Escuchando en puerto: 8080
 Petición sin cookie
