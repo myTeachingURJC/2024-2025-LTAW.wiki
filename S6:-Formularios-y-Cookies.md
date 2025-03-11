@@ -379,7 +379,7 @@ console.log("Escuchando en puerto: " + PUERTO);
 
 Arrancamos el ejemplo. Primero se accede a la URL del formulario, por lo que los parámetros leidos están a `null`
 
-```
+```bash
 $ node Ej-03.js 
 Escuchando en puerto: 8080
  Nombre: null
@@ -388,7 +388,7 @@ Escuchando en puerto: 8080
 
 En el **formulario** introducimos un nombre. Por ejemplo **Darth Vader**. En la consola vemos aparece esto:
 
-```
+```bash
 $ node Ej-03.js 
 Escuchando en puerto: 8080
  Nombre: null
