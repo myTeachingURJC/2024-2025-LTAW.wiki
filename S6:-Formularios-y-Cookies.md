@@ -699,6 +699,7 @@ Ahora pinchamos en el enlace de la **página principal**. Al volver a acceder a 
 
 El código completo es este:
 
+* Fichero: **Ej-06-login.js**  
 ```js
 //-- Ejemplo de login básico
 //-- La página principal detecta al usuario
