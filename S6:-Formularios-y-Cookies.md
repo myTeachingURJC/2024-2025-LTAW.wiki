@@ -273,7 +273,6 @@ Vamos a probar lo mismo pero con el método POST. La página web del formulario 
 
 El fichero javascript es igual, pero cambiamos el nombre del fichero form1.html por **form2.html**. Ahora, al enviar los datos desde el formulario llegan en el **cuerpo del mensaje** (en lugar de en la URL). En la consola veremos:
 
-* Fichero: **Ej-02-form-post.js**
 ```
 $ node Ej-02.js 
 Escuchando en puerto: 8080
