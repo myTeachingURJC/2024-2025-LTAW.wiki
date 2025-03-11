@@ -76,6 +76,7 @@ El usuario introduce los datos en las casillas del formulario que aparecen en la
 
 Para practicar usaremos un **formulario muy simple**, que sólo tiene dos **campo de texto** y un **botón de envío**. El **fichero HTML** lo almacenamos en el fichero **form1.html**. Es el siguiente:
 
+* Fichero: **form1.html**
 ```html
 <!DOCTYPE html>
 <html>
@@ -116,6 +117,7 @@ Este es el código del servidor de ejemplo. Sus dos **páginas web asociadas** s
 * URL del formulario: `/` (raiz). El HTML se encuentra en el fichero **form1.html** (formulario "Hola mundo*)
 * URL del procesamiento: `/procesar`. El HTML se encuentra en el fichero **form1-resp.html**
 
+* Fichero: **form1-resp.html**
 ```html
 <!DOCTYPE html>
 <html lang="en">
