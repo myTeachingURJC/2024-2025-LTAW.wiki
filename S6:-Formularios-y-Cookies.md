@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S06/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/blob/main/S06/Portada/Portada.svg)  
 
 # Sesión 6: Formularios y Cookies
 * **Tiempo**: 2h (50 + 50min)
