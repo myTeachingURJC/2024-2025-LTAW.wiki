@@ -22,7 +22,7 @@
     * [Probándolo todo](#prob%C3%A1ndolo-todo)  
   * [Ejemplo 4: Petición AJAX con paso de parámetros](#ejemplo-4-petici%C3%B3n-ajax-con-paso-de-par%C3%A1metros)  
 * [Búsqueda de productos con autocompletado](#b%C3%BAsqueda-de-productos-con-autocompletado)  
-* [Autor](#autores)
+* [Autor](#autor)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
