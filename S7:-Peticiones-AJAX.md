@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S07/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/blob/main/S07/Portada/Portada.svg)
 
 # Sesión 7: Peticiones AJAX
 * **Tiempo**: 2h (50 + 50min)
