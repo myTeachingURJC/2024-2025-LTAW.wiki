@@ -366,7 +366,7 @@ Ejecutar el **servidor** con este comando, en un terminal:
 Y en otro terminal el **cliente**:
 
 ```
-./node_modules/.bin/wscat --slash -P -c localhost:9000
+./node_modules/.bin/wscat --slash -P -c ws://localhost:9000
 ```
 
 ### Probando la API para Websockets del W3C
