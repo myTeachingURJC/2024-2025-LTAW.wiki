@@ -558,7 +558,8 @@ Y por supuesto, también nos funcionará desde el móvil si nos conectamos a la 
 
 # Créditos
 
-* Imagen de la llave: By Fleshgrinder - Own work, Public Domain, https://commons.wikimedia.org/w/index.php?curid=36442019
+* Imagen de la llave: By Fleshgrinder - Own work, Public Domain, https://commons.wikimedia.org/w/index.php?curid=36442019  
+* Logo de NPM. De Boboss74 - obra derivada, Dominio público, https://commons.wikimedia.org/w/index.php?curid=35142030  
 
 # Licencia
 
