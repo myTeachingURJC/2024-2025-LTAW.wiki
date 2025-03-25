@@ -344,7 +344,7 @@ wscat -l 8000
 Desde otro terminal lanzamos el cliente:
 
 ```
-wscat --slash -P -c localhost:8000
+wscat --slash -P -c ws://localhost:8000
 ```
 
 Al lanzaro se conecta al servidor y nos lo notifica. Ahora todo lo que escribamos en el cliente aparecerá en el servidor, y vice-versa. En esta animación lo vemos en funcionamiento:
