@@ -554,18 +554,20 @@ Y por supuesto, también nos funcionará desde el móvil si nos conectamos a la 
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
-![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/logos-urjc-gsyc-peloto-jderobot.png)
-
-# Créditos
-
-* Imagen de la llave: By Fleshgrinder - Own work, Public Domain, https://commons.wikimedia.org/w/index.php?curid=36442019  
-* Logo de NPM. De Boboss74 - obra derivada, Dominio público, https://commons.wikimedia.org/w/index.php?curid=35142030  
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/refs/heads/main/Portada/Logo-urjc-gsyc.svg)
 
 # Licencia
 
-![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+[![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/refs/heads/main/Portada/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
+
+# Créditos
+
+* Logo de NPM. De Boboss74 - obra derivada, Dominio público, https://commons.wikimedia.org/w/index.php?curid=35142030  
 
 # Enlaces
 
+* [Escuela de Ingeniería de Fuenlabrada (URJC)](https://www.urjc.es/universidad/facultades/escuela-de-ingenieria-de-fuenlabrada)  
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
-* [Escuela de Ingeniería de Fuenlabrada (URJC)](https://www.urjc.es/eif)
+
+
+
