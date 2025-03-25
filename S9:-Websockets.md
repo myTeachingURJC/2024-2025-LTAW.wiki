@@ -74,7 +74,7 @@ Los **websockets** nos permiten tener comunicación **bidireccional** y **full-d
 * **Pizarra interactiva multiusuario**: Todos los usuarios pueden pintar en la pizarra, y ven lo que el resto está dibujando
 
 ![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S09/Images/intro-04-pizarra.png)  
-(Fuente: [Socket.io](https://socket.io/demos/whiteboard/))  
+(Fuente: [Github/devansvd/whiteboard](https://github.com/devansvd/whiteboard-socketio)  
 
 ### Arquitectura
 
