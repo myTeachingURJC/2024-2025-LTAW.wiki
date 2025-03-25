@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S08/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/blob/main/S08/Portada/Portada.svg)
 
 # Sesión 8: NPM. Paquetes para Node.js
 * **Tiempo**: 2h (50 + 50min)
