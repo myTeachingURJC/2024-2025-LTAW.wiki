@@ -501,7 +501,7 @@ Escuchando en puerto: 8080
 Y luego el **cliente** con wscat:
 
 ```
-$ wscat --slash -P -c localhost:8080
+$ wscat --slash -P -c ws://localhost:8080
 Connected (press CTRL+C to quit)
 >
 ```
