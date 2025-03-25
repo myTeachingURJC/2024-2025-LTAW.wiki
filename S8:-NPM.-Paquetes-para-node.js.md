@@ -97,7 +97,7 @@ Vamos a asegurarnos que la tienes instalada. Abre un terminal y ejecuta el coman
 
 ```
 $ npm -v
-9.2.0
+10.9.2
 ```
 NPM es un **gestor de paquetes** en **línea de comandos**. Puedes encontrar información sobre todos sus comandos en este enlace: [NPM CLI](https://docs.npmjs.com/cli/v8/commands)
 
