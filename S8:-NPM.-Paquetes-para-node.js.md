@@ -32,7 +32,7 @@
   * [Ejemplo 4: Añadiendo otro punto de entrada](#ejemplo-4-a%C3%B1adiendo-otro-punto-de-entrada)  
   * [Ejemplo 5: Páginas estáticas](#ejemplo-5-p%C3%A1ginas-est%C3%A1ticas)  
 * TODO
-* [Autor](#autores)
+* [Autor](#autor)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
