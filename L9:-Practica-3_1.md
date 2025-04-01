@@ -35,7 +35,7 @@ Este es el chat que realizó [Álvaro Lumbreras](https://github.com/alvaro-lum) 
 
 ## Práctica 3 (ESPECIFIACIONES)
 
-Hacer una aplicación Web de Chat, en el que múltiples usuarios puedan hablar entre sí a través del **Navegador**. La aplicación consiste en un programa servidor hecho en **nodejs**, al que se conectan los clientes desde los navegadores. Cada vez que un usuario se conecte al servidor se le enviará un **mensaje de bienvenida**, que sólo él verá, y aunciará al resto de participantes que se ha conectado alguien nuevo
+Hacer una aplicación Web de Chat, en el que **múltiples usuarios** puedan hablar entre sí a través del **Navegador**. La aplicación consiste en un programa servidor hecho en **nodejs**, al que se conectan los clientes desde los navegadores. Cada vez que un usuario se conecte al servidor se le enviará un **mensaje de bienvenida**, que sólo él verá, y aunciará al resto de participantes que se ha conectado alguien nuevo
 
 Para el **intercambio de datos** entre los clientes y el servidor se utilizará la biblioteca **socket.io**. Además, la aplicación web se desarrollará utilizando el paquete **express** de Node
 
