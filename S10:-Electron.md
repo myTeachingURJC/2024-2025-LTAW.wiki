@@ -1081,7 +1081,7 @@ Este es el nuevo fichero **package.json**:
         }
     },
     "devDependencies": {
-        "electron": "^18.0.1"
+        "electron": "^35.1.2"
     }
 }
 ```
@@ -1094,10 +1094,10 @@ npm i electron-builder
 Al hacerlo, veremos que nos ha metido una entrada nueva en `devDependencies` en el package.json:
 
 ```
-"devDependencies": {
-        "electron": "^18.0.1",
-        "electron-builder": "^22.14.13"
-}
+""dependencies": {
+        "electron": "^35.1.2",
+        "electron-builder": "^26.0.12"
+    }
 ```
 
 Para hacer el empaquetado sólo hay que ejecutar el siguiente **comando**:
