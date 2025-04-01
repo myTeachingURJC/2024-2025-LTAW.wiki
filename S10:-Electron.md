@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/S10/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/blob/main/S10/Portada/Portada.svg)
 
 # Sesión 10: Electron
 * **Tiempo**: 2h (50 + 50min)
@@ -1127,6 +1127,7 @@ Para probarlo sólo es necesario asegurarnos que tiene **permisos de ejecución*
 
 # Créditos
 
+* Logo de GitHub - Extracted from: electronjs.org, Dominio público, https://commons.wikimedia.org/w/index.php?curid=77701154
 
 # Licencia
 
