@@ -130,7 +130,7 @@ Al realizar la instalación, npm **automáticamente** incluirá la versión de E
         "start": "electron ."
     },
     "dependencies": {
-        "electron": "^18.0.1"
+        "electron": "^35.1.2"
     }
 }
 ```
