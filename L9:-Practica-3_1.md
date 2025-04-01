@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L09/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/blob/main/L09/Portada/Portada.svg)
 
 # Sesión Laboratorio 9: Práctica 3-1
 
@@ -20,7 +20,7 @@
   * [Ejercicio 4](#ejercicio-4)
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)  
-* [Autores](#autores)
+* [Autor](#autor)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
@@ -97,18 +97,17 @@ Tras finalizar la práctica P3-1, deberías saber lo siguiente:
 * Tener claro el funcionamiento del chat
 * Saber poner en marcha y manejar la bilioteca Socket.io tanto en el cliente como en el servidor
 
-# Autores
+# Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
-* [Jose María Cañas](https://gsyc.urjc.es/jmplaza/)
 
-![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/logos-urjc-gsyc-peloto-jderobot.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/refs/heads/main/Portada/Logo-urjc-gsyc.svg)
 
 # Licencia
 
-![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+[![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/refs/heads/main/Portada/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
 
 # Enlaces
 
+* [Escuela de Ingeniería de Fuenlabrada (URJC)](https://www.urjc.es/universidad/facultades/escuela-de-ingenieria-de-fuenlabrada)  
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
-* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
