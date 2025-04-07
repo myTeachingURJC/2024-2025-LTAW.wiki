@@ -100,7 +100,7 @@ Creamos un **directorio de trabajo** y él comenzamos escribiendo el fichero `pa
     "version": "0.1.0",
     "main": "main.js",
     "scripts": {
-        "start": "electron ."
+        "start": "electron . --no-sandbox"
     }
 }
 ```
