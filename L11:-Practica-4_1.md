@@ -134,18 +134,17 @@ Con esta práctica ya tienes una visión del funcionamiento de Electron. Es una 
 
 Recuerda que toda la documentación que has usado permanecerá en **abierto** y accesible, para que en cualquier momento de tu carrera profesional la puedas consular. Y por supuesto para que te puedas renovar con los nuevos contenidos que iremos creando en los siguientes años. Yo me comprometo a dejarlo todo en abierto, siempre
 
-# Autores
+# Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
-* [Jose María Cañas](https://gsyc.urjc.es/jmplaza/)
 
-![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/logos-urjc-gsyc-peloto-jderobot.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/refs/heads/main/Portada/Logo-urjc-gsyc.svg)
 
 # Licencia
 
-![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+[![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/refs/heads/main/Portada/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en) 
 
 # Enlaces
 
+* [Escuela de Ingeniería de Fuenlabrada (URJC)](https://www.urjc.es/universidad/facultades/escuela-de-ingenieria-de-fuenlabrada)  
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
-* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
