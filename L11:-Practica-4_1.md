@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2024-2025-LTAW/raw/main/L11/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2024-2025-LTAW/blob/main/L11/Portada/Portada.svg)
 
 # Sesión Laboratorio 11: Práctica 4-1
 
